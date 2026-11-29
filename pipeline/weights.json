@@ -12,12 +12,12 @@
   },
   {
    "label": "Expected pass attempts",
-   "pct": 15.7,
-   "swing": 1.95
+   "pct": 15.4,
+   "swing": 1.9
   },
   {
    "label": "Opposing defense's INT rate",
-   "pct": 12.1,
+   "pct": 12.2,
    "swing": 1.5
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "label": "Interception-worthy throws",
-   "pct": 11.0,
+   "pct": 11.1,
    "swing": 1.36
   },
   {
@@ -42,20 +42,20 @@
   },
   {
    "label": "Wind",
-   "pct": 1.6,
+   "pct": 1.7,
    "swing": 0.2
   }
  ],
  "td": [
   {
    "label": "Target share",
-   "pct": 32.0,
-   "swing": 4.0
+   "pct": 32.1,
+   "swing": 3.99
   },
   {
    "label": "Team's implied points (Vegas)",
-   "pct": 28.8,
-   "swing": 3.6
+   "pct": 28.5,
+   "swing": 3.55
   },
   {
    "label": "Carry share",
@@ -94,12 +94,12 @@
    "rows": [
     {
      "label": "Touchdown chances",
-     "pct": 43.3,
-     "swing": 1.36
+     "pct": 43.1,
+     "swing": 1.34
     },
     {
      "label": "Usage (targets, carries, QB attempts)",
-     "pct": 25.1,
+     "pct": 25.2,
      "swing": 0.79
     },
     {
@@ -109,7 +109,7 @@
     },
     {
      "label": "Opponent defense",
-     "pct": 8.0,
+     "pct": 8.1,
      "swing": 0.25
     },
     {
@@ -124,7 +124,7 @@
     },
     {
      "label": "Vegas total & spread",
-     "pct": 3.7,
+     "pct": 3.5,
      "swing": 0.11
     },
     {
@@ -139,7 +139,7 @@
    "rows": [
     {
      "label": "Usage (targets, carries, QB attempts)",
-     "pct": 51.9,
+     "pct": 52.0,
      "swing": 2.45
     },
     {
@@ -189,7 +189,7 @@
    "rows": [
     {
      "label": "Usage (targets, carries, QB attempts)",
-     "pct": 41.2,
+     "pct": 41.3,
      "swing": 2.32
     },
     {
@@ -200,7 +200,7 @@
     {
      "label": "Touchdown chances",
      "pct": 10.8,
-     "swing": 0.61
+     "swing": 0.6
     },
     {
      "label": "Snap share",
@@ -224,8 +224,8 @@
     },
     {
      "label": "Vegas total & spread",
-     "pct": 2.9,
-     "swing": 0.16
+     "pct": 2.7,
+     "swing": 0.15
     },
     {
      "label": "Opponent defense",
@@ -249,8 +249,8 @@
     },
     {
      "label": "Touchdown chances",
-     "pct": 13.7,
-     "swing": 0.54
+     "pct": 13.8,
+     "swing": 0.55
     },
     {
      "label": "WOPR",
@@ -270,7 +270,7 @@
     {
      "label": "Efficiency (yards per play, catch rate)",
      "pct": 4.2,
-     "swing": 0.17
+     "swing": 0.16
     },
     {
      "label": "Opponent defense",
@@ -279,7 +279,7 @@
     },
     {
      "label": "Vegas total & spread",
-     "pct": 2.3,
+     "pct": 2.2,
      "swing": 0.09
     }
    ]

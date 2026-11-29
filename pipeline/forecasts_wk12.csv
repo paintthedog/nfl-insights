@@ -1,9 +1,9 @@
 team,wind,temp,precip,source
 BUF,13,37,100,MySportsWeather Nov 26 (gusts 29-35; rain); Covers Nov 26 NWS 10-12 (Covers model ~20); NFLWeather 18
 PIT,18,43,65,MySportsWeather Nov 27 (gusts 28; NBM 17); NFLWeather Nov 27 14 (>3 mph apart); Covers not fetched
-CIN,10,52,95,MySportsWeather Nov 28 eve (gusts 28; rain); NFLWeather Nov 28 10 (90%); Covers Nov 28 13 (89%)
-JAX,9,65,6,MySportsWeather Nov 28 eve (gusts 10); NFLWeather Nov 28 6; Covers Nov 28 8
-MIA,7,78,0,MySportsWeather Nov 28 (gusts 14); NFLWeather Nov 28 6; Covers not returned by search
-SF,17,65,73,MySportsWeather Nov 28 (gusts 32; rain 73% window); NFLWeather Nov 28 10 (>3 mph apart); Covers Nov 28 15 (40%); Heavy Nov 28 gusts to 32
-CLE,9,47,100,MySportsWeather Nov 28 (gusts 18 - near 35 possible ahead of front; rain); NFLWeather Nov 28 10; Covers Nov 28 16 (100%) outlier vs NFLWeather 10
-TB,3,67,25,MySportsWeather Nov 28 (gusts 9); NFLWeather Nov 28 5; Covers not returned by search
+CIN,10,52,90,MySportsWeather Nov 29 (gusts 28; NBM 10 gusts 20; rain); NFLWeather Nov 29 8 (83%); FFBeacon NWS Nov 29 10 gusts 28; Covers not returned by search
+JAX,9,65,3,MySportsWeather Nov 29 (gusts 10); NFLWeather Nov 29 5; FFBeacon NWS Nov 29 10 gusts 15; Covers not returned by search
+MIA,9,80,6,FFBeacon NWS Nov 29 (gusts 15); DK Network Nov 27 3 (>3 mph apart); MySportsWeather page not returned by search
+SF,17,66,88,FFBeacon NWS Nov 29 (gusts 32; rain); NFLWeather Nov 29 card 9 gusts 21 (>3 mph apart); DK Network Nov 27 15; MySportsWeather page not returned by search
+CLE,9,47,100,FFBeacon NWS Nov 29 (gusts 17; rain); DK Network Nov 27 14 (>3 mph apart); MySportsWeather Nov 28 9 gusts 18
+TB,3,67,25,MySportsWeather Nov 28 (gusts 9); NFLWeather Nov 28 5; Monday game - refresh Monday
