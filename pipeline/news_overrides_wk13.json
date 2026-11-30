@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-26T10:30 ET",
+ "asof": "2026-11-30T10:30 ET",
  "source": "Seeded 2026-11-25 from week 12 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 13 reports.",
  "out": [
   "Carter Runyon",
@@ -56,7 +56,6 @@
   "PHI": "Joe Milton III",
   "NYG": "J.J. McCarthy",
   "BAL": "Jacoby Brissett",
-  "ARI": "Josh Johnson",
   "MIN": "Kirk Cousins",
   "MIA": "Kyle McCord",
   "LV": "Fernando Mendoza",
@@ -77,18 +76,20 @@
   "KC": "Kenneth Walker III (groin) DNP Monday after missing Wk10-11 (A to Z Sports Nov 23). Emmett Johnson lead back until Walker practices. Official status Wednesday for the Thursday game at BUF.",
   "DEN": "Jonah Coleman the clear lead back after 58 of 75 snaps in Wk9 (Draft Sharks, Nov 9); Harvey and Badie on IR. Wk10 bye.",
   "CHI": "RB Roschon Johnson (ankle) ruled out during Wk11 vs NO (NFL.com Nov 22).",
-  "ARI": "Carson Beck (back spasms) DNP Wed, day-to-day; Josh Johnson in line for a second straight start (azcardinals.com Nov 25). Minshew IR.",
-  "NYJ": "Geno Smith (left ankle) avoided major injury in tests; Glenn: 'Geno's our starter', starts vs LAC if healthy (ESPN Nov 16; Yardbarker Nov 17). Klubnik if not. Omar Cooper Jr. (ankle) tests.",
+  "ARI": "Carson Beck (back) inactive Wk12 (CBS Nov 29); Josh Johnson started Wk11-12. Wk13 starter pending practice.",
+  "NYJ": "Backfield near even over Wk11-12: Hall 31 carries, Braelon Allen 29 (pbp); lead_back Hall 0.50.",
   "NYG": "Skattebo had all 18 RB carries in the Wk10 TNF game (box score, Nov 12).",
   "IND": "Daniel Jones released; Anthony Richardson named starter (Colts.com).",
-  "SEA": "Darnold (quad) expected back from the bye as the starter vs SF (RotoBaller Nov 20; Seahawks 'optimistic' per FOX 13; Yahoo Nov 23 'a shot to get back'). Lock starts if not. Charbonnet lead back (36 of 68 carries Wk9-10).",
-  "NE": "Drake Maye fractured fibula, out at least six weeks (Yahoo Nov 23); Tommy DeVito starts (SI Nov 20). A.J. Brown (hamstring) likely out (Yahoo Nov 23).",
-  "LAC": "Justin Herbert in concussion protocol after the Wk11 loss to the Jets (NFL.com Nov 22). Status for Wk12 vs NE pending; still modeled as the starter.",
+  "SEA": "Darnold (quad) expected back from the bye as the starter vs SF (RotoBaller Nov 20; Seahawks 'optimistic' per FOX 13; Yahoo Nov 23 'a shot to get back'). Lock starts if not. Charbonnet lead back (36 of 68 carries Wk9-10). Charbonnet hurt his shoulder Wk12 but returned (Yahoo Nov 29; 15 carries).",
+  "NE": "Drake Maye fractured fibula, out at least six weeks (Yahoo Nov 23); Tommy DeVito started Wk12 (CBS Nov 29).",
+  "LAC": "Justin Herbert (concussion) missed Wk12; DJ Uiagalelei started. Wk13 status pending protocol.",
   "WAS": "Croskey-Merritt (groin) played MNF Wk11: 13 of 20 RB carries (Ekeler 7, White 0; box score). Roster feed still lists him reserve, so he is listed under back. lead_back 0.50 kept (committee with Ekeler).",
   "LA": "Puka Nacua MCL surgery, out months (CBS Nov 22). Kyren Williams (toe) limited Sunday.",
   "GB": "Josh Jacobs (finger surgery Nov 13) 'unlikely to play in Week 12' (Yahoo Nov 23) and 'not expected to play' (Fantasy Alarm Nov 23); Kaleb Johnson the lead back. Re-check Wednesday's report before the 8 p.m. kickoff.",
   "PIT": "Rodgers benched for Rudolph in Wk12 (NFL.com Nov 25); Rudolph carried to Wk13 pending news.",
-  "HOU": "Woody Marks (concussion) full practice Wed, trending toward playing (RotoWire Nov 25); NBC Nov 25: No. 2 behind David Montgomery (26 carries Wk11). Marvin Harrison Jr. (hamstring) resumed practice (NBC Nov 25)."
+  "HOU": "Woody Marks (concussion) full practice Wed, trending toward playing (RotoWire Nov 25); NBC Nov 25: No. 2 behind David Montgomery (26 carries Wk11). Marvin Harrison Jr. (hamstring) resumed practice (NBC Nov 25).",
+  "SF": "Brock Purdy (mid-ankle sprain, no surgery) missed Wk12; team thinks a Wk13 return is likely but not guaranteed (Schefter via Sporting News Nov 29). Mac Jones starts if not.",
+  "CIN": "Perine 20 vs Chase Brown 18 carries over Wk11-12 (pbp): committee. Tee Higgins (hamstring) inactive Wk12; Burrow ankle soreness, did not miss a snap (NFL.com Nov 29)."
  },
  "back": [
   "Jalen Nailor",
@@ -114,7 +115,26 @@
   "Sam Darnold",
   "Jacory Croskey-Merritt"
  ],
- "qb_uncertain": {},
+ "qb_uncertain": {
+  "SF": {
+   "starter": "Brock Purdy",
+   "backup": "Mac Jones",
+   "p": 0.7,
+   "note": "mid-ankle sprain; 49ers think a Wk13 return is likely, not guaranteed (Schefter via Sporting News/NBC Nov 29)"
+  },
+  "LAC": {
+   "starter": "Justin Herbert",
+   "backup": "DJ Uiagalelei",
+   "p": 0.6,
+   "note": "concussion protocol, missed Wk12 (Yahoo/NFL.com); Uiagalelei started Wk12"
+  },
+  "ARI": {
+   "starter": "Carson Beck",
+   "backup": "Josh Johnson",
+   "p": 0.45,
+   "note": "back, inactive Wk12 (CBS Nov 29); Josh Johnson started Wk11-12"
+  }
+ },
  "lead_back": {
   "DEN": [
    "Jonah Coleman",
@@ -126,7 +146,7 @@
   ],
   "NYJ": [
    "Breece Hall",
-   0.6
+   0.5
   ],
   "NYG": [
    "Cam Skattebo",
@@ -153,6 +173,8 @@
    0.55
   ]
  },
- "committee": [],
+ "committee": [
+  "CIN"
+ ],
  "news_q": {}
 }
