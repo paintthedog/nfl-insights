@@ -1,30 +1,26 @@
 week,type,game_id,subject,market,side,line,price,model_p,legs,placed_at,market_src
-13,"Moneyline, model differs 4+ pts",2026_13_KC_LA,LA,ml,ML,,2.0,0.5799,,2026-11-30T14:17Z,nflverse
-13,"Game totals, model differs 3+ pts",2026_13_KC_LA,KC@LA,game_total,Over,43.5,1.943,0.698,,2026-11-30T14:17Z,nflverse
-13,Trend unders: prime time,2026_13_KC_LA,KC@LA,game_total,Under,43.5,1.885,0.563,,2026-11-30T14:17Z,nflverse
-13,"Moneyline, model differs 4+ pts",2026_13_CIN_CLE,CLE,ml,ML,,4.14,0.3492,,2026-11-30T14:17Z,nflverse
-13,"Game totals, model differs 3+ pts",2026_13_CIN_CLE,CIN@CLE,game_total,Over,42.5,1.909,0.6268,,2026-11-30T14:17Z,nflverse
-13,"Moneyline, model differs 4+ pts",2026_13_DET_ATL,DET,ml,ML,,1.455,0.735,,2026-11-30T14:17Z,nflverse
-13,"Moneyline, model differs 4+ pts",2026_13_GB_NO,NO,ml,ML,,3.36,0.3842,,2026-11-30T14:17Z,nflverse
-13,"Moneyline, model differs 4+ pts",2026_13_JAX_CHI,JAX,ml,ML,,2.53,0.534,,2026-11-30T14:17Z,nflverse
-13,"Game totals, model differs 3+ pts",2026_13_JAX_CHI,JAX@CHI,game_total,Under,49.5,1.877,0.5951,,2026-11-30T14:17Z,nflverse
-13,"Moneyline, model differs 4+ pts",2026_13_LAC_TB,TB,ml,ML,,1.304,0.7877,,2026-11-30T14:17Z,nflverse
-13,"Game totals, model differs 3+ pts",2026_13_LAC_TB,LAC@TB,game_total,Under,40.5,1.909,0.6211,,2026-11-30T14:17Z,nflverse
-13,"Moneyline, model differs 4+ pts",2026_13_WAS_TEN,TEN,ml,ML,,3.21,0.3783,,2026-11-30T14:17Z,nflverse
-13,"Game totals, model differs 3+ pts",2026_13_WAS_TEN,WAS@TEN,game_total,Under,49.5,1.877,0.6437,,2026-11-30T14:17Z,nflverse
-13,"Moneyline, model differs 4+ pts",2026_13_MIA_DEN,MIA,ml,ML,,8.4,0.2123,,2026-11-30T14:17Z,nflverse
-13,"Game totals, model differs 3+ pts",2026_13_MIA_DEN,MIA@DEN,game_total,Over,36.5,1.893,0.6096,,2026-11-30T14:17Z,nflverse
-13,"Moneyline, model differs 4+ pts",2026_13_PHI_ARI,ARI,ml,ML,,2.49,0.5309,,2026-11-30T14:17Z,nflverse
-13,"Game totals, model differs 3+ pts",2026_13_PHI_ARI,PHI@ARI,game_total,Over,38.5,1.943,0.6353,,2026-11-30T14:17Z,nflverse
-13,"Moneyline, model differs 4+ pts",2026_13_BUF_NE,NE,ml,ML,,5.19,0.3126,,2026-11-30T14:17Z,nflverse
-13,"Moneyline, model differs 4+ pts",2026_13_CAR_MIN,CAR,ml,ML,,3.1,0.3901,,2026-11-30T14:17Z,nflverse
-13,"Game totals, model differs 3+ pts",2026_13_CAR_MIN,CAR@MIN,game_total,Over,42.5,1.935,0.6096,,2026-11-30T14:17Z,nflverse
-13,Trend unders: prime time,2026_13_HOU_PIT,HOU@PIT,game_total,Under,41.5,1.877,0.563,,2026-11-30T14:17Z,nflverse
-13,"Moneyline, model differs 4+ pts",2026_13_DAL_SEA,DAL,ml,ML,,3.41,0.4722,,2026-11-30T14:17Z,nflverse
-13,"Game totals, model differs 3+ pts",2026_13_DAL_SEA,DAL@SEA,game_total,Under,51.5,1.877,0.6153,,2026-11-30T14:17Z,nflverse
-13,Trend unders: prime time,2026_13_DAL_SEA,DAL@SEA,game_total,Under,51.5,1.877,0.563,,2026-11-30T14:17Z,nflverse
-13,Teaser legs: small underdogs +6,2026_13_KC_LA,LA +7.5,parlay,All,,1.342,0.7743,"[{""gid"": ""2026_13_KC_LA"", ""player"": ""LA"", ""stat"": ""spread"", ""line"": 7.5, ""price"": 1.3416, ""p"": 0.7743, ""label"": ""LA +7.5""}]",2026-11-30T14:17Z,nflverse
-13,"Teasers (wide): underdogs +1 to +3, all pairs",,LA +7.5 + PIT +9,parlay,All,,1.8,0.5821,"[{""gid"": ""2026_13_KC_LA"", ""player"": ""LA"", ""stat"": ""spread"", ""line"": 7.5, ""price"": 1.3416, ""p"": 0.7743, ""label"": ""LA +7.5""}, {""gid"": ""2026_13_HOU_PIT"", ""player"": ""PIT"", ""stat"": ""spread"", ""line"": 9.0, ""price"": 1.3416, ""p"": 0.7518, ""label"": ""PIT +9""}]",2026-11-30T14:17Z,nflverse
-13,Control: random,2026_13_MIA_DEN,MIA@DEN,game_total,Under,36.5,1.935,0.3904,,2026-11-30T14:17Z,nflverse
-13,Control: random,2026_13_GB_NO,GB@NO,game_total,Under,45.5,1.862,0.485,,2026-11-30T14:17Z,nflverse
-13,Control: random,2026_13_LAC_TB,LAC@TB,game_total,Under,40.5,1.909,0.6211,,2026-11-30T14:17Z,nflverse
+13,"Moneyline, model differs 4+ pts",2026_13_KC_LA,LA,ml,ML,,2.1,0.5799,,2026-12-01T14:23Z,nflverse
+13,"Game totals, model differs 3+ pts",2026_13_KC_LA,KC@LA,game_total,Over,43.5,1.901,0.698,,2026-12-01T14:23Z,nflverse
+13,Trend unders: prime time,2026_13_KC_LA,KC@LA,game_total,Under,43.5,1.926,0.563,,2026-12-01T14:23Z,nflverse
+13,"Moneyline, model differs 4+ pts",2026_13_DET_ATL,DET,ml,ML,,1.395,0.7375,,2026-12-01T14:23Z,nflverse
+13,"Moneyline, model differs 4+ pts",2026_13_GB_NO,NO,ml,ML,,3.65,0.3871,,2026-12-01T14:23Z,nflverse
+13,"Moneyline, model differs 4+ pts",2026_13_JAX_CHI,JAX,ml,ML,,2.62,0.5371,,2026-12-01T14:23Z,nflverse
+13,"Moneyline, model differs 4+ pts",2026_13_WAS_TEN,TEN,ml,ML,,3.28,0.3783,,2026-12-01T14:23Z,nflverse
+13,"Moneyline, model differs 4+ pts",2026_13_MIA_DEN,MIA,ml,ML,,8.7,0.2123,,2026-12-01T14:23Z,nflverse
+13,"Game totals, model differs 3+ pts",2026_13_MIA_DEN,MIA@DEN,game_total,Over,35.5,1.855,0.6381,,2026-12-01T14:23Z,nflverse
+13,"Moneyline, model differs 4+ pts",2026_13_PHI_ARI,ARI,ml,ML,,2.87,0.5216,,2026-12-01T14:23Z,nflverse
+13,"Game totals, model differs 3+ pts",2026_13_PHI_ARI,PHI@ARI,game_total,Over,37.5,1.847,0.6521,,2026-12-01T14:23Z,nflverse
+13,"Moneyline, model differs 4+ pts",2026_13_BUF_NE,NE,ml,ML,,4.88,0.3154,,2026-12-01T14:23Z,nflverse
+13,"Moneyline, model differs 4+ pts",2026_13_CAR_MIN,CAR,ml,ML,,3.48,0.4111,,2026-12-01T14:23Z,nflverse
+13,"Game totals, model differs 3+ pts",2026_13_CAR_MIN,CAR@MIN,game_total,Over,43.5,1.855,0.6009,,2026-12-01T14:23Z,nflverse
+13,Trend unders: prime time,2026_13_HOU_PIT,HOU@PIT,game_total,Under,40.5,1.901,0.563,,2026-12-01T14:23Z,nflverse
+13,"Moneyline, model differs 4+ pts",2026_13_DAL_SEA,DAL,ml,ML,,3.48,0.4753,,2026-12-01T14:23Z,nflverse
+13,"Game totals, model differs 3+ pts",2026_13_DAL_SEA,DAL@SEA,game_total,Under,51.5,1.952,0.6125,,2026-12-01T14:23Z,nflverse
+13,Trend unders: prime time,2026_13_DAL_SEA,DAL@SEA,game_total,Under,51.5,1.952,0.563,,2026-12-01T14:23Z,nflverse
+13,"Teasers: small underdogs +6, 2 legs",,LA +8.5 + PIT +8.5,parlay,All,,1.8,0.5995,"[{""gid"": ""2026_13_KC_LA"", ""player"": ""LA"", ""stat"": ""spread"", ""line"": 8.5, ""price"": 1.3416, ""p"": 0.7743, ""label"": ""LA +8.5""}, {""gid"": ""2026_13_HOU_PIT"", ""player"": ""PIT"", ""stat"": ""spread"", ""line"": 8.5, ""price"": 1.3416, ""p"": 0.7743, ""label"": ""PIT +8.5""}]",2026-12-01T14:23Z,nflverse
+13,Teaser legs: small underdogs +6,2026_13_KC_LA,LA +8.5,parlay,All,,1.342,0.7743,"[{""gid"": ""2026_13_KC_LA"", ""player"": ""LA"", ""stat"": ""spread"", ""line"": 8.5, ""price"": 1.3416, ""p"": 0.7743, ""label"": ""LA +8.5""}]",2026-12-01T14:23Z,nflverse
+13,Teaser legs: small underdogs +6,2026_13_HOU_PIT,PIT +8.5,parlay,All,,1.342,0.7743,"[{""gid"": ""2026_13_HOU_PIT"", ""player"": ""PIT"", ""stat"": ""spread"", ""line"": 8.5, ""price"": 1.3416, ""p"": 0.7743, ""label"": ""PIT +8.5""}]",2026-12-01T14:23Z,nflverse
+13,"Teasers (wide): underdogs +1 to +3, all pairs",,LA +8.5 + PIT +8.5,parlay,All,,1.8,0.5995,"[{""gid"": ""2026_13_KC_LA"", ""player"": ""LA"", ""stat"": ""spread"", ""line"": 8.5, ""price"": 1.3416, ""p"": 0.7743, ""label"": ""LA +8.5""}, {""gid"": ""2026_13_HOU_PIT"", ""player"": ""PIT"", ""stat"": ""spread"", ""line"": 8.5, ""price"": 1.3416, ""p"": 0.7743, ""label"": ""PIT +8.5""}]",2026-12-01T14:23Z,nflverse
+13,Control: random,2026_13_MIA_DEN,MIA@DEN,game_total,Under,35.5,1.971,0.3619,,2026-12-01T14:23Z,nflverse
+13,Control: random,2026_13_GB_NO,GB@NO,game_total,Under,44.5,1.87,0.4521,,2026-12-01T14:23Z,nflverse
+13,Control: random,2026_13_LAC_TB,LAC@TB,game_total,Under,40.5,1.917,0.5568,,2026-12-01T14:23Z,nflverse

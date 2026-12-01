@@ -1869,11 +1869,33 @@
    "gap": -0.4,
    "move": -4.0,
    "result": "no gap"
+  },
+  {
+   "week": 12,
+   "game_id": "2026_12_CAR_TB",
+   "market": "spread",
+   "model": 5.6,
+   "line_then": 2.5,
+   "close": 3.5,
+   "gap": 3.1,
+   "move": 1.0,
+   "result": "toward"
+  },
+  {
+   "week": 12,
+   "game_id": "2026_12_CAR_TB",
+   "market": "total",
+   "model": 43.4,
+   "line_then": 43.5,
+   "close": 43.5,
+   "gap": -0.1,
+   "move": 0.0,
+   "result": "no move"
   }
  ],
  "spread": {
-  "n": 65,
-  "toward": 17,
+  "n": 66,
+  "toward": 18,
   "away": 26,
   "still": 22
  },
