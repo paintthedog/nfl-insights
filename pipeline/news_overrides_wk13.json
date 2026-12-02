@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-01T09:30 ET",
+ "asof": "2026-12-02T10:00 ET",
  "source": "Seeded 2026-11-25 from week 12 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 13 reports.",
  "out": [
   "Carter Runyon",
@@ -67,7 +67,8 @@
   "IND": "Anthony Richardson",
   "SEA": "Sam Darnold",
   "PIT": "Mason Rudolph",
-  "CLE": "Shedeur Sanders"
+  "CLE": "Shedeur Sanders",
+  "NO": "Spencer Rattler"
  },
  "next_man": {},
  "ol_out": [
@@ -77,8 +78,8 @@
   "Alijah Vera-Tucker"
  ],
  "team_notes": {
-  "KC": "Kenneth Walker III (groin) full practice Monday, first since the injury (A to Z Sports Nov 30); Emmett Johnson has led Wk10-12 (62 carries). Trey Smith (ankle) DNP Monday. Thursday at the Rams.",
-  "DEN": "Jonah Coleman the clear lead back after 58 of 75 snaps in Wk9 (Draft Sharks, Nov 9); Harvey and Badie on IR. Wk10 bye.",
+  "KC": "Kenneth Walker III (groin) full practice Mon and Tue, expected to play (Reid: 'worked all the days', Yahoo Dec 1); Bieniemy said Walker remains the starter on return. lead_back Walker 0.55; Emmett Johnson led Wk10-12. Trey Smith unlikely (Reid).",
+  "DEN": "Jonah Coleman the clear lead back; J.K. Dobbins reinstated from a one-game suspension as depth (Particle Dec 2). Harvey and Badie on IR.",
   "CHI": "RB Roschon Johnson (ankle) ruled out during Wk11 vs NO (NFL.com Nov 22).",
   "ARI": "Carson Beck (back) starts Wk13 if healthy, otherwise Kedon Slovis, not Josh Johnson (LaFleur via ESPN/CBS Nov 30). Jeremiyah Love (ankle) expected back at practice Thursday (Big Lead Dec 1).",
   "NYJ": "Backfield near even over Wk11-12: Hall 31 carries, Braelon Allen 29 (pbp); lead_back Hall 0.50.",
@@ -95,7 +96,8 @@
   "SF": "Purdy (ankle) could practice Wednesday; Shanahan: cautious but 'not a long thing' (ESPN Nov 30). Mac Jones starts if not. Deebo Samuel (shoulder) evaluated during the week.",
   "CIN": "Perine 20 vs Chase Brown 18 carries over Wk11-12 (pbp): committee. Tee Higgins (hamstring) inactive Wk12; Burrow ankle soreness, did not miss a snap (NFL.com Nov 29).",
   "CLE": "Deshaun Watson fractured tibial plateau/knee ligaments Wk12, season-ending surgery (NFL.com Nov 30). Shedeur Sanders named Wk13 starter (Browns.com Nov 30).",
-  "MIA": "WR Malik Washington torn ACL, IR (Hafley Nov 30)."
+  "MIA": "WR Malik Washington torn ACL, IR (Hafley Nov 30).",
+  "NO": "Tyler Shough (AC joint, throwing shoulder) out indefinitely; Spencer Rattler starts (The Ringer via CBS Dec 1; Athlon/Yahoo Dec 1)."
  },
  "back": [
   "Jalen Nailor",
@@ -159,8 +161,8 @@
    0.65
   ],
   "KC": [
-   "Emmett Johnson",
-   0.6
+   "Kenneth Walker III",
+   0.55
   ],
   "SEA": [
    "Zach Charbonnet",
