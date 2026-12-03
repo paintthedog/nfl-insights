@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-02T10:00 ET",
+ "asof": "2026-12-03T09:40 ET",
  "source": "Seeded 2026-12-02 from week 13 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 14 reports.",
  "out": [
   "Carter Runyon",
@@ -13,7 +13,6 @@
   "Elijah Arroyo",
   "KaVontae Turpin",
   "Tyler Badie",
-  "Romeo Doubs",
   "Najee Harris",
   "Dameon Pierce",
   "Lamar Jackson",
@@ -30,13 +29,11 @@
   "Garrett Wilson",
   "Christian Kirk",
   "Rashid Shaheed",
-  "Treylon Burks",
   "Dyami Brown",
   "Zachariah Branch",
   "Terrance Ferguson",
   "Josh Whyle",
   "David Njoku",
-  "Mack Hollins",
   "Demarcus Robinson",
   "Jaylen Wright",
   "Gardner Minshew",
@@ -45,14 +42,13 @@
   "Michael Wilson",
   "Jake Ferguson",
   "Tyler Goodson",
-  "Jordan Addison",
   "Drake Maye",
   "Dontayvion Wicks",
   "Kyler Murray",
-  "Josh Jacobs",
   "Deshaun Watson",
   "Kimani Vidal",
-  "Malik Washington"
+  "Malik Washington",
+  "Dallas Goedert"
  ],
  "p_play": {},
  "qb_start": {
@@ -74,8 +70,7 @@
  "ol_out": [
   "Josh Simmons",
   "Teven Jenkins",
-  "Trevor Penning",
-  "Alijah Vera-Tucker"
+  "Trevor Penning"
  ],
  "team_notes": {
   "KC": "Kenneth Walker III (groin) full practice Mon and Tue, expected to play (Reid: 'worked all the days', Yahoo Dec 1); Bieniemy said Walker remains the starter on return. lead_back Walker 0.55; Emmett Johnson led Wk10-12. Trey Smith unlikely (Reid).",
@@ -87,13 +82,14 @@
   "NE": "Drake Maye fractured fibula, out at least six weeks (Yahoo Nov 23); Tommy DeVito started Wk12 (CBS Nov 29).",
   "LAC": "Herbert still in concussion protocol (Chargers.com Nov 30). Kimani Vidal (knee) out at least two weeks (Harbaugh Nov 30); Hampton lead back (22 carries Wk12); Jaleel McLaughlin claimed off waivers.",
   "WAS": "Croskey-Merritt (groin) played MNF Wk11: 13 of 20 RB carries (Ekeler 7, White 0; box score). Roster feed still lists him reserve, so he is listed under back. lead_back 0.50 kept (committee with Ekeler).",
-  "GB": "Josh Jacobs (finger surgery Nov 13) 'unlikely to play in Week 12' (Yahoo Nov 23) and 'not expected to play' (Fantasy Alarm Nov 23); Kaleb Johnson the lead back. Re-check Wednesday's report before the 8 p.m. kickoff.",
+  "GB": "Josh Jacobs (finger) back at practice (limited Wed Dec 2, NBC); lead_back Jacobs 0.55 carried from Wk13 news.",
   "HOU": "Woody Marks (concussion) full practice Wed, trending toward playing (RotoWire Nov 25); NBC Nov 25: No. 2 behind David Montgomery (26 carries Wk11). Marvin Harrison Jr. (hamstring) resumed practice (NBC Nov 25).",
   "SF": "Purdy (ankle) could practice Wednesday; Shanahan: cautious but 'not a long thing' (ESPN Nov 30). Mac Jones starts if not. Deebo Samuel (shoulder) evaluated during the week.",
   "CIN": "Perine 20 vs Chase Brown 18 carries over Wk11-12 (pbp): committee. Tee Higgins (hamstring) inactive Wk12; Burrow ankle soreness, did not miss a snap (NFL.com Nov 29).",
   "CLE": "Deshaun Watson fractured tibial plateau/knee ligaments Wk12, season-ending surgery (NFL.com Nov 30). Shedeur Sanders named Wk13 starter (Browns.com Nov 30).",
   "MIA": "WR Malik Washington torn ACL, IR (Hafley Nov 30).",
-  "NO": "Tyler Shough (AC joint, throwing shoulder) out indefinitely; Spencer Rattler starts (The Ringer via CBS Dec 1; Athlon/Yahoo Dec 1)."
+  "NO": "Tyler Shough (AC joint, throwing shoulder) out indefinitely; Spencer Rattler starts (The Ringer via CBS Dec 1; Athlon/Yahoo Dec 1).",
+  "JAX": "Tuten (ankle/foot) iffy for Wk13 (Coen, NBC Dec 2); Rodriguez 12 and Abdullah 8 carries in Wk12. Committee until Tuten's Wk13 status is known."
  },
  "back": [
   "Jalen Nailor",
@@ -157,7 +153,7 @@
    0.5
   ],
   "GB": [
-   "Kaleb Johnson",
+   "Josh Jacobs",
    0.55
   ],
   "HOU": [
@@ -170,7 +166,8 @@
   ]
  },
  "committee": [
-  "CIN"
+  "CIN",
+  "JAX"
  ],
  "news_q": {}
 }
