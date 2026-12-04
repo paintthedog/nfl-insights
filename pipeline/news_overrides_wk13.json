@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-03T09:40 ET",
+ "asof": "2026-12-04T10:15 ET",
  "source": "Seeded 2026-11-25 from week 12 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 13 reports.",
  "out": [
   "Carter Runyon",
@@ -50,7 +50,12 @@
   "Malik Washington",
   "Dallas Goedert"
  ],
- "p_play": {},
+ "p_play": {
+  "Cam Skattebo": 0.3,
+  "Bhayshul Tuten": 0.35,
+  "Parker Washington": 0.35,
+  "Brenton Strange": 0.3
+ },
  "qb_start": {
   "PHI": "Joe Milton III",
   "NYG": "J.J. McCarthy",
@@ -70,31 +75,32 @@
  "ol_out": [
   "Josh Simmons",
   "Teven Jenkins",
-  "Trevor Penning"
+  "Trevor Penning",
+  "Walker Little"
  ],
  "team_notes": {
   "KC": "Kenneth Walker III (groin) full practice, no designation; plays Thursday (NFL.com Dec 2). lead_back Walker 0.55. Trey Smith, Jaylon Moore, Jalen Royals out.",
   "DEN": "Jonah Coleman the clear lead back; J.K. Dobbins reinstated from a one-game suspension as depth (Particle Dec 2). Harvey and Badie on IR.",
   "CHI": "RB Roschon Johnson (ankle) ruled out during Wk11 vs NO (NFL.com Nov 22).",
-  "ARI": "Carson Beck (back) DNP Wed; Arizona preparing for Kedon Slovis to start vs PHI (LaFleur, NFL.com Dec 2). Week 14 bye.",
+  "ARI": "Carson Beck (back) DNP Wed+Thu; Kedon Slovis expected to start vs PHI (NBC Dec 3). Week 14 bye.",
   "NYJ": "Backfield near even over Wk11-12: Hall 31 carries, Braelon Allen 29 (pbp); lead_back Hall 0.50.",
-  "NYG": "Cam Skattebo (calf) DNP Wed (RotoWire/Athlon Dec 2-3), no coach outlook yet; Tyrone Tracy's IR window opened (not yet activated). Nabers (heel) DNP.",
+  "NYG": "Cam Skattebo (calf) DNP Wed+Thu; SNY: highly unlikely to play (Dec 3). Singletary next, Tracy (IR, designated to return) limited. Nabers (heel) DNP Wed+Thu.",
   "IND": "Daniel Jones released; Anthony Richardson named starter (Colts.com).",
   "SEA": "Darnold remains the starter; Drew Lock to IR, Nick Mullens signed as backup (Seattle Times Dec 2). Charbonnet lead back.",
   "NE": "Drake Maye fractured fibula, out at least six weeks (Yahoo Nov 23); Tommy DeVito started Wk12 (CBS Nov 29).",
-  "LAC": "Herbert limited Wed, not cleared from concussion protocol (ESPN Dec 2); Uiagalelei starts if not. Vidal and Keaton Mitchell DNP; Hampton lead back.",
+  "LAC": "Herbert full practice Thu Dec 3, on track to play; must still clear concussion protocol (NBC Dec 3). Hampton lead back.",
   "WAS": "Croskey-Merritt (groin) played MNF Wk11: 13 of 20 RB carries (Ekeler 7, White 0; box score). Roster feed still lists him reserve, so he is listed under back. lead_back 0.50 kept (committee with Ekeler).",
   "LA": "Puka Nacua MCL surgery, out months (CBS Nov 22). Kyren Williams (toe) limited Sunday.",
-  "GB": "Josh Jacobs (finger surgery) limited Wed; expected to play per Rotoworld (NBC Dec 2), LaFleur: 'see how he feels', Thursday padded practice decides. lead_back Jacobs 0.55; Kaleb Johnson and Lloyd split Wk12.",
-  "PIT": "Rodgers benched for Rudolph in Wk12 (NFL.com Nov 25); Rudolph carried to Wk13 pending news.",
+  "GB": "Josh Jacobs (finger) limited Thu in a goalie glove; calls it a game-time decision, Rapoport: glove should let him play (NBC Dec 3). lead_back Jacobs 0.55.",
+  "PIT": "Rudolph starts. Jaylen Warren DNP Thu (personal); Metcalf (groin) and Pittman (foot) on the report (Steelers Depot Dec 3).",
   "HOU": "Woody Marks (concussion) full practice Wed, trending toward playing (RotoWire Nov 25); NBC Nov 25: No. 2 behind David Montgomery (26 carries Wk11). Marvin Harrison Jr. (hamstring) resumed practice (NBC Nov 25).",
-  "SF": "Purdy (ankle) limited Wed Dec 2, first practice since Wk11; Mac Jones also limited (ankle). McCaffrey, Trent Williams rest days; Deebo Samuel (shoulder) and Mike Evans DNP.",
+  "SF": "Purdy (ankle) limited Wed+Thu; Lynch: plays if he clears his markers (NBC Dec 3). Mac Jones limited (ankle). McCaffrey/Trent Williams rest days; Deebo Samuel (shoulder) and Mike Evans DNP.",
   "CIN": "Perine 20 vs Chase Brown 18 carries over Wk11-12 (pbp): committee. Tee Higgins (hamstring) inactive Wk12; Burrow ankle soreness, did not miss a snap (NFL.com Nov 29).",
   "CLE": "Deshaun Watson fractured tibial plateau/knee ligaments Wk12, season-ending surgery (NFL.com Nov 30). Shedeur Sanders named Wk13 starter (Browns.com Nov 30).",
   "MIA": "WR Malik Washington torn ACL, IR (Hafley Nov 30).",
   "NO": "Tyler Shough (AC joint, throwing shoulder) out indefinitely; Spencer Rattler starts (The Ringer via CBS Dec 1; Athlon/Yahoo Dec 1).",
   "PHI": "Dallas Goedert (shoulder) out Wk13, week to week (Rapoport, NFL.com Dec 2). DeVonta Smith DNP; Bigsby's IR window opened, Sirianni unsure he'll be ready.",
-  "JAX": "Coen: Tuten (ankle/foot) and Parker Washington 'won't do a ton' this week, iffy (NBC Dec 2); Chris Rodriguez leads with Abdullah if Tuten sits."
+  "JAX": "Tuten (ankle/foot) and Parker Washington (shoulder) DNP Wed+Thu (Jaguars report Dec 3); Coen called both iffy. Chris Rodriguez leads with Abdullah if Tuten sits. TE Brenton Strange (concussion) DNP; LT Walker Little season over."
  },
  "back": [
   "Jalen Nailor",
@@ -118,26 +124,31 @@
   "Cam Skattebo",
   "Kyle Monangai",
   "Sam Darnold",
-  "Jacory Croskey-Merritt"
+  "Jacory Croskey-Merritt",
+  "Treylon Burks",
+  "Mack Hollins",
+  "Jordan Addison",
+  "Jordan Watkins",
+  "Josh Jacobs"
  ],
  "qb_uncertain": {
   "SF": {
    "starter": "Brock Purdy",
    "backup": "Mac Jones",
-   "p": 0.7,
-   "note": "ankle; limited Wed Dec 2, first practice since Wk11 (49erswebzone/SI Dec 2-3); Mac Jones also limited (ankle)"
+   "p": 0.85,
+   "note": "ankle; limited Wed+Thu; Lynch: plays if he clears his markers (NBC Dec 3); 'seems good to go' (Yahoo Dec 4)"
   },
   "LAC": {
    "starter": "Justin Herbert",
    "backup": "DJ Uiagalelei",
-   "p": 0.5,
-   "note": "limited Wed Dec 2, still in concussion protocol; Uiagalelei starts if not cleared (ESPN/AP Dec 2)"
+   "p": 0.85,
+   "note": "full practice Thu Dec 3, on track to play if no setback; still must clear concussion protocol (NBC/Chargers.com Dec 3)"
   },
   "ARI": {
    "starter": "Carson Beck",
    "backup": "Kedon Slovis",
-   "p": 0.2,
-   "note": "back; DNP Wed, Arizona preparing for Slovis to start (LaFleur via NFL.com/NBC Dec 2); Week 14 bye"
+   "p": 0.05,
+   "note": "back; DNP Wed+Thu, 'will almost assuredly sit' - Slovis expected to start (NBC Dec 3)"
   }
  },
  "lead_back": {
@@ -186,15 +197,15 @@
   "CIN"
  ],
  "news_q": {
-  "Bhayshul Tuten": [
-   "gtd",
-   "2026-12-02",
-   "Coen: won't do a ton in practice, iffy (NBC Dec 2)"
+  "Cam Skattebo": [
+   "unlikely",
+   "2026-12-03",
+   "DNP Wed+Thu; SNY Hughes: highly unlikely to play (Yahoo Dec 3)"
   ],
-  "Parker Washington": [
-   "gtd",
-   "2026-12-02",
-   "Coen: won't do a ton in practice, iffy (NBC Dec 2)"
+  "Josh Jacobs": [
+   "expected",
+   "2026-12-03",
+   "limited Thu in a glove; Rapoport: glove should allow him to play (NBC Dec 3)"
   ]
  }
 }

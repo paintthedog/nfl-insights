@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-03T09:40 ET",
+ "asof": "2026-12-04T10:15 ET",
  "source": "Seeded 2026-12-02 from week 13 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 14 reports.",
  "out": [
   "Carter Runyon",
@@ -70,7 +70,8 @@
  "ol_out": [
   "Josh Simmons",
   "Teven Jenkins",
-  "Trevor Penning"
+  "Trevor Penning",
+  "Walker Little"
  ],
  "team_notes": {
   "KC": "Kenneth Walker III (groin) full practice Mon and Tue, expected to play (Reid: 'worked all the days', Yahoo Dec 1); Bieniemy said Walker remains the starter on return. lead_back Walker 0.55; Emmett Johnson led Wk10-12. Trey Smith unlikely (Reid).",
@@ -119,8 +120,14 @@
   "LAC": {
    "starter": "Justin Herbert",
    "backup": "DJ Uiagalelei",
-   "p": 0.5,
-   "note": "concussion protocol (Chargers.com Nov 30); carried from Wk13"
+   "p": 0.9,
+   "note": "full practice Thu Dec 3, on track for Wk13; must still clear concussion protocol (NBC Dec 3)"
+  },
+  "SF": {
+   "starter": "Brock Purdy",
+   "backup": "Mac Jones",
+   "p": 0.9,
+   "note": "ankle; limited Wed+Thu Wk13 and expected to play vs NYG (NBC Dec 3)"
   }
  },
  "lead_back": {
