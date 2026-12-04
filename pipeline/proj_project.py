@@ -126,6 +126,14 @@ for _k, _base, _cols in (("rec", "p_tgt", REC_S), ("car", "p_car", RUSH_S)):
             for c in _cols:
                 _new = (f.loc[_sel, c] * f.loc[_sel, "p_play"]).groupby(f.loc[_sel, "posteam"]).transform("sum")
                 f.loc[_sel, c] = f.loc[_sel, c] * (_old[c] / _new.where(_new > 0)).fillna(1.0)
+# Dec 3 (ADOPTED, Clinton's decision; replay 2024-26, TEST_LEDGER): fringe tight ends. Live Weeks 7-12 and the 2026 replay: TEs projected for 1-2 targets got about half of
+# that (TE2/TE3 are on the field to block), while the team TE leader was about right. Within each team's TEs, receiving is
+# multiplied by (targets / the team's top TE)^(K_TE-1); the team scaling below hands the freed volume back to everyone.
+K_TE = float(__import__("os").environ.get("SHARE_K_TE", 1.3))   # 1.5 overshot (TEs 10% under in 2024-25); 1.3 adopted
+if K_TE != 1.0:
+    _te = nq & (f.pos == "TE")
+    _b = f.loc[_te, "p_tgt"].clip(lower=0.05); _mult = (_b / _b.groupby(f.loc[_te, "posteam"]).transform("max")) ** (K_TE - 1)
+    for c in REC_S: f.loc[_te, c] = f.loc[_te, c] * _mult
 # ---- make each team add up: the pool gets POOL_FRAC of the team (the rest goes to players who aren't listed), counting
 #      a Questionable player at his chance of playing. p_* stay "if he plays" numbers.
 _q = f[f.pos == "QB"]     # a team with an uncertain starter has two quarterbacks: the team's passing line is their chance-weighted mix
@@ -139,7 +147,10 @@ for stat, qcol in [("p_tgt", "p_att"), ("p_rec", "p_cmp"), ("p_rec_yds", "p_pass
 #      took the most from the top receivers (walk-forward bias +0.23 catches / +3.7 yds for the top 20%, and over-probabilities
 #      ran ~12 pts low on DK lines). Fit on 2019-2026: actual = a + b x scaled. Removes the bias; MAE +0.7% (judgment call, see ledger).
 RECAL = {"p_rec": (-0.028, 1.054), "p_tgt": (-0.069, 1.025), "p_rec_yds": (-0.651, 1.061)}
-_wt = f.pos.isin(["WR", "TE"])
+# Dec 3 (Clinton's decision, replay 2024-26, TEST_LEDGER): OFF. The Nov 3 P_ACTIVE share-out and the Nov 14 SHARE_K_REC concentration
+# already move volume to the top pass catchers, so this boost counted that twice (live WR/TE catches ran 7-16% high). Off: catches
+# MAE -1% and lean gone in 2025-26; known cost: receiving yards read ~4-6% low. RECAL_POS="WR,TE" restores the old behavior.
+_wt = f.pos.isin([p for p in __import__("os").environ.get("RECAL_POS", "").split(",") if p])
 for _c, (_a, _b) in RECAL.items():
     f.loc[_wt, _c] = (_a + _b * f.loc[_wt, _c]).clip(lower=0)
 # QBs keep their own rushing projection; non-QBs share what's left of the team's carries

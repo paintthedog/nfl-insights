@@ -1891,18 +1891,40 @@
    "gap": -0.1,
    "move": 0.0,
    "result": "no move"
+  },
+  {
+   "week": 13,
+   "game_id": "2026_13_KC_LA",
+   "market": "spread",
+   "model": 2.7,
+   "line_then": 1.5,
+   "close": -1.5,
+   "gap": 1.2,
+   "move": -3.0,
+   "result": "away"
+  },
+  {
+   "week": 13,
+   "game_id": "2026_13_KC_LA",
+   "market": "total",
+   "model": 51.4,
+   "line_then": 45.5,
+   "close": 43.5,
+   "gap": 5.9,
+   "move": -2.0,
+   "result": "away"
   }
  ],
  "spread": {
-  "n": 66,
+  "n": 67,
   "toward": 18,
-  "away": 26,
+  "away": 27,
   "still": 22
  },
  "total": {
-  "n": 57,
+  "n": 58,
   "toward": 19,
-  "away": 21,
+  "away": 22,
   "still": 17
  }
 }
