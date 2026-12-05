@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-04T10:15 ET",
+ "asof": "2026-12-05T10:30 ET",
  "source": "Seeded 2026-11-25 from week 12 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 13 reports.",
  "out": [
   "Carter Runyon",
@@ -17,7 +17,6 @@
   "Dameon Pierce",
   "Lamar Jackson",
   "Kendrick Bourne",
-  "RJ Harvey",
   "Jeremiyah Love",
   "Tyrone Tracy Jr.",
   "Travis Etienne",
@@ -29,18 +28,14 @@
   "Garrett Wilson",
   "Christian Kirk",
   "Rashid Shaheed",
-  "Dyami Brown",
-  "Zachariah Branch",
   "Terrance Ferguson",
   "Josh Whyle",
-  "David Njoku",
   "Demarcus Robinson",
   "Jaylen Wright",
   "Gardner Minshew",
   "Malik Willis",
   "Puka Nacua",
   "Michael Wilson",
-  "Jake Ferguson",
   "Tyler Goodson",
   "Drake Maye",
   "Dontayvion Wicks",
@@ -48,13 +43,27 @@
   "Deshaun Watson",
   "Kimani Vidal",
   "Malik Washington",
-  "Dallas Goedert"
+  "Dallas Goedert",
+  "Cam Skattebo",
+  "Bhayshul Tuten",
+  "Parker Washington",
+  "Brenton Strange",
+  "Bam Knight",
+  "Colston Loveland",
+  "Jahan Dotson",
+  "Deebo Samuel",
+  "Kayshon Boutte",
+  "Malachi Corley",
+  "Antonio Williams",
+  "Luke McCaffrey",
+  "Chimere Dike",
+  "Kenny Gainwell",
+  "Derius Davis",
+  "Brenen Thompson",
+  "Carson Beck"
  ],
  "p_play": {
-  "Cam Skattebo": 0.3,
-  "Bhayshul Tuten": 0.35,
-  "Parker Washington": 0.35,
-  "Brenton Strange": 0.3
+  "Jake Ferguson": 0.5
  },
  "qb_start": {
   "PHI": "Joe Milton III",
@@ -69,7 +78,8 @@
   "SEA": "Sam Darnold",
   "PIT": "Mason Rudolph",
   "CLE": "Shedeur Sanders",
-  "NO": "Spencer Rattler"
+  "NO": "Spencer Rattler",
+  "ARI": "Kedon Slovis"
  },
  "next_man": {},
  "ol_out": [
@@ -82,25 +92,26 @@
   "KC": "Kenneth Walker III (groin) full practice, no designation; plays Thursday (NFL.com Dec 2). lead_back Walker 0.55. Trey Smith, Jaylon Moore, Jalen Royals out.",
   "DEN": "Jonah Coleman the clear lead back; J.K. Dobbins reinstated from a one-game suspension as depth (Particle Dec 2). Harvey and Badie on IR.",
   "CHI": "RB Roschon Johnson (ankle) ruled out during Wk11 vs NO (NFL.com Nov 22).",
-  "ARI": "Carson Beck (back) DNP Wed+Thu; Kedon Slovis expected to start vs PHI (NBC Dec 3). Week 14 bye.",
+  "ARI": "Carson Beck (back) out; Kedon Slovis starts (NFL.com). Bam Knight out; Allgeier leads (21 carries Wk12).",
   "NYJ": "Backfield near even over Wk11-12: Hall 31 carries, Braelon Allen 29 (pbp); lead_back Hall 0.50.",
-  "NYG": "Cam Skattebo (calf) DNP Wed+Thu; SNY: highly unlikely to play (Dec 3). Singletary next, Tracy (IR, designated to return) limited. Nabers (heel) DNP Wed+Thu.",
+  "NYG": "Skattebo (calf) out, Tracy (IR) not activated; Singletary expected to lead (Yahoo/RotoWire Dec 4). Nabers (heel) questionable after three DNPs.",
   "IND": "Daniel Jones released; Anthony Richardson named starter (Colts.com).",
   "SEA": "Darnold remains the starter; Drew Lock to IR, Nick Mullens signed as backup (Seattle Times Dec 2). Charbonnet lead back.",
   "NE": "Drake Maye fractured fibula, out at least six weeks (Yahoo Nov 23); Tommy DeVito started Wk12 (CBS Nov 29).",
-  "LAC": "Herbert full practice Thu Dec 3, on track to play; must still clear concussion protocol (NBC Dec 3). Hampton lead back.",
+  "LAC": "Herbert questionable: full Thu+Fri, awaiting final concussion clearance (PFT Dec 4). Vidal, Derius Davis, Brenen Thompson out; Njoku and Tre Harris questionable. Hampton lead back (22 carries Wk12).",
   "WAS": "Croskey-Merritt (groin) played MNF Wk11: 13 of 20 RB carries (Ekeler 7, White 0; box score). Roster feed still lists him reserve, so he is listed under back. lead_back 0.50 kept (committee with Ekeler).",
   "LA": "Puka Nacua MCL surgery, out months (CBS Nov 22). Kyren Williams (toe) limited Sunday.",
   "GB": "Josh Jacobs (finger) limited Thu in a goalie glove; calls it a game-time decision, Rapoport: glove should let him play (NBC Dec 3). lead_back Jacobs 0.55.",
-  "PIT": "Rudolph starts. Jaylen Warren DNP Thu (personal); Metcalf (groin) and Pittman (foot) on the report (Steelers Depot Dec 3).",
+  "PIT": "Rudolph starts. Jaylen Warren back at practice Friday, no designation; Metcalf cleared; Pittman and Freiermuth questionable (Steelers Depot Dec 4).",
   "HOU": "Woody Marks (concussion) full practice Wed, trending toward playing (RotoWire Nov 25); NBC Nov 25: No. 2 behind David Montgomery (26 carries Wk11). Marvin Harrison Jr. (hamstring) resumed practice (NBC Nov 25).",
-  "SF": "Purdy (ankle) limited Wed+Thu; Lynch: plays if he clears his markers (NBC Dec 3). Mac Jones limited (ankle). McCaffrey/Trent Williams rest days; Deebo Samuel (shoulder) and Mike Evans DNP.",
-  "CIN": "Perine 20 vs Chase Brown 18 carries over Wk11-12 (pbp): committee. Tee Higgins (hamstring) inactive Wk12; Burrow ankle soreness, did not miss a snap (NFL.com Nov 29).",
+  "SF": "Purdy questionable (personal): did not travel Friday, wife expecting their second child (NFL.com/Yahoo Dec 4); Mac Jones questionable (knee/oblique); Rourke third. Deebo Samuel out; Mike Evans game-time.",
+  "CIN": "Perine 20 vs Chase Brown 18 carries over Wk11-12 (pbp): committee. Tee Higgins (hamstring) inactive Wk12; Burrow ankle soreness, did not miss a snap (NFL.com Nov 29). Burrow and Higgins questionable; Taylor 'feels good' about both (Dec 4).",
   "CLE": "Deshaun Watson fractured tibial plateau/knee ligaments Wk12, season-ending surgery (NFL.com Nov 30). Shedeur Sanders named Wk13 starter (Browns.com Nov 30).",
   "MIA": "WR Malik Washington torn ACL, IR (Hafley Nov 30).",
   "NO": "Tyler Shough (AC joint, throwing shoulder) out indefinitely; Spencer Rattler starts (The Ringer via CBS Dec 1; Athlon/Yahoo Dec 1).",
   "PHI": "Dallas Goedert (shoulder) out Wk13, week to week (Rapoport, NFL.com Dec 2). DeVonta Smith DNP; Bigsby's IR window opened, Sirianni unsure he'll be ready.",
-  "JAX": "Tuten (ankle/foot) and Parker Washington (shoulder) DNP Wed+Thu (Jaguars report Dec 3); Coen called both iffy. Chris Rodriguez leads with Abdullah if Tuten sits. TE Brenton Strange (concussion) DNP; LT Walker Little season over."
+  "JAX": "Tuten, Parker Washington, Brenton Strange out (Jaguars report Dec 4). Chris Rodriguez leads with Abdullah. LT Walker Little season over.",
+  "ATL": "Penix (back) questionable: DNP Friday, MRI; Andy Dalton starts if out (Stefanski, NFL.com Dec 4). Jahan Dotson out; Zachariah Branch questionable."
  },
  "back": [
   "Jalen Nailor",
@@ -121,7 +132,6 @@
   "Emeka Egbuka",
   "Zach Charbonnet",
   "Tre Harris",
-  "Cam Skattebo",
   "Kyle Monangai",
   "Sam Darnold",
   "Jacory Croskey-Merritt",
@@ -129,26 +139,28 @@
   "Mack Hollins",
   "Jordan Addison",
   "Jordan Watkins",
-  "Josh Jacobs"
+  "Josh Jacobs",
+  "RJ Harvey",
+  "Dyami Brown"
  ],
  "qb_uncertain": {
   "SF": {
    "starter": "Brock Purdy",
    "backup": "Mac Jones",
-   "p": 0.85,
-   "note": "ankle; limited Wed+Thu; Lynch: plays if he clears his markers (NBC Dec 3); 'seems good to go' (Yahoo Dec 4)"
+   "p": 0.5,
+   "note": "personal: did not travel to New York Friday, wife expecting their second child; questionable (NFL.com/Yahoo Dec 4). Mac Jones questionable (knee/oblique, limited all week); Rourke third"
   },
   "LAC": {
    "starter": "Justin Herbert",
    "backup": "DJ Uiagalelei",
    "p": 0.85,
-   "note": "full practice Thu Dec 3, on track to play if no setback; still must clear concussion protocol (NBC/Chargers.com Dec 3)"
+   "note": "questionable; full practice Thu+Fri, awaiting final concussion clearance, signs point to playing (PFT Dec 4)"
   },
-  "ARI": {
-   "starter": "Carson Beck",
-   "backup": "Kedon Slovis",
-   "p": 0.05,
-   "note": "back; DNP Wed+Thu, 'will almost assuredly sit' - Slovis expected to start (NBC Dec 3)"
+  "ATL": {
+   "starter": "Michael Penix Jr.",
+   "backup": "Andy Dalton",
+   "p": 0.5,
+   "note": "back: added to report Friday after full Thursday practice, DNP Fri, MRI; questionable; Stefanski: Dalton 'ready to roll' (NFL.com Dec 4)"
   }
  },
  "lead_back": {
@@ -165,8 +177,8 @@
    0.5
   ],
   "NYG": [
-   "Cam Skattebo",
-   0.65
+   "Devin Singletary",
+   0.6
   ],
   "KC": [
    "Kenneth Walker III",
@@ -191,21 +203,34 @@
   "LAC": [
    "Omarion Hampton",
    0.75
+  ],
+  "JAX": [
+   "Chris Rodriguez Jr.",
+   0.55
+  ],
+  "ARI": [
+   "Tyler Allgeier",
+   0.75
   ]
  },
  "committee": [
   "CIN"
  ],
  "news_q": {
-  "Cam Skattebo": [
-   "unlikely",
-   "2026-12-03",
-   "DNP Wed+Thu; SNY Hughes: highly unlikely to play (Yahoo Dec 3)"
-  ],
   "Josh Jacobs": [
+   "gtd",
+   "2026-12-04",
+   "limited all week; LaFleur: one more practice then decide; true game-time decision (packers.com/NBC Dec 4)"
+  ],
+  "Joe Burrow": [
    "expected",
-   "2026-12-03",
-   "limited Thu in a glove; Rapoport: glove should allow him to play (NBC Dec 3)"
+   "2026-12-04",
+   "Taylor: 'I feel good' about Burrow, Higgins, Risner (RotoWire Dec 4)"
+  ],
+  "Tee Higgins": [
+   "expected",
+   "2026-12-04",
+   "Taylor: 'I feel good' (RotoWire Dec 4)"
   ]
  }
 }

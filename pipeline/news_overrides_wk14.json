@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-04T10:15 ET",
+ "asof": "2026-12-05T10:30 ET",
  "source": "Seeded 2026-12-02 from week 13 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 14 reports.",
  "out": [
   "Carter Runyon",
@@ -128,6 +128,12 @@
    "backup": "Mac Jones",
    "p": 0.9,
    "note": "ankle; limited Wed+Thu Wk13 and expected to play vs NYG (NBC Dec 3)"
+  },
+  "ATL": {
+   "starter": "Michael Penix Jr.",
+   "backup": "Andy Dalton",
+   "p": 0.75,
+   "note": "back: DNP Fri Wk13, MRI pending; questionable vs DET (NFL.com Dec 4)"
   }
  },
  "lead_back": {
