@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-05T18:55 ET",
+ "asof": "2026-12-06T09:30 ET",
  "source": "Seeded 2026-11-25 from week 12 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 13 reports.",
  "out": [
   "Carter Runyon",
@@ -81,7 +81,8 @@
   "NO": "Spencer Rattler",
   "ARI": "Kedon Slovis",
   "SF": "Brock Purdy",
-  "LAC": "Justin Herbert"
+  "LAC": "Justin Herbert",
+  "ATL": "Michael Penix Jr."
  },
  "next_man": {},
  "ol_out": [
@@ -106,14 +107,14 @@
   "GB": "Josh Jacobs (finger) limited Thu in a goalie glove; calls it a game-time decision, Rapoport: glove should let him play (NBC Dec 3). lead_back Jacobs 0.55.",
   "PIT": "Rudolph starts. Jaylen Warren back at practice Friday, no designation; Metcalf cleared; Pittman and Freiermuth questionable (Steelers Depot Dec 4).",
   "HOU": "Woody Marks (concussion) full practice Wed, trending toward playing (RotoWire Nov 25); NBC Nov 25: No. 2 behind David Montgomery (26 carries Wk11). Marvin Harrison Jr. (hamstring) resumed practice (NBC Nov 25).",
-  "SF": "Purdy cleared and will start Sunday (Shanahan Dec 4 via Heavy/Yahoo; Schefter; Garafolo via PFT/NFLTradeRumors Dec 5). Mac Jones backup. Deebo Samuel out; Mike Evans game-time.",
+  "SF": "Purdy left the team Friday for personal reasons, rejoined Saturday evening and was upgraded; expected to play at NYG (Yardbarker/NFL.com Dec 5).",
   "CIN": "Perine 20 vs Chase Brown 18 carries over Wk11-12 (pbp): committee. Tee Higgins (hamstring) inactive Wk12; Burrow ankle soreness, did not miss a snap (NFL.com Nov 29). Burrow and Higgins questionable; Taylor 'feels good' about both (Dec 4).",
   "CLE": "Deshaun Watson fractured tibial plateau/knee ligaments Wk12, season-ending surgery (NFL.com Nov 30). Shedeur Sanders named Wk13 starter (Browns.com Nov 30).",
   "MIA": "WR Malik Washington torn ACL, IR (Hafley Nov 30).",
   "NO": "Tyler Shough (AC joint, throwing shoulder) out indefinitely; Spencer Rattler starts (The Ringer via CBS Dec 1; Athlon/Yahoo Dec 1).",
   "PHI": "Dallas Goedert (shoulder) out Wk13, week to week (Rapoport, NFL.com Dec 2). DeVonta Smith DNP; Bigsby's IR window opened, Sirianni unsure he'll be ready.",
   "JAX": "Tuten, Parker Washington, Brenton Strange out (Jaguars report Dec 4). Chris Rodriguez leads with Abdullah. LT Walker Little season over.",
-  "ATL": "Penix (back) questionable: DNP Friday, MRI; Andy Dalton starts if out (Stefanski, NFL.com Dec 4). Jahan Dotson out; Zachariah Branch questionable. No MRI result reported as of Sat evening (Glory FM roundup Dec 5); stays 50%.",
+  "ATL": "Penix (back) DNP Fri but expected to start vs DET (Rapoport/Fowler Dec 6); Dalton the backup.",
   "DAL": "TE Jake Ferguson (knee/ankle) out Wk13 MNF (USA Today via Yahoo Dec 5; SI Cowboys final report Dec 5). Turpin out; Booker questionable."
  },
  "back": [
@@ -148,14 +149,7 @@
   "Brock Purdy",
   "Justin Herbert"
  ],
- "qb_uncertain": {
-  "ATL": {
-   "starter": "Michael Penix Jr.",
-   "backup": "Andy Dalton",
-   "p": 0.5,
-   "note": "back: added to report Friday after full Thursday practice, DNP Fri, MRI; questionable; Stefanski: Dalton 'ready to roll' (NFL.com Dec 4)"
-  }
- },
+ "qb_uncertain": {},
  "lead_back": {
   "DEN": [
    "Jonah Coleman",
@@ -211,19 +205,49 @@
  ],
  "news_q": {
   "Josh Jacobs": [
-   "gtd",
-   "2026-12-04",
-   "limited all week; LaFleur: one more practice then decide; true game-time decision (packers.com/NBC Dec 4)"
+   "expected",
+   "2026-12-06",
+   "Schefter: 'slated to start' vs NO (NBC Dec 6)"
   ],
   "Joe Burrow": [
    "expected",
-   "2026-12-04",
-   "Taylor: 'I feel good' about Burrow, Higgins, Risner (RotoWire Dec 4)"
+   "2026-12-06",
+   "Schefter: will start vs CLE (NBC Dec 6)"
   ],
   "Tee Higgins": [
    "expected",
-   "2026-12-04",
-   "Taylor: 'I feel good' (RotoWire Dec 4)"
+   "2026-12-06",
+   "expected to play vs CLE (NBC Dec 6)"
+  ],
+  "Pat Freiermuth": [
+   "expected",
+   "2026-12-06",
+   "expected to play vs HOU (NBC Dec 6)"
+  ],
+  "Marvin Harrison Jr.": [
+   "expected",
+   "2026-12-06",
+   "Rapoport: expected to play vs PIT (NBC Dec 6)"
+  ],
+  "Tank Dell": [
+   "expected",
+   "2026-12-06",
+   "Rapoport: expected to play vs PIT (NBC Dec 6)"
+  ],
+  "DeVonta Smith": [
+   "expected",
+   "2026-12-06",
+   "Rapoport: likely to play (NBC Dec 6)"
+  ],
+  "Malik Nabers": [
+   "expected",
+   "2026-12-06",
+   "'likely' to play vs SF (NBC Dec 6)"
+  ],
+  "Jordan Addison": [
+   "gtd",
+   "2026-12-06",
+   "remains a game-time decision vs CAR (NBC/RotoBaller Dec 6)"
   ]
  }
 }
