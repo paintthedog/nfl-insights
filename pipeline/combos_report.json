@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-05 19:21 ET",
+ "asof": "2026-12-06 07:55 ET",
  "types": [
   {
    "type": "Combo: win + lead RB yards",
@@ -6007,8 +6007,8 @@
    "type": "Combo: win + lead RB yards",
    "subject": "CIN wins + Chase Brown 25+ rush yds",
    "games": "2026_13_CIN_CLE",
-   "model_p": 0.5864,
-   "indep_p": 0.5527,
+   "model_p": 0.5803,
+   "indep_p": 0.5462,
    "status": "pending",
    "legs": [
     {
@@ -6026,8 +6026,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Joe Burrow 200+ pass yds + Ja'Marr Chase 4+ catches",
    "games": "2026_13_CIN_CLE",
-   "model_p": 0.5473,
-   "indep_p": 0.5032,
+   "model_p": 0.5417,
+   "indep_p": 0.4971,
    "status": "pending",
    "legs": [
     {
@@ -6064,8 +6064,8 @@
    "type": "Combo: favorite's RB yards + underdog's WR1 catches",
    "subject": "Chase Brown 25+ rush yds + KC Concepcion 3+ catches",
    "games": "2026_13_CIN_CLE",
-   "model_p": 0.4562,
-   "indep_p": 0.4573,
+   "model_p": 0.4513,
+   "indep_p": 0.4524,
    "status": "pending",
    "legs": [
     {
@@ -6083,8 +6083,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Joe Burrow 200+ pass yds + Mike Gesicki 1+ catches",
    "games": "2026_13_CIN_CLE",
-   "model_p": 0.5686,
-   "indep_p": 0.5379,
+   "model_p": 0.5624,
+   "indep_p": 0.5314,
    "status": "pending",
    "legs": [
     {
@@ -6102,8 +6102,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Chase Brown 25+ rush yds + Joe Burrow 200+ pass yds",
    "games": "2026_13_CIN_CLE",
-   "model_p": 0.4961,
-   "indep_p": 0.5078,
+   "model_p": 0.4843,
+   "indep_p": 0.4963,
    "status": "pending",
    "legs": [
     {
@@ -6140,8 +6140,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Quinshon Judkins 40+ rush yds + Shedeur Sanders 150+ pass yds",
    "games": "2026_13_CIN_CLE",
-   "model_p": 0.4564,
-   "indep_p": 0.4692,
+   "model_p": 0.4549,
+   "indep_p": 0.4677,
    "status": "pending",
    "legs": [
     {
@@ -6159,8 +6159,8 @@
    "type": "Combo: shootout, both QBs' yards",
    "subject": "Joe Burrow 200+ pass yds + Shedeur Sanders 150+ pass yds",
    "games": "2026_13_CIN_CLE",
-   "model_p": 0.474,
-   "indep_p": 0.4594,
+   "model_p": 0.4686,
+   "indep_p": 0.4537,
    "status": "pending",
    "legs": [
     {
@@ -6178,8 +6178,8 @@
    "type": "Combo: ground battle, both lead RBs' yards",
    "subject": "Chase Brown 25+ rush yds + Quinshon Judkins 40+ rush yds",
    "games": "2026_13_CIN_CLE",
-   "model_p": 0.5047,
-   "indep_p": 0.5186,
+   "model_p": 0.4974,
+   "indep_p": 0.5116,
    "status": "pending",
    "legs": [
     {
@@ -6197,8 +6197,8 @@
    "type": "Combo: upset, underdog wins + its RB yards",
    "subject": "CLE wins + Quinshon Judkins 40+ rush yds",
    "games": "2026_13_CIN_CLE",
-   "model_p": 0.2042,
-   "indep_p": 0.1733,
+   "model_p": 0.2045,
+   "indep_p": 0.1734,
    "status": "pending",
    "legs": [
     {
@@ -6216,8 +6216,8 @@
    "type": "Combo: blowout, favorite wins + its RB yards + underdog QB yards",
    "subject": "CIN wins + Chase Brown 25+ rush yds + Shedeur Sanders 150+ pass yds",
    "games": "2026_13_CIN_CLE",
-   "model_p": 0.3783,
-   "indep_p": 0.3658,
+   "model_p": 0.3743,
+   "indep_p": 0.3614,
    "status": "pending",
    "legs": [
     {
@@ -6258,8 +6258,8 @@
    "type": "Combo: win + likeliest TD scorer",
    "subject": "CIN wins + Ja'Marr Chase scores a TD",
    "games": "2026_13_CIN_CLE",
-   "model_p": 0.34,
-   "indep_p": 0.34,
+   "model_p": 0.3328,
+   "indep_p": 0.3328,
    "status": "pending",
    "legs": [
     {
@@ -6296,8 +6296,8 @@
    "type": "Combo: win + lead RB yards",
    "subject": "DET wins + Jahmyr Gibbs 70+ rush yds",
    "games": "2026_13_DET_ATL",
-   "model_p": 0.5548,
-   "indep_p": 0.5185,
+   "model_p": 0.5552,
+   "indep_p": 0.5189,
    "status": "pending",
    "legs": [
     {
@@ -6315,8 +6315,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Jared Goff 225+ pass yds + Amon-Ra St. Brown 5+ catches",
    "games": "2026_13_DET_ATL",
-   "model_p": 0.519,
-   "indep_p": 0.4722,
+   "model_p": 0.5169,
+   "indep_p": 0.4699,
    "status": "pending",
    "legs": [
     {
@@ -6353,8 +6353,8 @@
    "type": "Combo: favorite's RB yards + underdog's WR1 catches",
    "subject": "Jahmyr Gibbs 70+ rush yds + Drake London 5+ catches",
    "games": "2026_13_DET_ATL",
-   "model_p": 0.439,
-   "indep_p": 0.4401,
+   "model_p": 0.4393,
+   "indep_p": 0.4404,
    "status": "pending",
    "legs": [
     {
@@ -6372,8 +6372,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Jared Goff 225+ pass yds + Sam LaPorta 3+ catches",
    "games": "2026_13_DET_ATL",
-   "model_p": 0.5082,
-   "indep_p": 0.4722,
+   "model_p": 0.5385,
+   "indep_p": 0.5047,
    "status": "pending",
    "legs": [
     {
@@ -6391,8 +6391,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Jahmyr Gibbs 70+ rush yds + Jared Goff 225+ pass yds",
    "games": "2026_13_DET_ATL",
-   "model_p": 0.4804,
-   "indep_p": 0.4926,
+   "model_p": 0.4783,
+   "indep_p": 0.4905,
    "status": "pending",
    "legs": [
     {
@@ -6410,8 +6410,8 @@
    "type": "Combo: ground battle, both lead RBs' yards",
    "subject": "Jahmyr Gibbs 70+ rush yds + Bijan Robinson 70+ rush yds",
    "games": "2026_13_DET_ATL",
-   "model_p": 0.465,
-   "indep_p": 0.4803,
+   "model_p": 0.463,
+   "indep_p": 0.4783,
    "status": "pending",
    "legs": [
     {
@@ -6429,8 +6429,8 @@
    "type": "Combo: upset, underdog wins + its RB yards",
    "subject": "ATL wins + Bijan Robinson 70+ rush yds",
    "games": "2026_13_DET_ATL",
-   "model_p": 0.2137,
-   "indep_p": 0.1798,
+   "model_p": 0.213,
+   "indep_p": 0.1789,
    "status": "pending",
    "legs": [
     {
@@ -6467,8 +6467,8 @@
    "type": "Combo: win + likeliest TD scorer",
    "subject": "DET wins + Jahmyr Gibbs scores a TD",
    "games": "2026_13_DET_ATL",
-   "model_p": 0.5538,
-   "indep_p": 0.5538,
+   "model_p": 0.5523,
+   "indep_p": 0.5523,
    "status": "pending",
    "legs": [
     {
@@ -6486,8 +6486,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Spencer Rattler 175+ pass yds + Chris Olave 5+ catches",
    "games": "2026_13_GB_NO",
-   "model_p": 0.4611,
-   "indep_p": 0.4097,
+   "model_p": 0.4603,
+   "indep_p": 0.4089,
    "status": "pending",
    "legs": [
     {
@@ -6524,8 +6524,8 @@
    "type": "Combo: win + lead RB yards",
    "subject": "GB wins + Josh Jacobs 25+ rush yds",
    "games": "2026_13_GB_NO",
-   "model_p": 0.5478,
-   "indep_p": 0.5107,
+   "model_p": 0.5532,
+   "indep_p": 0.5166,
    "status": "pending",
    "legs": [
     {
@@ -6543,8 +6543,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Jordan Love 200+ pass yds + Matthew Golden 4+ catches",
    "games": "2026_13_GB_NO",
-   "model_p": 0.5244,
-   "indep_p": 0.4782,
+   "model_p": 0.522,
+   "indep_p": 0.4755,
    "status": "pending",
    "legs": [
     {
@@ -6581,8 +6581,8 @@
    "type": "Combo: favorite's RB yards + underdog's WR1 catches",
    "subject": "Josh Jacobs 25+ rush yds + Chris Olave 5+ catches",
    "games": "2026_13_GB_NO",
-   "model_p": 0.4466,
-   "indep_p": 0.4476,
+   "model_p": 0.4429,
+   "indep_p": 0.4439,
    "status": "pending",
    "legs": [
     {
@@ -6600,8 +6600,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Jordan Love 200+ pass yds + Tucker Kraft 3+ catches",
    "games": "2026_13_GB_NO",
-   "model_p": 0.5137,
-   "indep_p": 0.4782,
+   "model_p": 0.5112,
+   "indep_p": 0.4755,
    "status": "pending",
    "legs": [
     {
@@ -6619,8 +6619,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Josh Jacobs 25+ rush yds + Jordan Love 200+ pass yds",
    "games": "2026_13_GB_NO",
-   "model_p": 0.4956,
-   "indep_p": 0.5074,
+   "model_p": 0.4884,
+   "indep_p": 0.5004,
    "status": "pending",
    "legs": [
     {
@@ -6638,8 +6638,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Spencer Rattler 175+ pass yds + Noah Fant 1+ catches",
    "games": "2026_13_GB_NO",
-   "model_p": 0.5684,
-   "indep_p": 0.5409,
+   "model_p": 0.5673,
+   "indep_p": 0.5397,
    "status": "pending",
    "legs": [
     {
@@ -6657,8 +6657,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Audric Estime 40+ rush yds + Spencer Rattler 175+ pass yds",
    "games": "2026_13_GB_NO",
-   "model_p": 0.4043,
-   "indep_p": 0.4184,
+   "model_p": 0.4066,
+   "indep_p": 0.4207,
    "status": "pending",
    "legs": [
     {
@@ -6676,8 +6676,8 @@
    "type": "Combo: shootout, both QBs' yards",
    "subject": "Jordan Love 200+ pass yds + Spencer Rattler 175+ pass yds",
    "games": "2026_13_GB_NO",
-   "model_p": 0.4789,
-   "indep_p": 0.4644,
+   "model_p": 0.4755,
+   "indep_p": 0.4609,
    "status": "pending",
    "legs": [
     {
@@ -6695,8 +6695,8 @@
    "type": "Combo: ground battle, both lead RBs' yards",
    "subject": "Josh Jacobs 25+ rush yds + Audric Estime 40+ rush yds",
    "games": "2026_13_GB_NO",
-   "model_p": 0.4413,
-   "indep_p": 0.4571,
+   "model_p": 0.4409,
+   "indep_p": 0.4567,
    "status": "pending",
    "legs": [
     {
@@ -6714,8 +6714,8 @@
    "type": "Combo: upset, underdog wins + its RB yards",
    "subject": "NO wins + Audric Estime 40+ rush yds",
    "games": "2026_13_GB_NO",
-   "model_p": 0.2209,
-   "indep_p": 0.1831,
+   "model_p": 0.2119,
+   "indep_p": 0.1753,
    "status": "pending",
    "legs": [
     {
@@ -6733,8 +6733,8 @@
    "type": "Combo: blowout, favorite wins + its RB yards + underdog QB yards",
    "subject": "GB wins + Josh Jacobs 25+ rush yds + Spencer Rattler 175+ pass yds",
    "games": "2026_13_GB_NO",
-   "model_p": 0.3486,
-   "indep_p": 0.3348,
+   "model_p": 0.3517,
+   "indep_p": 0.338,
    "status": "pending",
    "legs": [
     {
@@ -6775,8 +6775,8 @@
    "type": "Combo: win + likeliest TD scorer",
    "subject": "GB wins + Josh Jacobs scores a TD",
    "games": "2026_13_GB_NO",
-   "model_p": 0.3373,
-   "indep_p": 0.3373,
+   "model_p": 0.3433,
+   "indep_p": 0.3433,
    "status": "pending",
    "legs": [
     {
@@ -6794,8 +6794,8 @@
    "type": "Combo: win + lead RB yards",
    "subject": "CHI wins + D'Andre Swift 20+ rush yds",
    "games": "2026_13_JAX_CHI",
-   "model_p": 0.4645,
-   "indep_p": 0.4243,
+   "model_p": 0.4639,
+   "indep_p": 0.4237,
    "status": "pending",
    "legs": [
     {
@@ -6813,8 +6813,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Caleb Williams 175+ pass yds + Rome Odunze 3+ catches",
    "games": "2026_13_JAX_CHI",
-   "model_p": 0.4798,
-   "indep_p": 0.4304,
+   "model_p": 0.4794,
+   "indep_p": 0.4299,
    "status": "pending",
    "legs": [
     {
@@ -6851,8 +6851,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Trevor Lawrence 175+ pass yds + Jakobi Meyers 5+ catches",
    "games": "2026_13_JAX_CHI",
-   "model_p": 0.5146,
-   "indep_p": 0.4701,
+   "model_p": 0.5102,
+   "indep_p": 0.4649,
    "status": "pending",
    "legs": [
     {
@@ -6889,8 +6889,8 @@
    "type": "Combo: favorite's RB yards + underdog's WR1 catches",
    "subject": "D'Andre Swift 20+ rush yds + Jakobi Meyers 5+ catches",
    "games": "2026_13_JAX_CHI",
-   "model_p": 0.4567,
-   "indep_p": 0.4577,
+   "model_p": 0.456,
+   "indep_p": 0.457,
    "status": "pending",
    "legs": [
     {
@@ -6908,8 +6908,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Caleb Williams 175+ pass yds + Sam Roush 1+ catches",
    "games": "2026_13_JAX_CHI",
-   "model_p": 0.5333,
-   "indep_p": 0.4992,
+   "model_p": 0.5328,
+   "indep_p": 0.4987,
    "status": "pending",
    "legs": [
     {
@@ -6927,8 +6927,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "D'Andre Swift 20+ rush yds + Caleb Williams 175+ pass yds",
    "games": "2026_13_JAX_CHI",
-   "model_p": 0.4925,
-   "indep_p": 0.5043,
+   "model_p": 0.4912,
+   "indep_p": 0.503,
    "status": "pending",
    "legs": [
     {
@@ -6946,8 +6946,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Trevor Lawrence 175+ pass yds + Nate Boerkircher 1+ catches",
    "games": "2026_13_JAX_CHI",
-   "model_p": 0.645,
-   "indep_p": 0.6205,
+   "model_p": 0.6385,
+   "indep_p": 0.6136,
    "status": "pending",
    "legs": [
     {
@@ -6965,8 +6965,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Chris Rodriguez Jr. 30+ rush yds + Trevor Lawrence 175+ pass yds",
    "games": "2026_13_JAX_CHI",
-   "model_p": 0.5217,
-   "indep_p": 0.5327,
+   "model_p": 0.5113,
+   "indep_p": 0.5226,
    "status": "pending",
    "legs": [
     {
@@ -6984,8 +6984,8 @@
    "type": "Combo: shootout, both QBs' yards",
    "subject": "Caleb Williams 175+ pass yds + Trevor Lawrence 175+ pass yds",
    "games": "2026_13_JAX_CHI",
-   "model_p": 0.5308,
-   "indep_p": 0.5179,
+   "model_p": 0.5248,
+   "indep_p": 0.5117,
    "status": "pending",
    "legs": [
     {
@@ -7003,8 +7003,8 @@
    "type": "Combo: ground battle, both lead RBs' yards",
    "subject": "D'Andre Swift 20+ rush yds + Chris Rodriguez Jr. 30+ rush yds",
    "games": "2026_13_JAX_CHI",
-   "model_p": 0.5048,
-   "indep_p": 0.5187,
+   "model_p": 0.4997,
+   "indep_p": 0.5137,
    "status": "pending",
    "legs": [
     {
@@ -7022,8 +7022,8 @@
    "type": "Combo: upset, underdog wins + its RB yards",
    "subject": "JAX wins + Chris Rodriguez Jr. 30+ rush yds",
    "games": "2026_13_JAX_CHI",
-   "model_p": 0.3383,
-   "indep_p": 0.2979,
+   "model_p": 0.3363,
+   "indep_p": 0.2955,
    "status": "pending",
    "legs": [
     {
@@ -7041,8 +7041,8 @@
    "type": "Combo: blowout, favorite wins + its RB yards + underdog QB yards",
    "subject": "CHI wins + D'Andre Swift 20+ rush yds + Trevor Lawrence 175+ pass yds",
    "games": "2026_13_JAX_CHI",
-   "model_p": 0.3385,
-   "indep_p": 0.3191,
+   "model_p": 0.3341,
+   "indep_p": 0.3151,
    "status": "pending",
    "legs": [
     {
@@ -7083,8 +7083,8 @@
    "type": "Combo: win + likeliest TD scorer",
    "subject": "CHI wins + D'Andre Swift scores a TD",
    "games": "2026_13_JAX_CHI",
-   "model_p": 0.2578,
-   "indep_p": 0.2578,
+   "model_p": 0.252,
+   "indep_p": 0.252,
    "status": "pending",
    "legs": [
     {
@@ -7102,8 +7102,8 @@
    "type": "Combo: win + lead RB yards",
    "subject": "TB wins + Bucky Irving 70+ rush yds",
    "games": "2026_13_LAC_TB",
-   "model_p": 0.5178,
-   "indep_p": 0.4784,
+   "model_p": 0.5143,
+   "indep_p": 0.4747,
    "status": "pending",
    "legs": [
     {
@@ -7121,8 +7121,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Baker Mayfield 175+ pass yds + Chris Godwin Jr. 3+ catches",
    "games": "2026_13_LAC_TB",
-   "model_p": 0.5203,
-   "indep_p": 0.4744,
+   "model_p": 0.5166,
+   "indep_p": 0.4705,
    "status": "pending",
    "legs": [
     {
@@ -7157,10 +7157,10 @@
   {
    "week": 13,
    "type": "Combo: QB yards + WR1 catches",
-   "subject": "Justin Herbert 150+ pass yds + Ladd McConkey 2+ catches",
+   "subject": "Justin Herbert 150+ pass yds + Tre Harris 2+ catches",
    "games": "2026_13_LAC_TB",
-   "model_p": 0.5524,
-   "indep_p": 0.511,
+   "model_p": 0.5497,
+   "indep_p": 0.5082,
    "status": "pending",
    "legs": [
     {
@@ -7168,7 +7168,7 @@
      "r": "pending"
     },
     {
-     "t": "Ladd McConkey 2+ catches",
+     "t": "Tre Harris 2+ catches",
      "r": "pending"
     }
    ]
@@ -7176,18 +7176,18 @@
   {
    "week": 13,
    "type": "Combo: top two pass catchers",
-   "subject": "Ladd McConkey 2+ catches + Tre Harris 3+ catches",
+   "subject": "Tre Harris 2+ catches + Ladd McConkey 2+ catches",
    "games": "2026_13_LAC_TB",
-   "model_p": 0.4859,
-   "indep_p": 0.4844,
+   "model_p": 0.6018,
+   "indep_p": 0.6006,
    "status": "pending",
    "legs": [
     {
-     "t": "Ladd McConkey 2+ catches",
+     "t": "Tre Harris 2+ catches",
      "r": "pending"
     },
     {
-     "t": "Tre Harris 3+ catches",
+     "t": "Ladd McConkey 2+ catches",
      "r": "pending"
     }
    ]
@@ -7195,10 +7195,10 @@
   {
    "week": 13,
    "type": "Combo: favorite's RB yards + underdog's WR1 catches",
-   "subject": "Bucky Irving 70+ rush yds + Ladd McConkey 2+ catches",
+   "subject": "Bucky Irving 70+ rush yds + Tre Harris 2+ catches",
    "games": "2026_13_LAC_TB",
-   "model_p": 0.5315,
-   "indep_p": 0.5323,
+   "model_p": 0.5388,
+   "indep_p": 0.5397,
    "status": "pending",
    "legs": [
     {
@@ -7206,7 +7206,7 @@
      "r": "pending"
     },
     {
-     "t": "Ladd McConkey 2+ catches",
+     "t": "Tre Harris 2+ catches",
      "r": "pending"
     }
    ]
@@ -7216,8 +7216,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Baker Mayfield 175+ pass yds + Cade Otton 2+ catches",
    "games": "2026_13_LAC_TB",
-   "model_p": 0.5096,
-   "indep_p": 0.4744,
+   "model_p": 0.5059,
+   "indep_p": 0.4705,
    "status": "pending",
    "legs": [
     {
@@ -7235,8 +7235,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Bucky Irving 70+ rush yds + Baker Mayfield 175+ pass yds",
    "games": "2026_13_LAC_TB",
-   "model_p": 0.4361,
-   "indep_p": 0.4494,
+   "model_p": 0.4387,
+   "indep_p": 0.4519,
    "status": "pending",
    "legs": [
     {
@@ -7254,8 +7254,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Justin Herbert 150+ pass yds + Charlie Kolar 1+ catches",
    "games": "2026_13_LAC_TB",
-   "model_p": 0.5428,
-   "indep_p": 0.511,
+   "model_p": 0.5685,
+   "indep_p": 0.541,
    "status": "pending",
    "legs": [
     {
@@ -7273,8 +7273,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Omarion Hampton 40+ rush yds + Justin Herbert 150+ pass yds",
    "games": "2026_13_LAC_TB",
-   "model_p": 0.4681,
-   "indep_p": 0.4804,
+   "model_p": 0.4664,
+   "indep_p": 0.4788,
    "status": "pending",
    "legs": [
     {
@@ -7292,8 +7292,8 @@
    "type": "Combo: shootout, both QBs' yards",
    "subject": "Baker Mayfield 175+ pass yds + Justin Herbert 150+ pass yds",
    "games": "2026_13_LAC_TB",
-   "model_p": 0.4469,
-   "indep_p": 0.4314,
+   "model_p": 0.4411,
+   "indep_p": 0.4255,
    "status": "pending",
    "legs": [
     {
@@ -7311,8 +7311,8 @@
    "type": "Combo: ground battle, both lead RBs' yards",
    "subject": "Bucky Irving 70+ rush yds + Omarion Hampton 40+ rush yds",
    "games": "2026_13_LAC_TB",
-   "model_p": 0.486,
-   "indep_p": 0.5005,
+   "model_p": 0.4943,
+   "indep_p": 0.5085,
    "status": "pending",
    "legs": [
     {
@@ -7330,8 +7330,8 @@
    "type": "Combo: upset, underdog wins + its RB yards",
    "subject": "LAC wins + Omarion Hampton 40+ rush yds",
    "games": "2026_13_LAC_TB",
-   "model_p": 0.2547,
-   "indep_p": 0.2211,
+   "model_p": 0.2669,
+   "indep_p": 0.2325,
    "status": "pending",
    "legs": [
     {
@@ -7349,8 +7349,8 @@
    "type": "Combo: blowout, favorite wins + its RB yards + underdog QB yards",
    "subject": "TB wins + Bucky Irving 70+ rush yds + Justin Herbert 150+ pass yds",
    "games": "2026_13_LAC_TB",
-   "model_p": 0.331,
-   "indep_p": 0.3155,
+   "model_p": 0.3264,
+   "indep_p": 0.3112,
    "status": "pending",
    "legs": [
     {
@@ -7370,7 +7370,7 @@
   {
    "week": 13,
    "type": "Combo: WR1 duel, both top receivers' catches",
-   "subject": "Chris Godwin Jr. 3+ catches + Ladd McConkey 2+ catches",
+   "subject": "Chris Godwin Jr. 3+ catches + Tre Harris 2+ catches",
    "games": "2026_13_LAC_TB",
    "model_p": 0.5658,
    "indep_p": 0.5619,
@@ -7381,7 +7381,7 @@
      "r": "pending"
     },
     {
-     "t": "Ladd McConkey 2+ catches",
+     "t": "Tre Harris 2+ catches",
      "r": "pending"
     }
    ]
@@ -7391,8 +7391,8 @@
    "type": "Combo: win + likeliest TD scorer",
    "subject": "TB wins + Bucky Irving scores a TD",
    "games": "2026_13_LAC_TB",
-   "model_p": 0.4297,
-   "indep_p": 0.4297,
+   "model_p": 0.4137,
+   "indep_p": 0.4137,
    "status": "pending",
    "legs": [
     {
@@ -7410,8 +7410,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "J.J. McCarthy 150+ pass yds + Malachi Fields 3+ catches",
    "games": "2026_13_SF_NYG",
-   "model_p": 0.5027,
-   "indep_p": 0.4563,
+   "model_p": 0.5054,
+   "indep_p": 0.4593,
    "status": "pending",
    "legs": [
     {
@@ -7448,8 +7448,8 @@
    "type": "Combo: win + lead RB yards",
    "subject": "SF wins + Christian McCaffrey 40+ rush yds",
    "games": "2026_13_SF_NYG",
-   "model_p": 0.5344,
-   "indep_p": 0.4975,
+   "model_p": 0.5429,
+   "indep_p": 0.5071,
    "status": "pending",
    "legs": [
     {
@@ -7465,14 +7465,14 @@
   {
    "week": 13,
    "type": "Combo: QB yards + WR1 catches",
-   "subject": "Brock Purdy 175+ pass yds + Keenan Allen 3+ catches",
+   "subject": "Brock Purdy 200+ pass yds + Keenan Allen 3+ catches",
    "games": "2026_13_SF_NYG",
-   "model_p": 0.545,
-   "indep_p": 0.5013,
+   "model_p": 0.4847,
+   "indep_p": 0.4351,
    "status": "pending",
    "legs": [
     {
-     "t": "Brock Purdy 175+ pass yds",
+     "t": "Brock Purdy 200+ pass yds",
      "r": "pending"
     },
     {
@@ -7505,8 +7505,8 @@
    "type": "Combo: favorite's RB yards + underdog's WR1 catches",
    "subject": "Christian McCaffrey 40+ rush yds + Malachi Fields 3+ catches",
    "games": "2026_13_SF_NYG",
-   "model_p": 0.4115,
-   "indep_p": 0.4126,
+   "model_p": 0.4122,
+   "indep_p": 0.4134,
    "status": "pending",
    "legs": [
     {
@@ -7522,14 +7522,14 @@
   {
    "week": 13,
    "type": "Combo: QB yards + top TE catches",
-   "subject": "Brock Purdy 175+ pass yds + George Kittle 4+ catches",
+   "subject": "Brock Purdy 200+ pass yds + George Kittle 4+ catches",
    "games": "2026_13_SF_NYG",
-   "model_p": 0.5698,
-   "indep_p": 0.5384,
+   "model_p": 0.5029,
+   "indep_p": 0.4673,
    "status": "pending",
    "legs": [
     {
-     "t": "Brock Purdy 175+ pass yds",
+     "t": "Brock Purdy 200+ pass yds",
      "r": "pending"
     },
     {
@@ -7541,10 +7541,10 @@
   {
    "week": 13,
    "type": "Combo: lead RB yards + own QB yards",
-   "subject": "Christian McCaffrey 40+ rush yds + Brock Purdy 175+ pass yds",
+   "subject": "Christian McCaffrey 40+ rush yds + Brock Purdy 200+ pass yds",
    "games": "2026_13_SF_NYG",
-   "model_p": 0.4783,
-   "indep_p": 0.4903,
+   "model_p": 0.4124,
+   "indep_p": 0.4263,
    "status": "pending",
    "legs": [
     {
@@ -7552,7 +7552,7 @@
      "r": "pending"
     },
     {
-     "t": "Brock Purdy 175+ pass yds",
+     "t": "Brock Purdy 200+ pass yds",
      "r": "pending"
     }
    ]
@@ -7562,8 +7562,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "J.J. McCarthy 150+ pass yds + Isaiah Likely 3+ catches",
    "games": "2026_13_SF_NYG",
-   "model_p": 0.5615,
-   "indep_p": 0.5293,
+   "model_p": 0.5647,
+   "indep_p": 0.5328,
    "status": "pending",
    "legs": [
     {
@@ -7581,8 +7581,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Devin Singletary 30+ rush yds + J.J. McCarthy 150+ pass yds",
    "games": "2026_13_SF_NYG",
-   "model_p": 0.5014,
-   "indep_p": 0.513,
+   "model_p": 0.4945,
+   "indep_p": 0.5063,
    "status": "pending",
    "legs": [
     {
@@ -7598,14 +7598,14 @@
   {
    "week": 13,
    "type": "Combo: shootout, both QBs' yards",
-   "subject": "Brock Purdy 175+ pass yds + J.J. McCarthy 150+ pass yds",
+   "subject": "Brock Purdy 200+ pass yds + J.J. McCarthy 150+ pass yds",
    "games": "2026_13_SF_NYG",
-   "model_p": 0.5545,
-   "indep_p": 0.5422,
+   "model_p": 0.4877,
+   "indep_p": 0.4737,
    "status": "pending",
    "legs": [
     {
-     "t": "Brock Purdy 175+ pass yds",
+     "t": "Brock Purdy 200+ pass yds",
      "r": "pending"
     },
     {
@@ -7619,8 +7619,8 @@
    "type": "Combo: ground battle, both lead RBs' yards",
    "subject": "Christian McCaffrey 40+ rush yds + Devin Singletary 30+ rush yds",
    "games": "2026_13_SF_NYG",
-   "model_p": 0.4481,
-   "indep_p": 0.4639,
+   "model_p": 0.4396,
+   "indep_p": 0.4556,
    "status": "pending",
    "legs": [
     {
@@ -7638,8 +7638,8 @@
    "type": "Combo: upset, underdog wins + its RB yards",
    "subject": "NYG wins + Devin Singletary 30+ rush yds",
    "games": "2026_13_SF_NYG",
-   "model_p": 0.2045,
-   "indep_p": 0.1731,
+   "model_p": 0.1918,
+   "indep_p": 0.1607,
    "status": "pending",
    "legs": [
     {
@@ -7657,8 +7657,8 @@
    "type": "Combo: blowout, favorite wins + its RB yards + underdog QB yards",
    "subject": "SF wins + Christian McCaffrey 40+ rush yds + J.J. McCarthy 150+ pass yds",
    "games": "2026_13_SF_NYG",
-   "model_p": 0.3821,
-   "indep_p": 0.3632,
+   "model_p": 0.3912,
+   "indep_p": 0.3727,
    "status": "pending",
    "legs": [
     {
@@ -7699,8 +7699,8 @@
    "type": "Combo: win + likeliest TD scorer",
    "subject": "SF wins + Christian McCaffrey scores a TD",
    "games": "2026_13_SF_NYG",
-   "model_p": 0.3994,
-   "indep_p": 0.3994,
+   "model_p": 0.4202,
+   "indep_p": 0.4202,
    "status": "pending",
    "legs": [
     {
@@ -7718,8 +7718,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Cam Ward 150+ pass yds + Carnell Tate 4+ catches",
    "games": "2026_13_WAS_TEN",
-   "model_p": 0.5194,
-   "indep_p": 0.4735,
+   "model_p": 0.519,
+   "indep_p": 0.473,
    "status": "pending",
    "legs": [
     {
@@ -7756,8 +7756,8 @@
    "type": "Combo: win + lead RB yards",
    "subject": "WAS wins + Jacory Croskey-Merritt 25+ rush yds",
    "games": "2026_13_WAS_TEN",
-   "model_p": 0.4884,
-   "indep_p": 0.4474,
+   "model_p": 0.4876,
+   "indep_p": 0.4465,
    "status": "pending",
    "legs": [
     {
@@ -7775,7 +7775,7 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Jayden Daniels 175+ pass yds + Stefon Diggs 4+ catches",
    "games": "2026_13_WAS_TEN",
-   "model_p": 0.4654,
+   "model_p": 0.4653,
    "indep_p": 0.4144,
    "status": "pending",
    "legs": [
@@ -7813,8 +7813,8 @@
    "type": "Combo: favorite's RB yards + underdog's WR1 catches",
    "subject": "Jacory Croskey-Merritt 25+ rush yds + Carnell Tate 4+ catches",
    "games": "2026_13_WAS_TEN",
-   "model_p": 0.5065,
-   "indep_p": 0.5075,
+   "model_p": 0.5055,
+   "indep_p": 0.5065,
    "status": "pending",
    "legs": [
     {
@@ -7851,8 +7851,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Jacory Croskey-Merritt 25+ rush yds + Jayden Daniels 175+ pass yds",
    "games": "2026_13_WAS_TEN",
-   "model_p": 0.4512,
-   "indep_p": 0.4642,
+   "model_p": 0.4502,
+   "indep_p": 0.4632,
    "status": "pending",
    "legs": [
     {
@@ -7870,8 +7870,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Cam Ward 150+ pass yds + Gunnar Helm 3+ catches",
    "games": "2026_13_WAS_TEN",
-   "model_p": 0.4478,
-   "indep_p": 0.4082,
+   "model_p": 0.4474,
+   "indep_p": 0.4078,
    "status": "pending",
    "legs": [
     {
@@ -7889,8 +7889,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Tony Pollard 50+ rush yds + Cam Ward 150+ pass yds",
    "games": "2026_13_WAS_TEN",
-   "model_p": 0.4791,
-   "indep_p": 0.491,
+   "model_p": 0.4742,
+   "indep_p": 0.4862,
    "status": "pending",
    "legs": [
     {
@@ -7908,8 +7908,8 @@
    "type": "Combo: shootout, both QBs' yards",
    "subject": "Jayden Daniels 175+ pass yds + Cam Ward 150+ pass yds",
    "games": "2026_13_WAS_TEN",
-   "model_p": 0.4485,
-   "indep_p": 0.4331,
+   "model_p": 0.4479,
+   "indep_p": 0.4325,
    "status": "pending",
    "legs": [
     {
@@ -7927,8 +7927,8 @@
    "type": "Combo: ground battle, both lead RBs' yards",
    "subject": "Jacory Croskey-Merritt 25+ rush yds + Tony Pollard 50+ rush yds",
    "games": "2026_13_WAS_TEN",
-   "model_p": 0.5127,
-   "indep_p": 0.5263,
+   "model_p": 0.5069,
+   "indep_p": 0.5207,
    "status": "pending",
    "legs": [
     {
@@ -7946,8 +7946,8 @@
    "type": "Combo: upset, underdog wins + its RB yards",
    "subject": "TEN wins + Tony Pollard 50+ rush yds",
    "games": "2026_13_WAS_TEN",
-   "model_p": 0.3061,
-   "indep_p": 0.2713,
+   "model_p": 0.3043,
+   "indep_p": 0.269,
    "status": "pending",
    "legs": [
     {
@@ -7965,8 +7965,8 @@
    "type": "Combo: blowout, favorite wins + its RB yards + underdog QB yards",
    "subject": "WAS wins + Jacory Croskey-Merritt 25+ rush yds + Cam Ward 150+ pass yds",
    "games": "2026_13_WAS_TEN",
-   "model_p": 0.3075,
-   "indep_p": 0.2922,
+   "model_p": 0.3066,
+   "indep_p": 0.2913,
    "status": "pending",
    "legs": [
     {
@@ -8026,8 +8026,8 @@
    "type": "Combo: win + lead RB yards",
    "subject": "DEN wins + Jonah Coleman 40+ rush yds",
    "games": "2026_13_MIA_DEN",
-   "model_p": 0.65,
-   "indep_p": 0.6325,
+   "model_p": 0.6413,
+   "indep_p": 0.6238,
    "status": "pending",
    "legs": [
     {
@@ -8045,8 +8045,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Bo Nix 150+ pass yds + Jaylen Waddle 2+ catches",
    "games": "2026_13_MIA_DEN",
-   "model_p": 0.6158,
-   "indep_p": 0.5785,
+   "model_p": 0.6257,
+   "indep_p": 0.5893,
    "status": "pending",
    "legs": [
     {
@@ -8083,8 +8083,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Kyle McCord 150+ pass yds + Caleb Douglas 3+ catches",
    "games": "2026_13_MIA_DEN",
-   "model_p": 0.4719,
-   "indep_p": 0.4217,
+   "model_p": 0.4712,
+   "indep_p": 0.4209,
    "status": "pending",
    "legs": [
     {
@@ -8121,8 +8121,8 @@
    "type": "Combo: favorite's RB yards + underdog's WR1 catches",
    "subject": "Jonah Coleman 40+ rush yds + Caleb Douglas 3+ catches",
    "games": "2026_13_MIA_DEN",
-   "model_p": 0.463,
-   "indep_p": 0.4641,
+   "model_p": 0.4566,
+   "indep_p": 0.4577,
    "status": "pending",
    "legs": [
     {
@@ -8140,8 +8140,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Bo Nix 150+ pass yds + Evan Engram 2+ catches",
    "games": "2026_13_MIA_DEN",
-   "model_p": 0.5372,
-   "indep_p": 0.5039,
+   "model_p": 0.5456,
+   "indep_p": 0.5133,
    "status": "pending",
    "legs": [
     {
@@ -8159,8 +8159,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Jonah Coleman 40+ rush yds + Bo Nix 150+ pass yds",
    "games": "2026_13_MIA_DEN",
-   "model_p": 0.5017,
-   "indep_p": 0.5132,
+   "model_p": 0.5043,
+   "indep_p": 0.5156,
    "status": "pending",
    "legs": [
     {
@@ -8178,8 +8178,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Kyle McCord 150+ pass yds + Greg Dulcich 3+ catches",
    "games": "2026_13_MIA_DEN",
-   "model_p": 0.431,
-   "indep_p": 0.3904,
+   "model_p": 0.4303,
+   "indep_p": 0.3897,
    "status": "pending",
    "legs": [
     {
@@ -8197,8 +8197,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Ollie Gordon II 60+ rush yds + Kyle McCord 150+ pass yds",
    "games": "2026_13_MIA_DEN",
-   "model_p": 0.3995,
-   "indep_p": 0.4137,
+   "model_p": 0.4002,
+   "indep_p": 0.4144,
    "status": "pending",
    "legs": [
     {
@@ -8216,8 +8216,8 @@
    "type": "Combo: shootout, both QBs' yards",
    "subject": "Bo Nix 150+ pass yds + Kyle McCord 150+ pass yds",
    "games": "2026_13_MIA_DEN",
-   "model_p": 0.4802,
-   "indep_p": 0.4663,
+   "model_p": 0.4876,
+   "indep_p": 0.4741,
    "status": "pending",
    "legs": [
     {
@@ -8235,8 +8235,8 @@
    "type": "Combo: ground battle, both lead RBs' yards",
    "subject": "Jonah Coleman 40+ rush yds + Ollie Gordon II 60+ rush yds",
    "games": "2026_13_MIA_DEN",
-   "model_p": 0.4392,
-   "indep_p": 0.4553,
+   "model_p": 0.4344,
+   "indep_p": 0.4506,
    "status": "pending",
    "legs": [
     {
@@ -8254,8 +8254,8 @@
    "type": "Combo: upset, underdog wins + its RB yards",
    "subject": "MIA wins + Ollie Gordon II 60+ rush yds",
    "games": "2026_13_MIA_DEN",
-   "model_p": 0.0677,
-   "indep_p": 0.053,
+   "model_p": 0.0679,
+   "indep_p": 0.0532,
    "status": "pending",
    "legs": [
     {
@@ -8273,8 +8273,8 @@
    "type": "Combo: blowout, favorite wins + its RB yards + underdog QB yards",
    "subject": "DEN wins + Jonah Coleman 40+ rush yds + Kyle McCord 150+ pass yds",
    "games": "2026_13_MIA_DEN",
-   "model_p": 0.4009,
-   "indep_p": 0.3951,
+   "model_p": 0.3947,
+   "indep_p": 0.3889,
    "status": "pending",
    "legs": [
     {
@@ -8315,8 +8315,8 @@
    "type": "Combo: win + likeliest TD scorer",
    "subject": "DEN wins + Jonah Coleman scores a TD",
    "games": "2026_13_MIA_DEN",
-   "model_p": 0.5364,
-   "indep_p": 0.5364,
+   "model_p": 0.5354,
+   "indep_p": 0.5354,
    "status": "pending",
    "legs": [
     {
@@ -8334,8 +8334,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Kedon Slovis 200+ pass yds + Harrison Wallace III 3+ catches",
    "games": "2026_13_PHI_ARI",
-   "model_p": 0.491,
-   "indep_p": 0.4419,
+   "model_p": 0.4941,
+   "indep_p": 0.4452,
    "status": "pending",
    "legs": [
     {
@@ -8372,8 +8372,8 @@
    "type": "Combo: win + lead RB yards",
    "subject": "PHI wins + Saquon Barkley 25+ rush yds",
    "games": "2026_13_PHI_ARI",
-   "model_p": 0.4849,
-   "indep_p": 0.4438,
+   "model_p": 0.4841,
+   "indep_p": 0.4429,
    "status": "pending",
    "legs": [
     {
@@ -8391,8 +8391,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Joe Milton III 150+ pass yds + Makai Lemon 3+ catches",
    "games": "2026_13_PHI_ARI",
-   "model_p": 0.5014,
-   "indep_p": 0.4548,
+   "model_p": 0.5132,
+   "indep_p": 0.4684,
    "status": "pending",
    "legs": [
     {
@@ -8429,8 +8429,8 @@
    "type": "Combo: favorite's RB yards + underdog's WR1 catches",
    "subject": "Saquon Barkley 25+ rush yds + Harrison Wallace III 3+ catches",
    "games": "2026_13_PHI_ARI",
-   "model_p": 0.4733,
-   "indep_p": 0.4743,
+   "model_p": 0.4724,
+   "indep_p": 0.4734,
    "status": "pending",
    "legs": [
     {
@@ -8448,8 +8448,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Saquon Barkley 25+ rush yds + Joe Milton III 150+ pass yds",
    "games": "2026_13_PHI_ARI",
-   "model_p": 0.4997,
-   "indep_p": 0.5114,
+   "model_p": 0.5145,
+   "indep_p": 0.5257,
    "status": "pending",
    "legs": [
     {
@@ -8467,8 +8467,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Kedon Slovis 200+ pass yds + Trey McBride 7+ catches",
    "games": "2026_13_PHI_ARI",
-   "model_p": 0.4797,
-   "indep_p": 0.4419,
+   "model_p": 0.4828,
+   "indep_p": 0.4452,
    "status": "pending",
    "legs": [
     {
@@ -8486,8 +8486,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Tyler Allgeier 40+ rush yds + Kedon Slovis 200+ pass yds",
    "games": "2026_13_PHI_ARI",
-   "model_p": 0.4385,
-   "indep_p": 0.4518,
+   "model_p": 0.4365,
+   "indep_p": 0.4498,
    "status": "pending",
    "legs": [
     {
@@ -8505,8 +8505,8 @@
    "type": "Combo: shootout, both QBs' yards",
    "subject": "Joe Milton III 150+ pass yds + Kedon Slovis 200+ pass yds",
    "games": "2026_13_PHI_ARI",
-   "model_p": 0.4904,
-   "indep_p": 0.4764,
+   "model_p": 0.5077,
+   "indep_p": 0.4943,
    "status": "pending",
    "legs": [
     {
@@ -8524,8 +8524,8 @@
    "type": "Combo: ground battle, both lead RBs' yards",
    "subject": "Saquon Barkley 25+ rush yds + Tyler Allgeier 40+ rush yds",
    "games": "2026_13_PHI_ARI",
-   "model_p": 0.4699,
-   "indep_p": 0.485,
+   "model_p": 0.4631,
+   "indep_p": 0.4784,
    "status": "pending",
    "legs": [
     {
@@ -8543,8 +8543,8 @@
    "type": "Combo: upset, underdog wins + its RB yards",
    "subject": "ARI wins + Tyler Allgeier 40+ rush yds",
    "games": "2026_13_PHI_ARI",
-   "model_p": 0.294,
-   "indep_p": 0.2543,
+   "model_p": 0.2915,
+   "indep_p": 0.2514,
    "status": "pending",
    "legs": [
     {
@@ -8562,8 +8562,8 @@
    "type": "Combo: blowout, favorite wins + its RB yards + underdog QB yards",
    "subject": "PHI wins + Saquon Barkley 25+ rush yds + Kedon Slovis 200+ pass yds",
    "games": "2026_13_PHI_ARI",
-   "model_p": 0.3058,
-   "indep_p": 0.2905,
+   "model_p": 0.3077,
+   "indep_p": 0.2921,
    "status": "pending",
    "legs": [
     {
@@ -8604,8 +8604,8 @@
    "type": "Combo: win + likeliest TD scorer",
    "subject": "PHI wins + Trey McBride scores a TD",
    "games": "2026_13_PHI_ARI",
-   "model_p": 0.2671,
-   "indep_p": 0.2671,
+   "model_p": 0.2722,
+   "indep_p": 0.2722,
    "status": "pending",
    "legs": [
     {
@@ -9239,8 +9239,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Mason Rudolph 150+ pass yds + DK Metcalf 2+ catches",
    "games": "2026_13_HOU_PIT",
-   "model_p": 0.4515,
-   "indep_p": 0.4004,
+   "model_p": 0.4513,
+   "indep_p": 0.4002,
    "status": "pending",
    "legs": [
     {
@@ -9277,8 +9277,8 @@
    "type": "Combo: win + lead RB yards",
    "subject": "HOU wins + David Montgomery 25+ rush yds",
    "games": "2026_13_HOU_PIT",
-   "model_p": 0.4427,
-   "indep_p": 0.4005,
+   "model_p": 0.4661,
+   "indep_p": 0.4245,
    "status": "pending",
    "legs": [
     {
@@ -9296,8 +9296,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "C.J. Stroud 175+ pass yds + Nico Collins 3+ catches",
    "games": "2026_13_HOU_PIT",
-   "model_p": 0.5506,
-   "indep_p": 0.5068,
+   "model_p": 0.553,
+   "indep_p": 0.5093,
    "status": "pending",
    "legs": [
     {
@@ -9334,8 +9334,8 @@
    "type": "Combo: favorite's RB yards + underdog's WR1 catches",
    "subject": "David Montgomery 25+ rush yds + DK Metcalf 2+ catches",
    "games": "2026_13_HOU_PIT",
-   "model_p": 0.4743,
-   "indep_p": 0.4753,
+   "model_p": 0.4763,
+   "indep_p": 0.4773,
    "status": "pending",
    "legs": [
     {
@@ -9353,8 +9353,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "C.J. Stroud 175+ pass yds + Dalton Schultz 2+ catches",
    "games": "2026_13_HOU_PIT",
-   "model_p": 0.5078,
-   "indep_p": 0.4718,
+   "model_p": 0.51,
+   "indep_p": 0.4742,
    "status": "pending",
    "legs": [
     {
@@ -9372,8 +9372,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "David Montgomery 25+ rush yds + C.J. Stroud 175+ pass yds",
    "games": "2026_13_HOU_PIT",
-   "model_p": 0.48,
-   "indep_p": 0.4922,
+   "model_p": 0.4847,
+   "indep_p": 0.4967,
    "status": "pending",
    "legs": [
     {
@@ -9391,8 +9391,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Mason Rudolph 150+ pass yds + Pat Freiermuth 1+ catches",
    "games": "2026_13_HOU_PIT",
-   "model_p": 0.5178,
-   "indep_p": 0.4894,
+   "model_p": 0.4925,
+   "indep_p": 0.4595,
    "status": "pending",
    "legs": [
     {
@@ -9408,14 +9408,14 @@
   {
    "week": 13,
    "type": "Combo: lead RB yards + own QB yards",
-   "subject": "Jaylen Warren 30+ rush yds + Mason Rudolph 150+ pass yds",
+   "subject": "Jaylen Warren 40+ rush yds + Mason Rudolph 150+ pass yds",
    "games": "2026_13_HOU_PIT",
-   "model_p": 0.4316,
-   "indep_p": 0.4442,
+   "model_p": 0.3662,
+   "indep_p": 0.3811,
    "status": "pending",
    "legs": [
     {
-     "t": "Jaylen Warren 30+ rush yds",
+     "t": "Jaylen Warren 40+ rush yds",
      "r": "pending"
     },
     {
@@ -9429,8 +9429,8 @@
    "type": "Combo: shootout, both QBs' yards",
    "subject": "C.J. Stroud 175+ pass yds + Mason Rudolph 150+ pass yds",
    "games": "2026_13_HOU_PIT",
-   "model_p": 0.43,
-   "indep_p": 0.4146,
+   "model_p": 0.4318,
+   "indep_p": 0.4165,
    "status": "pending",
    "legs": [
     {
@@ -9446,10 +9446,10 @@
   {
    "week": 13,
    "type": "Combo: ground battle, both lead RBs' yards",
-   "subject": "David Montgomery 25+ rush yds + Jaylen Warren 30+ rush yds",
+   "subject": "David Montgomery 25+ rush yds + Jaylen Warren 40+ rush yds",
    "games": "2026_13_HOU_PIT",
-   "model_p": 0.5138,
-   "indep_p": 0.5273,
+   "model_p": 0.4385,
+   "indep_p": 0.4545,
    "status": "pending",
    "legs": [
     {
@@ -9457,7 +9457,7 @@
      "r": "pending"
     },
     {
-     "t": "Jaylen Warren 30+ rush yds",
+     "t": "Jaylen Warren 40+ rush yds",
      "r": "pending"
     }
    ]
@@ -9465,10 +9465,10 @@
   {
    "week": 13,
    "type": "Combo: upset, underdog wins + its RB yards",
-   "subject": "PIT wins + Jaylen Warren 30+ rush yds",
+   "subject": "PIT wins + Jaylen Warren 40+ rush yds",
    "games": "2026_13_HOU_PIT",
-   "model_p": 0.3605,
-   "indep_p": 0.323,
+   "model_p": 0.3004,
+   "indep_p": 0.2568,
    "status": "pending",
    "legs": [
     {
@@ -9476,7 +9476,7 @@
      "r": "pending"
     },
     {
-     "t": "Jaylen Warren 30+ rush yds",
+     "t": "Jaylen Warren 40+ rush yds",
      "r": "pending"
     }
    ]
@@ -9486,8 +9486,8 @@
    "type": "Combo: blowout, favorite wins + its RB yards + underdog QB yards",
    "subject": "HOU wins + David Montgomery 25+ rush yds + Mason Rudolph 150+ pass yds",
    "games": "2026_13_HOU_PIT",
-   "model_p": 0.2496,
-   "indep_p": 0.2376,
+   "model_p": 0.2636,
+   "indep_p": 0.2517,
    "status": "pending",
    "legs": [
     {
@@ -9526,10 +9526,10 @@
   {
    "week": 13,
    "type": "Combo: win + likeliest TD scorer",
-   "subject": "HOU wins + Jaylen Warren scores a TD",
+   "subject": "HOU wins + Nico Collins scores a TD",
    "games": "2026_13_HOU_PIT",
-   "model_p": 0.1854,
-   "indep_p": 0.1854,
+   "model_p": 0.1903,
+   "indep_p": 0.1903,
    "status": "pending",
    "legs": [
     {
@@ -9537,7 +9537,7 @@
      "r": "pending"
     },
     {
-     "t": "Jaylen Warren scores a TD",
+     "t": "Nico Collins scores a TD",
      "r": "pending"
     }
    ]
@@ -9547,8 +9547,8 @@
    "type": "Combo: win + lead RB yards",
    "subject": "SEA wins + Zach Charbonnet 50+ rush yds",
    "games": "2026_13_DAL_SEA",
-   "model_p": 0.5285,
-   "indep_p": 0.49,
+   "model_p": 0.5247,
+   "indep_p": 0.4859,
    "status": "pending",
    "legs": [
     {
@@ -9564,10 +9564,10 @@
   {
    "week": 13,
    "type": "Combo: QB yards + WR1 catches",
-   "subject": "Sam Darnold 175+ pass yds + Jaxon Smith-Njigba 7+ catches",
+   "subject": "Sam Darnold 175+ pass yds + Jaxon Smith-Njigba 6+ catches",
    "games": "2026_13_DAL_SEA",
-   "model_p": 0.5741,
-   "indep_p": 0.5324,
+   "model_p": 0.5748,
+   "indep_p": 0.5332,
    "status": "pending",
    "legs": [
     {
@@ -9575,7 +9575,7 @@
      "r": "pending"
     },
     {
-     "t": "Jaxon Smith-Njigba 7+ catches",
+     "t": "Jaxon Smith-Njigba 6+ catches",
      "r": "pending"
     }
    ]
@@ -9583,14 +9583,14 @@
   {
    "week": 13,
    "type": "Combo: top two pass catchers",
-   "subject": "Jaxon Smith-Njigba 7+ catches + AJ Barner 3+ catches",
+   "subject": "Jaxon Smith-Njigba 6+ catches + AJ Barner 3+ catches",
    "games": "2026_13_DAL_SEA",
-   "model_p": 0.5289,
-   "indep_p": 0.5256,
+   "model_p": 0.4569,
+   "indep_p": 0.4531,
    "status": "pending",
    "legs": [
     {
-     "t": "Jaxon Smith-Njigba 7+ catches",
+     "t": "Jaxon Smith-Njigba 6+ catches",
      "r": "pending"
     },
     {
@@ -9604,8 +9604,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Dak Prescott 200+ pass yds + CeeDee Lamb 6+ catches",
    "games": "2026_13_DAL_SEA",
-   "model_p": 0.5217,
-   "indep_p": 0.4759,
+   "model_p": 0.5315,
+   "indep_p": 0.4863,
    "status": "pending",
    "legs": [
     {
@@ -9623,8 +9623,8 @@
    "type": "Combo: top two pass catchers",
    "subject": "CeeDee Lamb 6+ catches + George Pickens 5+ catches",
    "games": "2026_13_DAL_SEA",
-   "model_p": 0.4548,
-   "indep_p": 0.4531,
+   "model_p": 0.491,
+   "indep_p": 0.4894,
    "status": "pending",
    "legs": [
     {
@@ -9642,8 +9642,8 @@
    "type": "Combo: favorite's RB yards + underdog's WR1 catches",
    "subject": "Zach Charbonnet 50+ rush yds + CeeDee Lamb 6+ catches",
    "games": "2026_13_DAL_SEA",
-   "model_p": 0.5018,
-   "indep_p": 0.5028,
+   "model_p": 0.4969,
+   "indep_p": 0.4979,
    "status": "pending",
    "legs": [
     {
@@ -9661,8 +9661,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Sam Darnold 175+ pass yds + AJ Barner 3+ catches",
    "games": "2026_13_DAL_SEA",
-   "model_p": 0.5643,
-   "indep_p": 0.5324,
+   "model_p": 0.495,
+   "indep_p": 0.4596,
    "status": "pending",
    "legs": [
     {
@@ -9680,8 +9680,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Zach Charbonnet 50+ rush yds + Sam Darnold 175+ pass yds",
    "games": "2026_13_DAL_SEA",
-   "model_p": 0.4976,
-   "indep_p": 0.5092,
+   "model_p": 0.4933,
+   "indep_p": 0.5051,
    "status": "pending",
    "legs": [
     {
@@ -9699,8 +9699,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Dak Prescott 200+ pass yds + Brevyn Spann-Ford 1+ catches",
    "games": "2026_13_DAL_SEA",
-   "model_p": 0.5691,
-   "indep_p": 0.5415,
+   "model_p": 0.5806,
+   "indep_p": 0.5533,
    "status": "pending",
    "legs": [
     {
@@ -9716,14 +9716,14 @@
   {
    "week": 13,
    "type": "Combo: lead RB yards + own QB yards",
-   "subject": "Javonte Williams 60+ rush yds + Dak Prescott 200+ pass yds",
+   "subject": "Javonte Williams 50+ rush yds + Dak Prescott 200+ pass yds",
    "games": "2026_13_DAL_SEA",
-   "model_p": 0.4135,
-   "indep_p": 0.4274,
+   "model_p": 0.4881,
+   "indep_p": 0.4999,
    "status": "pending",
    "legs": [
     {
-     "t": "Javonte Williams 60+ rush yds",
+     "t": "Javonte Williams 50+ rush yds",
      "r": "pending"
     },
     {
@@ -9737,8 +9737,8 @@
    "type": "Combo: shootout, both QBs' yards",
    "subject": "Sam Darnold 175+ pass yds + Dak Prescott 200+ pass yds",
    "games": "2026_13_DAL_SEA",
-   "model_p": 0.4958,
-   "indep_p": 0.482,
+   "model_p": 0.5068,
+   "indep_p": 0.4932,
    "status": "pending",
    "legs": [
     {
@@ -9754,10 +9754,10 @@
   {
    "week": 13,
    "type": "Combo: ground battle, both lead RBs' yards",
-   "subject": "Zach Charbonnet 50+ rush yds + Javonte Williams 60+ rush yds",
+   "subject": "Zach Charbonnet 50+ rush yds + Javonte Williams 50+ rush yds",
    "games": "2026_13_DAL_SEA",
-   "model_p": 0.4354,
-   "indep_p": 0.4515,
+   "model_p": 0.4979,
+   "indep_p": 0.5119,
    "status": "pending",
    "legs": [
     {
@@ -9765,7 +9765,7 @@
      "r": "pending"
     },
     {
-     "t": "Javonte Williams 60+ rush yds",
+     "t": "Javonte Williams 50+ rush yds",
      "r": "pending"
     }
    ]
@@ -9773,10 +9773,10 @@
   {
    "week": 13,
    "type": "Combo: upset, underdog wins + its RB yards",
-   "subject": "DAL wins + Javonte Williams 60+ rush yds",
+   "subject": "DAL wins + Javonte Williams 50+ rush yds",
    "games": "2026_13_DAL_SEA",
-   "model_p": 0.2288,
-   "indep_p": 0.1911,
+   "model_p": 0.2497,
+   "indep_p": 0.218,
    "status": "pending",
    "legs": [
     {
@@ -9784,7 +9784,7 @@
      "r": "pending"
     },
     {
-     "t": "Javonte Williams 60+ rush yds",
+     "t": "Javonte Williams 50+ rush yds",
      "r": "pending"
     }
    ]
@@ -9794,8 +9794,8 @@
    "type": "Combo: blowout, favorite wins + its RB yards + underdog QB yards",
    "subject": "SEA wins + Zach Charbonnet 50+ rush yds + Dak Prescott 200+ pass yds",
    "games": "2026_13_DAL_SEA",
-   "model_p": 0.3366,
-   "indep_p": 0.3216,
+   "model_p": 0.3419,
+   "indep_p": 0.3259,
    "status": "pending",
    "legs": [
     {
@@ -9815,14 +9815,14 @@
   {
    "week": 13,
    "type": "Combo: WR1 duel, both top receivers' catches",
-   "subject": "Jaxon Smith-Njigba 7+ catches + CeeDee Lamb 6+ catches",
+   "subject": "Jaxon Smith-Njigba 6+ catches + CeeDee Lamb 6+ catches",
    "games": "2026_13_DAL_SEA",
    "model_p": 0.53,
    "indep_p": 0.5256,
    "status": "pending",
    "legs": [
     {
-     "t": "Jaxon Smith-Njigba 7+ catches",
+     "t": "Jaxon Smith-Njigba 6+ catches",
      "r": "pending"
     },
     {
@@ -9836,8 +9836,8 @@
    "type": "Combo: win + likeliest TD scorer",
    "subject": "SEA wins + Jaxon Smith-Njigba scores a TD",
    "games": "2026_13_DAL_SEA",
-   "model_p": 0.4938,
-   "indep_p": 0.4938,
+   "model_p": 0.4726,
+   "indep_p": 0.4726,
    "status": "pending",
    "legs": [
     {
@@ -9855,8 +9855,8 @@
    "type": "Combo: steady pair across games",
    "subject": "Joe Burrow 200+ pass yds + Amon-Ra St. Brown 5+ catches",
    "games": "2026_13_CIN_CLE,2026_13_DET_ATL",
-   "model_p": 0.4685,
-   "indep_p": 0.4685,
+   "model_p": 0.4628,
+   "indep_p": 0.4628,
    "status": "pending",
    "legs": [
     {
@@ -9874,8 +9874,8 @@
    "type": "Combo: steady pair across games",
    "subject": "Chris Olave 5+ catches + Trevor Lawrence 175+ pass yds",
    "games": "2026_13_GB_NO,2026_13_JAX_CHI",
-   "model_p": 0.4701,
-   "indep_p": 0.4701,
+   "model_p": 0.4649,
+   "indep_p": 0.4649,
    "status": "pending",
    "legs": [
     {
@@ -9893,8 +9893,8 @@
    "type": "Combo: steady pair across games",
    "subject": "Bucky Irving 70+ rush yds + George Kittle 4+ catches",
    "games": "2026_13_LAC_TB,2026_13_SF_NYG",
-   "model_p": 0.498,
-   "indep_p": 0.498,
+   "model_p": 0.5049,
+   "indep_p": 0.5049,
    "status": "pending",
    "legs": [
     {
@@ -9912,8 +9912,8 @@
    "type": "Combo: steady pair across games",
    "subject": "Jayden Daniels 175+ pass yds + Ollie Gordon II 60+ rush yds",
    "games": "2026_13_WAS_TEN,2026_13_MIA_DEN",
-   "model_p": 0.4391,
-   "indep_p": 0.4391,
+   "model_p": 0.4406,
+   "indep_p": 0.4406,
    "status": "pending",
    "legs": [
     {
@@ -9950,8 +9950,8 @@
    "type": "Combo: steady pair across games",
    "subject": "Chuba Hubbard 50+ rush yds + C.J. Stroud 175+ pass yds",
    "games": "2026_13_CAR_MIN,2026_13_HOU_PIT",
-   "model_p": 0.5075,
-   "indep_p": 0.5075,
+   "model_p": 0.51,
+   "indep_p": 0.51,
    "status": "pending",
    "legs": [
     {
@@ -9969,8 +9969,8 @@
    "type": "Combo: steady trio across games",
    "subject": "Joe Burrow 200+ pass yds + Amon-Ra St. Brown 5+ catches + Chris Olave 5+ catches",
    "games": "2026_13_CIN_CLE,2026_13_DET_ATL,2026_13_GB_NO",
-   "model_p": 0.2928,
-   "indep_p": 0.2928,
+   "model_p": 0.2893,
+   "indep_p": 0.2893,
    "status": "pending",
    "legs": [
     {
@@ -9992,8 +9992,8 @@
    "type": "Combo: steady trio across games",
    "subject": "Trevor Lawrence 175+ pass yds + Bucky Irving 70+ rush yds + George Kittle 4+ catches",
    "games": "2026_13_JAX_CHI,2026_13_LAC_TB,2026_13_SF_NYG",
-   "model_p": 0.3745,
-   "indep_p": 0.3745,
+   "model_p": 0.3755,
+   "indep_p": 0.3755,
    "status": "pending",
    "legs": [
     {
@@ -10015,8 +10015,8 @@
    "type": "Combo: steady trio across games",
    "subject": "Jayden Daniels 175+ pass yds + Ollie Gordon II 60+ rush yds + Makai Lemon 3+ catches",
    "games": "2026_13_WAS_TEN,2026_13_MIA_DEN,2026_13_PHI_ARI",
-   "model_p": 0.2744,
-   "indep_p": 0.2744,
+   "model_p": 0.2754,
+   "indep_p": 0.2754,
    "status": "pending",
    "legs": [
     {
@@ -10038,8 +10038,8 @@
    "type": "Combo: steady trio across games",
    "subject": "James Cook 70+ rush yds + Chuba Hubbard 50+ rush yds + C.J. Stroud 175+ pass yds",
    "games": "2026_13_BUF_NE,2026_13_CAR_MIN,2026_13_HOU_PIT",
-   "model_p": 0.3487,
-   "indep_p": 0.3487,
+   "model_p": 0.3504,
+   "indep_p": 0.3504,
    "status": "pending",
    "legs": [
     {
@@ -10061,8 +10061,8 @@
    "type": "Control: random pair across games",
    "subject": "Kedon Slovis 200+ pass yds + Josh Allen 175+ pass yds",
    "games": "2026_13_PHI_ARI,2026_13_BUF_NE",
-   "model_p": 0.4534,
-   "indep_p": 0.4534,
+   "model_p": 0.4568,
+   "indep_p": 0.4568,
    "status": "pending",
    "legs": [
     {
@@ -10080,8 +10080,8 @@
    "type": "Control: random pair across games",
    "subject": "Ryan Flournoy 2+ catches + David Montgomery 25+ rush yds",
    "games": "2026_13_DAL_SEA,2026_13_HOU_PIT",
-   "model_p": 0.4753,
-   "indep_p": 0.4753,
+   "model_p": 0.5126,
+   "indep_p": 0.5126,
    "status": "pending",
    "legs": [
     {
@@ -10097,14 +10097,14 @@
   {
    "week": 13,
    "type": "Control: random pair across games",
-   "subject": "AJ Barner 3+ catches + Ollie Gordon II 60+ rush yds",
+   "subject": "Zach Charbonnet 50+ rush yds + Ollie Gordon II 60+ rush yds",
    "games": "2026_13_DAL_SEA,2026_13_MIA_DEN",
-   "model_p": 0.4801,
-   "indep_p": 0.4801,
+   "model_p": 0.4564,
+   "indep_p": 0.4564,
    "status": "pending",
    "legs": [
     {
-     "t": "AJ Barner 3+ catches",
+     "t": "Zach Charbonnet 50+ rush yds",
      "r": "pending"
     },
     {
@@ -10118,8 +10118,8 @@
    "type": "Control: random pair across games",
    "subject": "Roman Wilson 1+ catches + Quinshon Judkins 40+ rush yds",
    "games": "2026_13_HOU_PIT,2026_13_CIN_CLE",
-   "model_p": 0.4431,
-   "indep_p": 0.4431,
+   "model_p": 0.4417,
+   "indep_p": 0.4417,
    "status": "pending",
    "legs": [
     {
@@ -10154,14 +10154,14 @@
   {
    "week": 13,
    "type": "Control: random pair across games",
-   "subject": "Javonte Williams 60+ rush yds + Calvin Ridley 1+ catches",
+   "subject": "CeeDee Lamb 6+ catches + Calvin Ridley 1+ catches",
    "games": "2026_13_DAL_SEA,2026_13_WAS_TEN",
-   "model_p": 0.5372,
-   "indep_p": 0.5372,
+   "model_p": 0.5981,
+   "indep_p": 0.5981,
    "status": "pending",
    "legs": [
     {
-     "t": "Javonte Williams 60+ rush yds",
+     "t": "CeeDee Lamb 6+ catches",
      "r": "pending"
     },
     {
@@ -10194,8 +10194,8 @@
    "type": "Control: random pair across games",
    "subject": "Ryan Flournoy 2+ catches + Chris Bell 1+ catches",
    "games": "2026_13_DAL_SEA,2026_13_MIA_DEN",
-   "model_p": 0.5569,
-   "indep_p": 0.5569,
+   "model_p": 0.5981,
+   "indep_p": 0.5981,
    "status": "pending",
    "legs": [
     {
@@ -10213,8 +10213,8 @@
    "type": "Combo: top two pass catchers",
    "subject": "Mack Hollins 2+ catches + Hunter Henry 2+ catches",
    "games": "2026_14_MIN_NE",
-   "model_p": 0.5289,
-   "indep_p": 0.5256,
+   "model_p": 0.5649,
+   "indep_p": 0.5619,
    "status": "pending",
    "legs": [
     {
@@ -10232,8 +10232,8 @@
    "type": "Combo: win + lead RB yards",
    "subject": "MIN wins + Jordan Mason 30+ rush yds",
    "games": "2026_14_MIN_NE",
-   "model_p": 0.5547,
-   "indep_p": 0.5183,
+   "model_p": 0.558,
+   "indep_p": 0.522,
    "status": "pending",
    "legs": [
     {
@@ -10251,8 +10251,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Kirk Cousins 175+ pass yds + Justin Jefferson 5+ catches",
    "games": "2026_14_MIN_NE",
-   "model_p": 0.4952,
-   "indep_p": 0.4476,
+   "model_p": 0.4995,
+   "indep_p": 0.4526,
    "status": "pending",
    "legs": [
     {
@@ -10289,8 +10289,8 @@
    "type": "Combo: favorite's RB yards + underdog's WR1 catches",
    "subject": "Jordan Mason 30+ rush yds + Mack Hollins 2+ catches",
    "games": "2026_14_MIN_NE",
-   "model_p": 0.5294,
-   "indep_p": 0.5303,
+   "model_p": 0.5701,
+   "indep_p": 0.5709,
    "status": "pending",
    "legs": [
     {
@@ -10308,8 +10308,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Kirk Cousins 175+ pass yds + T.J. Hockenson 3+ catches",
    "games": "2026_14_MIN_NE",
-   "model_p": 0.5521,
-   "indep_p": 0.5192,
+   "model_p": 0.5574,
+   "indep_p": 0.525,
    "status": "pending",
    "legs": [
     {
@@ -10327,8 +10327,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Jordan Mason 30+ rush yds + Kirk Cousins 175+ pass yds",
    "games": "2026_14_MIN_NE",
-   "model_p": 0.5125,
-   "indep_p": 0.5238,
+   "model_p": 0.5224,
+   "indep_p": 0.5334,
    "status": "pending",
    "legs": [
     {
@@ -10346,8 +10346,8 @@
    "type": "Combo: ground battle, both lead RBs' yards",
    "subject": "Jordan Mason 30+ rush yds + Rhamondre Stevenson 30+ rush yds",
    "games": "2026_14_MIN_NE",
-   "model_p": 0.5401,
-   "indep_p": 0.5528,
+   "model_p": 0.5426,
+   "indep_p": 0.5552,
    "status": "pending",
    "legs": [
     {
@@ -10365,8 +10365,8 @@
    "type": "Combo: upset, underdog wins + its RB yards",
    "subject": "NE wins + Rhamondre Stevenson 30+ rush yds",
    "games": "2026_14_MIN_NE",
-   "model_p": 0.2511,
-   "indep_p": 0.2202,
+   "model_p": 0.2506,
+   "indep_p": 0.2196,
    "status": "pending",
    "legs": [
     {
@@ -10384,8 +10384,8 @@
    "type": "Combo: WR1 duel, both top receivers' catches",
    "subject": "Justin Jefferson 5+ catches + Mack Hollins 2+ catches",
    "games": "2026_14_MIN_NE",
-   "model_p": 0.4581,
-   "indep_p": 0.4531,
+   "model_p": 0.4888,
+   "indep_p": 0.4844,
    "status": "pending",
    "legs": [
     {
@@ -10403,8 +10403,8 @@
    "type": "Combo: win + likeliest TD scorer",
    "subject": "MIN wins + Justin Jefferson scores a TD",
    "games": "2026_14_MIN_NE",
-   "model_p": 0.2941,
-   "indep_p": 0.2941,
+   "model_p": 0.2948,
+   "indep_p": 0.2948,
    "status": "pending",
    "legs": [
     {
@@ -10422,8 +10422,8 @@
    "type": "Combo: win + lead RB yards",
    "subject": "CLE wins + Quinshon Judkins 40+ rush yds",
    "games": "2026_14_ATL_CLE",
-   "model_p": 0.4257,
-   "indep_p": 0.3847,
+   "model_p": 0.4213,
+   "indep_p": 0.3795,
    "status": "pending",
    "legs": [
     {
@@ -10441,8 +10441,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Shedeur Sanders 150+ pass yds + KC Concepcion 3+ catches",
    "games": "2026_14_ATL_CLE",
-   "model_p": 0.5349,
-   "indep_p": 0.4899,
+   "model_p": 0.4994,
+   "indep_p": 0.4524,
    "status": "pending",
    "legs": [
     {
@@ -10458,10 +10458,10 @@
   {
    "week": 14,
    "type": "Combo: top two pass catchers",
-   "subject": "KC Concepcion 3+ catches + Jerry Jeudy 2+ catches",
+   "subject": "KC Concepcion 3+ catches + Harold Fannin Jr. 3+ catches",
    "games": "2026_14_ATL_CLE",
-   "model_p": 0.4574,
-   "indep_p": 0.4556,
+   "model_p": 0.4259,
+   "indep_p": 0.4219,
    "status": "pending",
    "legs": [
     {
@@ -10469,7 +10469,7 @@
      "r": "pending"
     },
     {
-     "t": "Jerry Jeudy 2+ catches",
+     "t": "Harold Fannin Jr. 3+ catches",
      "r": "pending"
     }
    ]
@@ -10498,8 +10498,8 @@
    "type": "Combo: favorite's RB yards + underdog's WR1 catches",
    "subject": "Quinshon Judkins 40+ rush yds + Drake London 4+ catches",
    "games": "2026_14_ATL_CLE",
-   "model_p": 0.4872,
-   "indep_p": 0.4882,
+   "model_p": 0.4807,
+   "indep_p": 0.4817,
    "status": "pending",
    "legs": [
     {
@@ -10514,11 +10514,30 @@
   },
   {
    "week": 14,
+   "type": "Combo: QB yards + top TE catches",
+   "subject": "Shedeur Sanders 150+ pass yds + Harold Fannin Jr. 3+ catches",
+   "games": "2026_14_ATL_CLE",
+   "model_p": 0.5233,
+   "indep_p": 0.4886,
+   "status": "pending",
+   "legs": [
+    {
+     "t": "Shedeur Sanders 150+ pass yds",
+     "r": "pending"
+    },
+    {
+     "t": "Harold Fannin Jr. 3+ catches",
+     "r": "pending"
+    }
+   ]
+  },
+  {
+   "week": 14,
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Quinshon Judkins 40+ rush yds + Shedeur Sanders 150+ pass yds",
    "games": "2026_14_ATL_CLE",
-   "model_p": 0.5137,
-   "indep_p": 0.525,
+   "model_p": 0.5051,
+   "indep_p": 0.5166,
    "status": "pending",
    "legs": [
     {
@@ -10536,8 +10555,8 @@
    "type": "Combo: ground battle, both lead RBs' yards",
    "subject": "Quinshon Judkins 40+ rush yds + Bijan Robinson 80+ rush yds",
    "games": "2026_14_ATL_CLE",
-   "model_p": 0.471,
-   "indep_p": 0.486,
+   "model_p": 0.4643,
+   "indep_p": 0.4795,
    "status": "pending",
    "legs": [
     {
@@ -10574,8 +10593,8 @@
    "type": "Combo: WR1 duel, both top receivers' catches",
    "subject": "KC Concepcion 3+ catches + Drake London 4+ catches",
    "games": "2026_14_ATL_CLE",
-   "model_p": 0.4607,
-   "indep_p": 0.4556,
+   "model_p": 0.4272,
+   "indep_p": 0.4219,
    "status": "pending",
    "legs": [
     {
@@ -10612,8 +10631,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Kyle McCord 150+ pass yds + Caleb Douglas 3+ catches",
    "games": "2026_14_CHI_MIA",
-   "model_p": 0.5344,
-   "indep_p": 0.4894,
+   "model_p": 0.5636,
+   "indep_p": 0.5208,
    "status": "pending",
    "legs": [
     {
@@ -10631,8 +10650,8 @@
    "type": "Combo: top two pass catchers",
    "subject": "Caleb Douglas 3+ catches + Greg Dulcich 3+ catches",
    "games": "2026_14_CHI_MIA",
-   "model_p": 0.4259,
-   "indep_p": 0.4219,
+   "model_p": 0.4569,
+   "indep_p": 0.4531,
    "status": "pending",
    "legs": [
     {
@@ -10650,8 +10669,8 @@
    "type": "Combo: win + lead RB yards",
    "subject": "CHI wins + D'Andre Swift 25+ rush yds",
    "games": "2026_14_CHI_MIA",
-   "model_p": 0.6545,
-   "indep_p": 0.6373,
+   "model_p": 0.6569,
+   "indep_p": 0.6398,
    "status": "pending",
    "legs": [
     {
@@ -10667,10 +10686,10 @@
   {
    "week": 14,
    "type": "Combo: QB yards + WR1 catches",
-   "subject": "Caleb Williams 200+ pass yds + Rome Odunze 3+ catches",
+   "subject": "Caleb Williams 200+ pass yds + Rome Odunze 2+ catches",
    "games": "2026_14_CHI_MIA",
-   "model_p": 0.4559,
-   "indep_p": 0.4041,
+   "model_p": 0.5428,
+   "indep_p": 0.501,
    "status": "pending",
    "legs": [
     {
@@ -10678,7 +10697,7 @@
      "r": "pending"
     },
     {
-     "t": "Rome Odunze 3+ catches",
+     "t": "Rome Odunze 2+ catches",
      "r": "pending"
     }
    ]
@@ -10686,14 +10705,14 @@
   {
    "week": 14,
    "type": "Combo: top two pass catchers",
-   "subject": "Rome Odunze 3+ catches + Luther Burden III 3+ catches",
+   "subject": "Rome Odunze 2+ catches + Luther Burden III 3+ catches",
    "games": "2026_14_CHI_MIA",
-   "model_p": 0.4548,
-   "indep_p": 0.4531,
+   "model_p": 0.5632,
+   "indep_p": 0.5619,
    "status": "pending",
    "legs": [
     {
-     "t": "Rome Odunze 3+ catches",
+     "t": "Rome Odunze 2+ catches",
      "r": "pending"
     },
     {
@@ -10707,8 +10726,8 @@
    "type": "Combo: favorite's RB yards + underdog's WR1 catches",
    "subject": "D'Andre Swift 25+ rush yds + Caleb Douglas 3+ catches",
    "games": "2026_14_CHI_MIA",
-   "model_p": 0.4658,
-   "indep_p": 0.4669,
+   "model_p": 0.5025,
+   "indep_p": 0.5034,
    "status": "pending",
    "legs": [
     {
@@ -10727,7 +10746,7 @@
    "subject": "Caleb Williams 200+ pass yds + Sam Roush 1+ catches",
    "games": "2026_14_CHI_MIA",
    "model_p": 0.4745,
-   "indep_p": 0.4365,
+   "indep_p": 0.4364,
    "status": "pending",
    "legs": [
     {
@@ -10745,8 +10764,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "D'Andre Swift 25+ rush yds + Caleb Williams 200+ pass yds",
    "games": "2026_14_CHI_MIA",
-   "model_p": 0.4339,
-   "indep_p": 0.4473,
+   "model_p": 0.4356,
+   "indep_p": 0.4489,
    "status": "pending",
    "legs": [
     {
@@ -10764,8 +10783,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Kyle McCord 150+ pass yds + Greg Dulcich 3+ catches",
    "games": "2026_14_CHI_MIA",
-   "model_p": 0.4892,
-   "indep_p": 0.4531,
+   "model_p": 0.4855,
+   "indep_p": 0.449,
    "status": "pending",
    "legs": [
     {
@@ -10783,8 +10802,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Ollie Gordon II 60+ rush yds + Kyle McCord 150+ pass yds",
    "games": "2026_14_CHI_MIA",
-   "model_p": 0.4933,
-   "indep_p": 0.5051,
+   "model_p": 0.491,
+   "indep_p": 0.5029,
    "status": "pending",
    "legs": [
     {
@@ -10802,8 +10821,8 @@
    "type": "Combo: shootout, both QBs' yards",
    "subject": "Caleb Williams 200+ pass yds + Kyle McCord 150+ pass yds",
    "games": "2026_14_CHI_MIA",
-   "model_p": 0.483,
-   "indep_p": 0.4688,
+   "model_p": 0.4788,
+   "indep_p": 0.4644,
    "status": "pending",
    "legs": [
     {
@@ -10821,8 +10840,8 @@
    "type": "Combo: ground battle, both lead RBs' yards",
    "subject": "D'Andre Swift 25+ rush yds + Ollie Gordon II 60+ rush yds",
    "games": "2026_14_CHI_MIA",
-   "model_p": 0.4667,
-   "indep_p": 0.4819,
+   "model_p": 0.471,
+   "indep_p": 0.4861,
    "status": "pending",
    "legs": [
     {
@@ -10840,8 +10859,8 @@
    "type": "Combo: upset, underdog wins + its RB yards",
    "subject": "MIA wins + Ollie Gordon II 60+ rush yds",
    "games": "2026_14_CHI_MIA",
-   "model_p": 0.0685,
-   "indep_p": 0.0548,
+   "model_p": 0.0686,
+   "indep_p": 0.0551,
    "status": "pending",
    "legs": [
     {
@@ -10859,8 +10878,8 @@
    "type": "Combo: blowout, favorite wins + its RB yards + underdog QB yards",
    "subject": "CHI wins + D'Andre Swift 25+ rush yds + Kyle McCord 150+ pass yds",
    "games": "2026_14_CHI_MIA",
-   "model_p": 0.47,
-   "indep_p": 0.462,
+   "model_p": 0.4674,
+   "indep_p": 0.4596,
    "status": "pending",
    "legs": [
     {
@@ -10880,14 +10899,14 @@
   {
    "week": 14,
    "type": "Combo: WR1 duel, both top receivers' catches",
-   "subject": "Rome Odunze 3+ catches + Caleb Douglas 3+ catches",
+   "subject": "Rome Odunze 2+ catches + Caleb Douglas 3+ catches",
    "games": "2026_14_CHI_MIA",
-   "model_p": 0.4272,
-   "indep_p": 0.4219,
+   "model_p": 0.5658,
+   "indep_p": 0.5619,
    "status": "pending",
    "legs": [
     {
-     "t": "Rome Odunze 3+ catches",
+     "t": "Rome Odunze 2+ catches",
      "r": "pending"
     },
     {
@@ -10901,8 +10920,8 @@
    "type": "Combo: win + likeliest TD scorer",
    "subject": "CHI wins + D'Andre Swift scores a TD",
    "games": "2026_14_CHI_MIA",
-   "model_p": 0.5132,
-   "indep_p": 0.5132,
+   "model_p": 0.5086,
+   "indep_p": 0.5086,
    "status": "pending",
    "legs": [
     {
@@ -10920,8 +10939,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Geno Smith 150+ pass yds + Adonai Mitchell 2+ catches",
    "games": "2026_14_DEN_NYJ",
-   "model_p": 0.5638,
-   "indep_p": 0.5211,
+   "model_p": 0.5743,
+   "indep_p": 0.5327,
    "status": "pending",
    "legs": [
     {
@@ -10958,8 +10977,8 @@
    "type": "Combo: win + lead RB yards",
    "subject": "DEN wins + Jonah Coleman 30+ rush yds",
    "games": "2026_14_DEN_NYJ",
-   "model_p": 0.4622,
-   "indep_p": 0.4192,
+   "model_p": 0.4663,
+   "indep_p": 0.4237,
    "status": "pending",
    "legs": [
     {
@@ -10977,8 +10996,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Bo Nix 150+ pass yds + Jaylen Waddle 3+ catches",
    "games": "2026_14_DEN_NYJ",
-   "model_p": 0.5177,
-   "indep_p": 0.4738,
+   "model_p": 0.5174,
+   "indep_p": 0.4733,
    "status": "pending",
    "legs": [
     {
@@ -11015,8 +11034,8 @@
    "type": "Combo: favorite's RB yards + underdog's WR1 catches",
    "subject": "Jonah Coleman 30+ rush yds + Adonai Mitchell 2+ catches",
    "games": "2026_14_DEN_NYJ",
-   "model_p": 0.4863,
-   "indep_p": 0.4873,
+   "model_p": 0.4915,
+   "indep_p": 0.4925,
    "status": "pending",
    "legs": [
     {
@@ -11034,8 +11053,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Bo Nix 150+ pass yds + Evan Engram 2+ catches",
    "games": "2026_14_DEN_NYJ",
-   "model_p": 0.5801,
-   "indep_p": 0.5495,
+   "model_p": 0.5796,
+   "indep_p": 0.549,
    "status": "pending",
    "legs": [
     {
@@ -11053,8 +11072,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Jonah Coleman 30+ rush yds + Bo Nix 150+ pass yds",
    "games": "2026_14_DEN_NYJ",
-   "model_p": 0.498,
-   "indep_p": 0.5095,
+   "model_p": 0.5031,
+   "indep_p": 0.5144,
    "status": "pending",
    "legs": [
     {
@@ -11072,8 +11091,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Geno Smith 150+ pass yds + Mason Taylor 2+ catches",
    "games": "2026_14_DEN_NYJ",
-   "model_p": 0.5867,
-   "indep_p": 0.557,
+   "model_p": 0.5984,
+   "indep_p": 0.5694,
    "status": "pending",
    "legs": [
     {
@@ -11091,8 +11110,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Breece Hall 25+ rush yds + Geno Smith 150+ pass yds",
    "games": "2026_14_DEN_NYJ",
-   "model_p": 0.5152,
-   "indep_p": 0.5264,
+   "model_p": 0.5192,
+   "indep_p": 0.5303,
    "status": "pending",
    "legs": [
     {
@@ -11110,8 +11129,8 @@
    "type": "Combo: shootout, both QBs' yards",
    "subject": "Bo Nix 150+ pass yds + Geno Smith 150+ pass yds",
    "games": "2026_14_DEN_NYJ",
-   "model_p": 0.557,
-   "indep_p": 0.5448,
+   "model_p": 0.5683,
+   "indep_p": 0.5564,
    "status": "pending",
    "legs": [
     {
@@ -11129,8 +11148,8 @@
    "type": "Combo: ground battle, both lead RBs' yards",
    "subject": "Jonah Coleman 30+ rush yds + Breece Hall 25+ rush yds",
    "games": "2026_14_DEN_NYJ",
-   "model_p": 0.4776,
-   "indep_p": 0.4922,
+   "model_p": 0.4755,
+   "indep_p": 0.4903,
    "status": "pending",
    "legs": [
     {
@@ -11148,8 +11167,8 @@
    "type": "Combo: upset, underdog wins + its RB yards",
    "subject": "NYJ wins + Breece Hall 25+ rush yds",
    "games": "2026_14_DEN_NYJ",
-   "model_p": 0.3126,
-   "indep_p": 0.2756,
+   "model_p": 0.3094,
+   "indep_p": 0.2716,
    "status": "pending",
    "legs": [
     {
@@ -11167,8 +11186,8 @@
    "type": "Combo: blowout, favorite wins + its RB yards + underdog QB yards",
    "subject": "DEN wins + Jonah Coleman 30+ rush yds + Geno Smith 150+ pass yds",
    "games": "2026_14_DEN_NYJ",
-   "model_p": 0.3219,
-   "indep_p": 0.3013,
+   "model_p": 0.3325,
+   "indep_p": 0.3113,
    "status": "pending",
    "legs": [
     {
@@ -11209,8 +11228,8 @@
    "type": "Combo: win + likeliest TD scorer",
    "subject": "DEN wins + Jonah Coleman scores a TD",
    "games": "2026_14_DEN_NYJ",
-   "model_p": 0.295,
-   "indep_p": 0.295,
+   "model_p": 0.2988,
+   "indep_p": 0.2988,
    "status": "pending",
    "legs": [
     {
@@ -11228,8 +11247,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Jayden Daniels 175+ pass yds + Stefon Diggs 4+ catches",
    "games": "2026_14_HOU_WAS",
-   "model_p": 0.469,
-   "indep_p": 0.4184,
+   "model_p": 0.4646,
+   "indep_p": 0.4136,
    "status": "pending",
    "legs": [
     {
@@ -11266,8 +11285,8 @@
    "type": "Combo: win + lead RB yards",
    "subject": "HOU wins + David Montgomery 25+ rush yds",
    "games": "2026_14_HOU_WAS",
-   "model_p": 0.4615,
-   "indep_p": 0.4195,
+   "model_p": 0.4631,
+   "indep_p": 0.4213,
    "status": "pending",
    "legs": [
     {
@@ -11283,10 +11302,10 @@
   {
    "week": 14,
    "type": "Combo: QB yards + WR1 catches",
-   "subject": "C.J. Stroud 200+ pass yds + Nico Collins 3+ catches",
+   "subject": "C.J. Stroud 200+ pass yds + Nico Collins 4+ catches",
    "games": "2026_14_HOU_WAS",
-   "model_p": 0.56,
-   "indep_p": 0.5189,
+   "model_p": 0.4726,
+   "indep_p": 0.4224,
    "status": "pending",
    "legs": [
     {
@@ -11294,7 +11313,7 @@
      "r": "pending"
     },
     {
-     "t": "Nico Collins 3+ catches",
+     "t": "Nico Collins 4+ catches",
      "r": "pending"
     }
    ]
@@ -11302,14 +11321,14 @@
   {
    "week": 14,
    "type": "Combo: top two pass catchers",
-   "subject": "Nico Collins 3+ catches + Xavier Hutchinson 2+ catches",
+   "subject": "Nico Collins 4+ catches + Xavier Hutchinson 2+ catches",
    "games": "2026_14_HOU_WAS",
-   "model_p": 0.5246,
-   "indep_p": 0.5231,
+   "model_p": 0.4548,
+   "indep_p": 0.4531,
    "status": "pending",
    "legs": [
     {
-     "t": "Nico Collins 3+ catches",
+     "t": "Nico Collins 4+ catches",
      "r": "pending"
     },
     {
@@ -11323,8 +11342,8 @@
    "type": "Combo: favorite's RB yards + underdog's WR1 catches",
    "subject": "David Montgomery 25+ rush yds + Stefon Diggs 4+ catches",
    "games": "2026_14_HOU_WAS",
-   "model_p": 0.4373,
-   "indep_p": 0.4384,
+   "model_p": 0.4392,
+   "indep_p": 0.4403,
    "status": "pending",
    "legs": [
     {
@@ -11342,8 +11361,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "C.J. Stroud 200+ pass yds + Dalton Schultz 2+ catches",
    "games": "2026_14_HOU_WAS",
-   "model_p": 0.4892,
-   "indep_p": 0.452,
+   "model_p": 0.4932,
+   "indep_p": 0.4562,
    "status": "pending",
    "legs": [
     {
@@ -11361,8 +11380,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "David Montgomery 25+ rush yds + C.J. Stroud 200+ pass yds",
    "games": "2026_14_HOU_WAS",
-   "model_p": 0.4569,
-   "indep_p": 0.4697,
+   "model_p": 0.4634,
+   "indep_p": 0.476,
    "status": "pending",
    "legs": [
     {
@@ -11380,8 +11399,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Jayden Daniels 175+ pass yds + Chig Okonkwo 3+ catches",
    "games": "2026_14_HOU_WAS",
-   "model_p": 0.5202,
-   "indep_p": 0.4854,
+   "model_p": 0.5148,
+   "indep_p": 0.4798,
    "status": "pending",
    "legs": [
     {
@@ -11399,8 +11418,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Jacory Croskey-Merritt 20+ rush yds + Jayden Daniels 175+ pass yds",
    "games": "2026_14_HOU_WAS",
-   "model_p": 0.477,
-   "indep_p": 0.4891,
+   "model_p": 0.4725,
+   "indep_p": 0.4847,
    "status": "pending",
    "legs": [
     {
@@ -11418,8 +11437,8 @@
    "type": "Combo: shootout, both QBs' yards",
    "subject": "C.J. Stroud 200+ pass yds + Jayden Daniels 175+ pass yds",
    "games": "2026_14_HOU_WAS",
-   "model_p": 0.4633,
-   "indep_p": 0.4483,
+   "model_p": 0.4623,
+   "indep_p": 0.4472,
    "status": "pending",
    "legs": [
     {
@@ -11437,8 +11456,8 @@
    "type": "Combo: ground battle, both lead RBs' yards",
    "subject": "David Montgomery 25+ rush yds + Jacory Croskey-Merritt 20+ rush yds",
    "games": "2026_14_HOU_WAS",
-   "model_p": 0.4983,
-   "indep_p": 0.5124,
+   "model_p": 0.5019,
+   "indep_p": 0.5159,
    "status": "pending",
    "legs": [
     {
@@ -11456,8 +11475,8 @@
    "type": "Combo: upset, underdog wins + its RB yards",
    "subject": "WAS wins + Jacory Croskey-Merritt 20+ rush yds",
    "games": "2026_14_HOU_WAS",
-   "model_p": 0.3318,
-   "indep_p": 0.2936,
+   "model_p": 0.3323,
+   "indep_p": 0.2944,
    "status": "pending",
    "legs": [
     {
@@ -11475,8 +11494,8 @@
    "type": "Combo: blowout, favorite wins + its RB yards + underdog QB yards",
    "subject": "HOU wins + David Montgomery 25+ rush yds + Jayden Daniels 175+ pass yds",
    "games": "2026_14_HOU_WAS",
-   "model_p": 0.2972,
-   "indep_p": 0.2809,
+   "model_p": 0.2945,
+   "indep_p": 0.2788,
    "status": "pending",
    "legs": [
     {
@@ -11496,14 +11515,14 @@
   {
    "week": 14,
    "type": "Combo: WR1 duel, both top receivers' catches",
-   "subject": "Nico Collins 3+ catches + Stefon Diggs 4+ catches",
+   "subject": "Nico Collins 4+ catches + Stefon Diggs 4+ catches",
    "games": "2026_14_HOU_WAS",
-   "model_p": 0.4888,
-   "indep_p": 0.4844,
+   "model_p": 0.3963,
+   "indep_p": 0.3906,
    "status": "pending",
    "legs": [
     {
-     "t": "Nico Collins 3+ catches",
+     "t": "Nico Collins 4+ catches",
      "r": "pending"
     },
     {
@@ -11515,10 +11534,10 @@
   {
    "week": 14,
    "type": "Combo: win + likeliest TD scorer",
-   "subject": "HOU wins + Jacory Croskey-Merritt scores a TD",
+   "subject": "HOU wins + Nico Collins scores a TD",
    "games": "2026_14_HOU_WAS",
-   "model_p": 0.2446,
-   "indep_p": 0.2446,
+   "model_p": 0.2494,
+   "indep_p": 0.2494,
    "status": "pending",
    "legs": [
     {
@@ -11526,7 +11545,7 @@
      "r": "pending"
     },
     {
-     "t": "Jacory Croskey-Merritt scores a TD",
+     "t": "Nico Collins scores a TD",
      "r": "pending"
     }
    ]
@@ -11534,10 +11553,10 @@
   {
    "week": 14,
    "type": "Combo: win + lead RB yards",
-   "subject": "PHI wins + Saquon Barkley 25+ rush yds",
+   "subject": "PHI wins + Saquon Barkley 30+ rush yds",
    "games": "2026_14_IND_PHI",
-   "model_p": 0.4734,
-   "indep_p": 0.4331,
+   "model_p": 0.4437,
+   "indep_p": 0.4,
    "status": "pending",
    "legs": [
     {
@@ -11545,7 +11564,7 @@
      "r": "pending"
     },
     {
-     "t": "Saquon Barkley 25+ rush yds",
+     "t": "Saquon Barkley 30+ rush yds",
      "r": "pending"
     }
    ]
@@ -11555,8 +11574,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Joe Milton III 150+ pass yds + Makai Lemon 3+ catches",
    "games": "2026_14_IND_PHI",
-   "model_p": 0.5385,
-   "indep_p": 0.4939,
+   "model_p": 0.5384,
+   "indep_p": 0.4938,
    "status": "pending",
    "legs": [
     {
@@ -11593,8 +11612,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Anthony Richardson 150+ pass yds + Laquon Treadwell 1+ catches",
    "games": "2026_14_IND_PHI",
-   "model_p": 0.5096,
-   "indep_p": 0.4669,
+   "model_p": 0.5052,
+   "indep_p": 0.4624,
    "status": "pending",
    "legs": [
     {
@@ -11629,14 +11648,14 @@
   {
    "week": 14,
    "type": "Combo: favorite's RB yards + underdog's WR1 catches",
-   "subject": "Saquon Barkley 25+ rush yds + Laquon Treadwell 1+ catches",
+   "subject": "Saquon Barkley 30+ rush yds + Laquon Treadwell 1+ catches",
    "games": "2026_14_IND_PHI",
-   "model_p": 0.5625,
-   "indep_p": 0.5633,
+   "model_p": 0.5194,
+   "indep_p": 0.5203,
    "status": "pending",
    "legs": [
     {
-     "t": "Saquon Barkley 25+ rush yds",
+     "t": "Saquon Barkley 30+ rush yds",
      "r": "pending"
     },
     {
@@ -11648,14 +11667,14 @@
   {
    "week": 14,
    "type": "Combo: lead RB yards + own QB yards",
-   "subject": "Saquon Barkley 25+ rush yds + Joe Milton III 150+ pass yds",
+   "subject": "Saquon Barkley 30+ rush yds + Joe Milton III 150+ pass yds",
    "games": "2026_14_IND_PHI",
-   "model_p": 0.5208,
-   "indep_p": 0.5319,
+   "model_p": 0.479,
+   "indep_p": 0.4911,
    "status": "pending",
    "legs": [
     {
-     "t": "Saquon Barkley 25+ rush yds",
+     "t": "Saquon Barkley 30+ rush yds",
      "r": "pending"
     },
     {
@@ -11669,8 +11688,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Anthony Richardson 150+ pass yds + Tyler Warren 3+ catches",
    "games": "2026_14_IND_PHI",
-   "model_p": 0.4733,
-   "indep_p": 0.4367,
+   "model_p": 0.4692,
+   "indep_p": 0.4326,
    "status": "pending",
    "legs": [
     {
@@ -11688,8 +11707,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Jonathan Taylor 50+ rush yds + Anthony Richardson 150+ pass yds",
    "games": "2026_14_IND_PHI",
-   "model_p": 0.4067,
-   "indep_p": 0.4205,
+   "model_p": 0.4027,
+   "indep_p": 0.4165,
    "status": "pending",
    "legs": [
     {
@@ -11707,8 +11726,8 @@
    "type": "Combo: shootout, both QBs' yards",
    "subject": "Joe Milton III 150+ pass yds + Anthony Richardson 150+ pass yds",
    "games": "2026_14_IND_PHI",
-   "model_p": 0.4553,
-   "indep_p": 0.4408,
+   "model_p": 0.4511,
+   "indep_p": 0.4365,
    "status": "pending",
    "legs": [
     {
@@ -11724,14 +11743,14 @@
   {
    "week": 14,
    "type": "Combo: ground battle, both lead RBs' yards",
-   "subject": "Saquon Barkley 25+ rush yds + Jonathan Taylor 50+ rush yds",
+   "subject": "Saquon Barkley 30+ rush yds + Jonathan Taylor 50+ rush yds",
    "games": "2026_14_IND_PHI",
-   "model_p": 0.4931,
-   "indep_p": 0.5074,
+   "model_p": 0.4529,
+   "indep_p": 0.4686,
    "status": "pending",
    "legs": [
     {
-     "t": "Saquon Barkley 25+ rush yds",
+     "t": "Saquon Barkley 30+ rush yds",
      "r": "pending"
     },
     {
@@ -11762,10 +11781,10 @@
   {
    "week": 14,
    "type": "Combo: blowout, favorite wins + its RB yards + underdog QB yards",
-   "subject": "PHI wins + Saquon Barkley 25+ rush yds + Anthony Richardson 150+ pass yds",
+   "subject": "PHI wins + Saquon Barkley 30+ rush yds + Anthony Richardson 150+ pass yds",
    "games": "2026_14_IND_PHI",
-   "model_p": 0.2722,
-   "indep_p": 0.2609,
+   "model_p": 0.2526,
+   "indep_p": 0.2387,
    "status": "pending",
    "legs": [
     {
@@ -11773,7 +11792,7 @@
      "r": "pending"
     },
     {
-     "t": "Saquon Barkley 25+ rush yds",
+     "t": "Saquon Barkley 30+ rush yds",
      "r": "pending"
     },
     {
@@ -11806,8 +11825,8 @@
    "type": "Combo: win + likeliest TD scorer",
    "subject": "PHI wins + Jonathan Taylor scores a TD",
    "games": "2026_14_IND_PHI",
-   "model_p": 0.3199,
-   "indep_p": 0.3199,
+   "model_p": 0.3188,
+   "indep_p": 0.3188,
    "status": "pending",
    "legs": [
     {
@@ -11844,8 +11863,8 @@
    "type": "Combo: win + lead RB yards",
    "subject": "KC wins + Kenneth Walker III 30+ rush yds",
    "games": "2026_14_KC_CIN",
-   "model_p": 0.4677,
-   "indep_p": 0.4287,
+   "model_p": 0.4683,
+   "indep_p": 0.4294,
    "status": "pending",
    "legs": [
     {
@@ -11863,8 +11882,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Patrick Mahomes 200+ pass yds + Rashee Rice 4+ catches",
    "games": "2026_14_KC_CIN",
-   "model_p": 0.4895,
-   "indep_p": 0.4412,
+   "model_p": 0.5261,
+   "indep_p": 0.4801,
    "status": "pending",
    "legs": [
     {
@@ -11882,8 +11901,8 @@
    "type": "Combo: top two pass catchers",
    "subject": "Rashee Rice 4+ catches + Travis Kelce 3+ catches",
    "games": "2026_14_KC_CIN",
-   "model_p": 0.4569,
-   "indep_p": 0.4531,
+   "model_p": 0.4929,
+   "indep_p": 0.4894,
    "status": "pending",
    "legs": [
     {
@@ -11901,8 +11920,8 @@
    "type": "Combo: favorite's RB yards + underdog's WR1 catches",
    "subject": "Kenneth Walker III 30+ rush yds + Ja'Marr Chase 5+ catches",
    "games": "2026_14_KC_CIN",
-   "model_p": 0.5037,
-   "indep_p": 0.5047,
+   "model_p": 0.5046,
+   "indep_p": 0.5056,
    "status": "pending",
    "legs": [
     {
@@ -11920,8 +11939,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Patrick Mahomes 200+ pass yds + Travis Kelce 3+ catches",
    "games": "2026_14_KC_CIN",
-   "model_p": 0.5451,
-   "indep_p": 0.5118,
+   "model_p": 0.5487,
+   "indep_p": 0.5156,
    "status": "pending",
    "legs": [
     {
@@ -11939,8 +11958,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Kenneth Walker III 30+ rush yds + Patrick Mahomes 200+ pass yds",
    "games": "2026_14_KC_CIN",
-   "model_p": 0.5167,
-   "indep_p": 0.5278,
+   "model_p": 0.5217,
+   "indep_p": 0.5327,
    "status": "pending",
    "legs": [
     {
@@ -11958,8 +11977,8 @@
    "type": "Combo: ground battle, both lead RBs' yards",
    "subject": "Kenneth Walker III 30+ rush yds + Chase Brown 25+ rush yds",
    "games": "2026_14_KC_CIN",
-   "model_p": 0.4867,
-   "indep_p": 0.501,
+   "model_p": 0.4955,
+   "indep_p": 0.5095,
    "status": "pending",
    "legs": [
     {
@@ -11977,8 +11996,8 @@
    "type": "Combo: upset, underdog wins + its RB yards",
    "subject": "CIN wins + Chase Brown 25+ rush yds",
    "games": "2026_14_KC_CIN",
-   "model_p": 0.3289,
-   "indep_p": 0.2859,
+   "model_p": 0.3327,
+   "indep_p": 0.2903,
    "status": "pending",
    "legs": [
     {
@@ -11996,8 +12015,8 @@
    "type": "Combo: WR1 duel, both top receivers' catches",
    "subject": "Rashee Rice 4+ catches + Ja'Marr Chase 5+ catches",
    "games": "2026_14_KC_CIN",
-   "model_p": 0.4272,
-   "indep_p": 0.4219,
+   "model_p": 0.4607,
+   "indep_p": 0.4556,
    "status": "pending",
    "legs": [
     {
@@ -12015,8 +12034,8 @@
    "type": "Combo: win + likeliest TD scorer",
    "subject": "KC wins + Kenneth Walker III scores a TD",
    "games": "2026_14_KC_CIN",
-   "model_p": 0.2809,
-   "indep_p": 0.2809,
+   "model_p": 0.2815,
+   "indep_p": 0.2815,
    "status": "pending",
    "legs": [
     {
@@ -12034,8 +12053,8 @@
    "type": "Combo: win + lead RB yards",
    "subject": "CAR wins + Chuba Hubbard 60+ rush yds",
    "games": "2026_14_NO_CAR",
-   "model_p": 0.5078,
-   "indep_p": 0.4681,
+   "model_p": 0.5039,
+   "indep_p": 0.464,
    "status": "pending",
    "legs": [
     {
@@ -12089,10 +12108,10 @@
   {
    "week": 14,
    "type": "Combo: QB yards + WR1 catches",
-   "subject": "Spencer Rattler 175+ pass yds + Chris Olave 5+ catches",
+   "subject": "Spencer Rattler 175+ pass yds + Chris Olave 4+ catches",
    "games": "2026_14_NO_CAR",
-   "model_p": 0.4518,
-   "indep_p": 0.3997,
+   "model_p": 0.503,
+   "indep_p": 0.4562,
    "status": "pending",
    "legs": [
     {
@@ -12100,7 +12119,7 @@
      "r": "pending"
     },
     {
-     "t": "Chris Olave 5+ catches",
+     "t": "Chris Olave 4+ catches",
      "r": "pending"
     }
    ]
@@ -12108,14 +12127,14 @@
   {
    "week": 14,
    "type": "Combo: top two pass catchers",
-   "subject": "Chris Olave 5+ catches + Devaughn Vele 3+ catches",
+   "subject": "Chris Olave 4+ catches + Devaughn Vele 3+ catches",
    "games": "2026_14_NO_CAR",
-   "model_p": 0.4548,
-   "indep_p": 0.4531,
+   "model_p": 0.5271,
+   "indep_p": 0.5256,
    "status": "pending",
    "legs": [
     {
-     "t": "Chris Olave 5+ catches",
+     "t": "Chris Olave 4+ catches",
      "r": "pending"
     },
     {
@@ -12127,10 +12146,10 @@
   {
    "week": 14,
    "type": "Combo: favorite's RB yards + underdog's WR1 catches",
-   "subject": "Chuba Hubbard 60+ rush yds + Chris Olave 5+ catches",
+   "subject": "Chuba Hubbard 60+ rush yds + Chris Olave 4+ catches",
    "games": "2026_14_NO_CAR",
-   "model_p": 0.408,
-   "indep_p": 0.4092,
+   "model_p": 0.4695,
+   "indep_p": 0.4705,
    "status": "pending",
    "legs": [
     {
@@ -12138,7 +12157,7 @@
      "r": "pending"
     },
     {
-     "t": "Chris Olave 5+ catches",
+     "t": "Chris Olave 4+ catches",
      "r": "pending"
     }
    ]
@@ -12167,8 +12186,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Chuba Hubbard 60+ rush yds + Bryce Young 175+ pass yds",
    "games": "2026_14_NO_CAR",
-   "model_p": 0.4459,
-   "indep_p": 0.4589,
+   "model_p": 0.4418,
+   "indep_p": 0.4549,
    "status": "pending",
    "legs": [
     {
@@ -12186,8 +12205,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Spencer Rattler 175+ pass yds + Noah Fant 1+ catches",
    "games": "2026_14_NO_CAR",
-   "model_p": 0.528,
-   "indep_p": 0.4957,
+   "model_p": 0.5472,
+   "indep_p": 0.5192,
    "status": "pending",
    "legs": [
     {
@@ -12205,8 +12224,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Audric Estime 40+ rush yds + Spencer Rattler 175+ pass yds",
    "games": "2026_14_NO_CAR",
-   "model_p": 0.404,
-   "indep_p": 0.4181,
+   "model_p": 0.3925,
+   "indep_p": 0.4069,
    "status": "pending",
    "legs": [
     {
@@ -12224,8 +12243,8 @@
    "type": "Combo: shootout, both QBs' yards",
    "subject": "Bryce Young 175+ pass yds + Spencer Rattler 175+ pass yds",
    "games": "2026_14_NO_CAR",
-   "model_p": 0.4632,
-   "indep_p": 0.4484,
+   "model_p": 0.4561,
+   "indep_p": 0.4411,
    "status": "pending",
    "legs": [
     {
@@ -12243,8 +12262,8 @@
    "type": "Combo: ground battle, both lead RBs' yards",
    "subject": "Chuba Hubbard 60+ rush yds + Audric Estime 40+ rush yds",
    "games": "2026_14_NO_CAR",
-   "model_p": 0.411,
-   "indep_p": 0.428,
+   "model_p": 0.4025,
+   "indep_p": 0.4196,
    "status": "pending",
    "legs": [
     {
@@ -12262,8 +12281,8 @@
    "type": "Combo: upset, underdog wins + its RB yards",
    "subject": "NO wins + Audric Estime 40+ rush yds",
    "games": "2026_14_NO_CAR",
-   "model_p": 0.2232,
-   "indep_p": 0.1863,
+   "model_p": 0.2216,
+   "indep_p": 0.1843,
    "status": "pending",
    "legs": [
     {
@@ -12281,8 +12300,8 @@
    "type": "Combo: blowout, favorite wins + its RB yards + underdog QB yards",
    "subject": "CAR wins + Chuba Hubbard 60+ rush yds + Spencer Rattler 175+ pass yds",
    "games": "2026_14_NO_CAR",
-   "model_p": 0.3149,
-   "indep_p": 0.2994,
+   "model_p": 0.3072,
+   "indep_p": 0.292,
    "status": "pending",
    "legs": [
     {
@@ -12302,10 +12321,10 @@
   {
    "week": 14,
    "type": "Combo: WR1 duel, both top receivers' catches",
-   "subject": "Tetairoa McMillan 4+ catches + Chris Olave 5+ catches",
+   "subject": "Tetairoa McMillan 4+ catches + Chris Olave 4+ catches",
    "games": "2026_14_NO_CAR",
-   "model_p": 0.3963,
-   "indep_p": 0.3906,
+   "model_p": 0.4581,
+   "indep_p": 0.4531,
    "status": "pending",
    "legs": [
     {
@@ -12313,7 +12332,7 @@
      "r": "pending"
     },
     {
-     "t": "Chris Olave 5+ catches",
+     "t": "Chris Olave 4+ catches",
      "r": "pending"
     }
    ]
@@ -12323,8 +12342,8 @@
    "type": "Combo: win + likeliest TD scorer",
    "subject": "CAR wins + Chuba Hubbard scores a TD",
    "games": "2026_14_NO_CAR",
-   "model_p": 0.449,
-   "indep_p": 0.449,
+   "model_p": 0.4569,
+   "indep_p": 0.4569,
    "status": "pending",
    "legs": [
     {
@@ -12340,10 +12359,10 @@
   {
    "week": 14,
    "type": "Combo: win + lead RB yards",
-   "subject": "BAL wins + Derrick Henry 60+ rush yds",
+   "subject": "BAL wins + Derrick Henry 50+ rush yds",
    "games": "2026_14_TB_BAL",
-   "model_p": 0.401,
-   "indep_p": 0.3562,
+   "model_p": 0.439,
+   "indep_p": 0.3995,
    "status": "pending",
    "legs": [
     {
@@ -12351,7 +12370,7 @@
      "r": "pending"
     },
     {
-     "t": "Derrick Henry 60+ rush yds",
+     "t": "Derrick Henry 50+ rush yds",
      "r": "pending"
     }
    ]
@@ -12361,8 +12380,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Jacoby Brissett 175+ pass yds + Zay Flowers 4+ catches",
    "games": "2026_14_TB_BAL",
-   "model_p": 0.4952,
-   "indep_p": 0.4464,
+   "model_p": 0.5022,
+   "indep_p": 0.4539,
    "status": "pending",
    "legs": [
     {
@@ -12399,8 +12418,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Baker Mayfield 175+ pass yds + Chris Godwin Jr. 3+ catches",
    "games": "2026_14_TB_BAL",
-   "model_p": 0.5339,
-   "indep_p": 0.4888,
+   "model_p": 0.5288,
+   "indep_p": 0.4834,
    "status": "pending",
    "legs": [
     {
@@ -12435,14 +12454,14 @@
   {
    "week": 14,
    "type": "Combo: favorite's RB yards + underdog's WR1 catches",
-   "subject": "Derrick Henry 60+ rush yds + Chris Godwin Jr. 3+ catches",
+   "subject": "Derrick Henry 50+ rush yds + Chris Godwin Jr. 3+ catches",
    "games": "2026_14_TB_BAL",
-   "model_p": 0.4793,
-   "indep_p": 0.4803,
+   "model_p": 0.5379,
+   "indep_p": 0.5387,
    "status": "pending",
    "legs": [
     {
-     "t": "Derrick Henry 60+ rush yds",
+     "t": "Derrick Henry 50+ rush yds",
      "r": "pending"
     },
     {
@@ -12456,8 +12475,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Jacoby Brissett 175+ pass yds + Mark Andrews 2+ catches",
    "games": "2026_14_TB_BAL",
-   "model_p": 0.4839,
-   "indep_p": 0.4464,
+   "model_p": 0.491,
+   "indep_p": 0.4539,
    "status": "pending",
    "legs": [
     {
@@ -12473,14 +12492,14 @@
   {
    "week": 14,
    "type": "Combo: lead RB yards + own QB yards",
-   "subject": "Derrick Henry 60+ rush yds + Jacoby Brissett 175+ pass yds",
+   "subject": "Derrick Henry 50+ rush yds + Jacoby Brissett 175+ pass yds",
    "games": "2026_14_TB_BAL",
-   "model_p": 0.4245,
-   "indep_p": 0.4381,
+   "model_p": 0.4879,
+   "indep_p": 0.4997,
    "status": "pending",
    "legs": [
     {
-     "t": "Derrick Henry 60+ rush yds",
+     "t": "Derrick Henry 50+ rush yds",
      "r": "pending"
     },
     {
@@ -12494,8 +12513,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Baker Mayfield 175+ pass yds + Cade Otton 2+ catches",
    "games": "2026_14_TB_BAL",
-   "model_p": 0.5234,
-   "indep_p": 0.4888,
+   "model_p": 0.5183,
+   "indep_p": 0.4834,
    "status": "pending",
    "legs": [
     {
@@ -12513,8 +12532,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Bucky Irving 60+ rush yds + Baker Mayfield 175+ pass yds",
    "games": "2026_14_TB_BAL",
-   "model_p": 0.458,
-   "indep_p": 0.4708,
+   "model_p": 0.4533,
+   "indep_p": 0.4662,
    "status": "pending",
    "legs": [
     {
@@ -12532,8 +12551,8 @@
    "type": "Combo: shootout, both QBs' yards",
    "subject": "Jacoby Brissett 175+ pass yds + Baker Mayfield 175+ pass yds",
    "games": "2026_14_TB_BAL",
-   "model_p": 0.4609,
-   "indep_p": 0.4458,
+   "model_p": 0.4634,
+   "indep_p": 0.4484,
    "status": "pending",
    "legs": [
     {
@@ -12549,14 +12568,14 @@
   {
    "week": 14,
    "type": "Combo: ground battle, both lead RBs' yards",
-   "subject": "Derrick Henry 60+ rush yds + Bucky Irving 60+ rush yds",
+   "subject": "Derrick Henry 50+ rush yds + Bucky Irving 60+ rush yds",
    "games": "2026_14_TB_BAL",
-   "model_p": 0.4468,
-   "indep_p": 0.4626,
+   "model_p": 0.5057,
+   "indep_p": 0.5195,
    "status": "pending",
    "legs": [
     {
-     "t": "Derrick Henry 60+ rush yds",
+     "t": "Derrick Henry 50+ rush yds",
      "r": "pending"
     },
     {
@@ -12570,8 +12589,8 @@
    "type": "Combo: upset, underdog wins + its RB yards",
    "subject": "TB wins + Bucky Irving 60+ rush yds",
    "games": "2026_14_TB_BAL",
-   "model_p": 0.365,
-   "indep_p": 0.3229,
+   "model_p": 0.3653,
+   "indep_p": 0.3233,
    "status": "pending",
    "legs": [
     {
@@ -12587,10 +12606,10 @@
   {
    "week": 14,
    "type": "Combo: blowout, favorite wins + its RB yards + underdog QB yards",
-   "subject": "BAL wins + Derrick Henry 60+ rush yds + Baker Mayfield 175+ pass yds",
+   "subject": "BAL wins + Derrick Henry 50+ rush yds + Baker Mayfield 175+ pass yds",
    "games": "2026_14_TB_BAL",
-   "model_p": 0.2587,
-   "indep_p": 0.2401,
+   "model_p": 0.2798,
+   "indep_p": 0.2664,
    "status": "pending",
    "legs": [
     {
@@ -12598,7 +12617,7 @@
      "r": "pending"
     },
     {
-     "t": "Derrick Henry 60+ rush yds",
+     "t": "Derrick Henry 50+ rush yds",
      "r": "pending"
     },
     {
@@ -12631,8 +12650,8 @@
    "type": "Combo: win + likeliest TD scorer",
    "subject": "BAL wins + Derrick Henry scores a TD",
    "games": "2026_14_TB_BAL",
-   "model_p": 0.3048,
-   "indep_p": 0.3048,
+   "model_p": 0.3054,
+   "indep_p": 0.3054,
    "status": "pending",
    "legs": [
     {
@@ -12650,8 +12669,8 @@
    "type": "Combo: win + lead RB yards",
    "subject": "DET wins + Jahmyr Gibbs 70+ rush yds",
    "games": "2026_14_TEN_DET",
-   "model_p": 0.6175,
-   "indep_p": 0.5918,
+   "model_p": 0.6151,
+   "indep_p": 0.5893,
    "status": "pending",
    "legs": [
     {
@@ -12669,8 +12688,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Jared Goff 250+ pass yds + Amon-Ra St. Brown 5+ catches",
    "games": "2026_14_TEN_DET",
-   "model_p": 0.5005,
-   "indep_p": 0.4521,
+   "model_p": 0.4986,
+   "indep_p": 0.45,
    "status": "pending",
    "legs": [
     {
@@ -12707,8 +12726,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Cam Ward 175+ pass yds + Elic Ayomanor 2+ catches",
    "games": "2026_14_TEN_DET",
-   "model_p": 0.5591,
-   "indep_p": 0.518,
+   "model_p": 0.5574,
+   "indep_p": 0.5162,
    "status": "pending",
    "legs": [
     {
@@ -12745,8 +12764,8 @@
    "type": "Combo: favorite's RB yards + underdog's WR1 catches",
    "subject": "Jahmyr Gibbs 70+ rush yds + Elic Ayomanor 2+ catches",
    "games": "2026_14_TEN_DET",
-   "model_p": 0.5321,
-   "indep_p": 0.533,
+   "model_p": 0.5298,
+   "indep_p": 0.5307,
    "status": "pending",
    "legs": [
     {
@@ -12764,8 +12783,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Jared Goff 250+ pass yds + Sam LaPorta 3+ catches",
    "games": "2026_14_TEN_DET",
-   "model_p": 0.4894,
-   "indep_p": 0.4521,
+   "model_p": 0.4874,
+   "indep_p": 0.45,
    "status": "pending",
    "legs": [
     {
@@ -12783,8 +12802,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Jahmyr Gibbs 70+ rush yds + Jared Goff 250+ pass yds",
    "games": "2026_14_TEN_DET",
-   "model_p": 0.4476,
-   "indep_p": 0.4606,
+   "model_p": 0.4434,
+   "indep_p": 0.4566,
    "status": "pending",
    "legs": [
     {
@@ -12802,8 +12821,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Cam Ward 175+ pass yds + Gunnar Helm 3+ catches",
    "games": "2026_14_TEN_DET",
-   "model_p": 0.4885,
-   "indep_p": 0.4512,
+   "model_p": 0.487,
+   "indep_p": 0.4496,
    "status": "pending",
    "legs": [
     {
@@ -12821,8 +12840,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Tony Pollard 50+ rush yds + Cam Ward 175+ pass yds",
    "games": "2026_14_TEN_DET",
-   "model_p": 0.4495,
-   "indep_p": 0.4625,
+   "model_p": 0.4425,
+   "indep_p": 0.4557,
    "status": "pending",
    "legs": [
     {
@@ -12840,8 +12859,8 @@
    "type": "Combo: shootout, both QBs' yards",
    "subject": "Jared Goff 250+ pass yds + Cam Ward 175+ pass yds",
    "games": "2026_14_TEN_DET",
-   "model_p": 0.4627,
-   "indep_p": 0.4477,
+   "model_p": 0.4592,
+   "indep_p": 0.4441,
    "status": "pending",
    "legs": [
     {
@@ -12859,8 +12878,8 @@
    "type": "Combo: ground battle, both lead RBs' yards",
    "subject": "Jahmyr Gibbs 70+ rush yds + Tony Pollard 50+ rush yds",
    "games": "2026_14_TEN_DET",
-   "model_p": 0.4604,
-   "indep_p": 0.4758,
+   "model_p": 0.4528,
+   "indep_p": 0.4685,
    "status": "pending",
    "legs": [
     {
@@ -12878,8 +12897,8 @@
    "type": "Combo: upset, underdog wins + its RB yards",
    "subject": "TEN wins + Tony Pollard 50+ rush yds",
    "games": "2026_14_TEN_DET",
-   "model_p": 0.1181,
-   "indep_p": 0.0965,
+   "model_p": 0.1174,
+   "indep_p": 0.0954,
    "status": "pending",
    "legs": [
     {
@@ -12897,8 +12916,8 @@
    "type": "Combo: blowout, favorite wins + its RB yards + underdog QB yards",
    "subject": "DET wins + Jahmyr Gibbs 70+ rush yds + Cam Ward 175+ pass yds",
    "games": "2026_14_TEN_DET",
-   "model_p": 0.4061,
-   "indep_p": 0.3955,
+   "model_p": 0.403,
+   "indep_p": 0.3925,
    "status": "pending",
    "legs": [
     {
@@ -12939,8 +12958,8 @@
    "type": "Combo: win + likeliest TD scorer",
    "subject": "DET wins + Jahmyr Gibbs scores a TD",
    "games": "2026_14_TEN_DET",
-   "model_p": 0.6918,
-   "indep_p": 0.6918,
+   "model_p": 0.6884,
+   "indep_p": 0.6884,
    "status": "pending",
    "legs": [
     {
@@ -12958,8 +12977,8 @@
    "type": "Combo: win + lead RB yards",
    "subject": "LV wins + Ashton Jeanty 20+ rush yds",
    "games": "2026_14_LAC_LV",
-   "model_p": 0.4652,
-   "indep_p": 0.4243,
+   "model_p": 0.4605,
+   "indep_p": 0.4191,
    "status": "pending",
    "legs": [
     {
@@ -12977,8 +12996,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Fernando Mendoza 150+ pass yds + Tre Tucker 2+ catches",
    "games": "2026_14_LAC_LV",
-   "model_p": 0.5553,
-   "indep_p": 0.5131,
+   "model_p": 0.5487,
+   "indep_p": 0.5055,
    "status": "pending",
    "legs": [
     {
@@ -13013,33 +13032,14 @@
   {
    "week": 14,
    "type": "Combo: QB yards + WR1 catches",
-   "subject": "Justin Herbert 150+ pass yds + Tre Harris 3+ catches",
+   "subject": "Justin Herbert 150+ pass yds + Ladd McConkey 3+ catches",
    "games": "2026_14_LAC_LV",
-   "model_p": 0.5042,
-   "indep_p": 0.4579,
+   "model_p": 0.5035,
+   "indep_p": 0.4572,
    "status": "pending",
    "legs": [
     {
      "t": "Justin Herbert 150+ pass yds",
-     "r": "pending"
-    },
-    {
-     "t": "Tre Harris 3+ catches",
-     "r": "pending"
-    }
-   ]
-  },
-  {
-   "week": 14,
-   "type": "Combo: top two pass catchers",
-   "subject": "Tre Harris 3+ catches + Ladd McConkey 3+ catches",
-   "games": "2026_14_LAC_LV",
-   "model_p": 0.3926,
-   "indep_p": 0.3906,
-   "status": "pending",
-   "legs": [
-    {
-     "t": "Tre Harris 3+ catches",
      "r": "pending"
     },
     {
@@ -13050,15 +13050,15 @@
   },
   {
    "week": 14,
-   "type": "Combo: favorite's RB yards + underdog's WR1 catches",
-   "subject": "Ashton Jeanty 20+ rush yds + Tre Harris 3+ catches",
+   "type": "Combo: top two pass catchers",
+   "subject": "Ladd McConkey 3+ catches + Tre Harris 3+ catches",
    "games": "2026_14_LAC_LV",
-   "model_p": 0.4496,
-   "indep_p": 0.4506,
+   "model_p": 0.3926,
+   "indep_p": 0.3906,
    "status": "pending",
    "legs": [
     {
-     "t": "Ashton Jeanty 20+ rush yds",
+     "t": "Ladd McConkey 3+ catches",
      "r": "pending"
     },
     {
@@ -13069,11 +13069,30 @@
   },
   {
    "week": 14,
+   "type": "Combo: favorite's RB yards + underdog's WR1 catches",
+   "subject": "Ashton Jeanty 20+ rush yds + Ladd McConkey 3+ catches",
+   "games": "2026_14_LAC_LV",
+   "model_p": 0.444,
+   "indep_p": 0.4451,
+   "status": "pending",
+   "legs": [
+    {
+     "t": "Ashton Jeanty 20+ rush yds",
+     "r": "pending"
+    },
+    {
+     "t": "Ladd McConkey 3+ catches",
+     "r": "pending"
+    }
+   ]
+  },
+  {
+   "week": 14,
    "type": "Combo: QB yards + top TE catches",
    "subject": "Fernando Mendoza 150+ pass yds + Michael Mayer 3+ catches",
    "games": "2026_14_LAC_LV",
-   "model_p": 0.5088,
-   "indep_p": 0.4751,
+   "model_p": 0.5026,
+   "indep_p": 0.4681,
    "status": "pending",
    "legs": [
     {
@@ -13091,8 +13110,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Ashton Jeanty 20+ rush yds + Fernando Mendoza 150+ pass yds",
    "games": "2026_14_LAC_LV",
-   "model_p": 0.5375,
-   "indep_p": 0.548,
+   "model_p": 0.5223,
+   "indep_p": 0.5333,
    "status": "pending",
    "legs": [
     {
@@ -13110,8 +13129,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Justin Herbert 150+ pass yds + Charlie Kolar 1+ catches",
    "games": "2026_14_LAC_LV",
-   "model_p": 0.6298,
-   "indep_p": 0.6045,
+   "model_p": 0.6288,
+   "indep_p": 0.6035,
    "status": "pending",
    "legs": [
     {
@@ -13129,8 +13148,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Omarion Hampton 50+ rush yds + Justin Herbert 150+ pass yds",
    "games": "2026_14_LAC_LV",
-   "model_p": 0.4727,
-   "indep_p": 0.4849,
+   "model_p": 0.4669,
+   "indep_p": 0.4793,
    "status": "pending",
    "legs": [
     {
@@ -13148,8 +13167,8 @@
    "type": "Combo: shootout, both QBs' yards",
    "subject": "Fernando Mendoza 150+ pass yds + Justin Herbert 150+ pass yds",
    "games": "2026_14_LAC_LV",
-   "model_p": 0.5688,
-   "indep_p": 0.5569,
+   "model_p": 0.56,
+   "indep_p": 0.5478,
    "status": "pending",
    "legs": [
     {
@@ -13167,8 +13186,8 @@
    "type": "Combo: ground battle, both lead RBs' yards",
    "subject": "Ashton Jeanty 20+ rush yds + Omarion Hampton 50+ rush yds",
    "games": "2026_14_LAC_LV",
-   "model_p": 0.4619,
-   "indep_p": 0.4772,
+   "model_p": 0.451,
+   "indep_p": 0.4666,
    "status": "pending",
    "legs": [
     {
@@ -13186,8 +13205,8 @@
    "type": "Combo: upset, underdog wins + its RB yards",
    "subject": "LAC wins + Omarion Hampton 50+ rush yds",
    "games": "2026_14_LAC_LV",
-   "model_p": 0.3154,
-   "indep_p": 0.2723,
+   "model_p": 0.313,
+   "indep_p": 0.2696,
    "status": "pending",
    "legs": [
     {
@@ -13205,8 +13224,8 @@
    "type": "Combo: blowout, favorite wins + its RB yards + underdog QB yards",
    "subject": "LV wins + Ashton Jeanty 20+ rush yds + Justin Herbert 150+ pass yds",
    "games": "2026_14_LAC_LV",
-   "model_p": 0.3298,
-   "indep_p": 0.3109,
+   "model_p": 0.326,
+   "indep_p": 0.3066,
    "status": "pending",
    "legs": [
     {
@@ -13226,7 +13245,7 @@
   {
    "week": 14,
    "type": "Combo: WR1 duel, both top receivers' catches",
-   "subject": "Tre Tucker 2+ catches + Tre Harris 3+ catches",
+   "subject": "Tre Tucker 2+ catches + Ladd McConkey 3+ catches",
    "games": "2026_14_LAC_LV",
    "model_p": 0.4272,
    "indep_p": 0.4219,
@@ -13237,7 +13256,7 @@
      "r": "pending"
     },
     {
-     "t": "Tre Harris 3+ catches",
+     "t": "Ladd McConkey 3+ catches",
      "r": "pending"
     }
    ]
@@ -13247,8 +13266,8 @@
    "type": "Combo: win + likeliest TD scorer",
    "subject": "LV wins + Omarion Hampton scores a TD",
    "games": "2026_14_LAC_LV",
-   "model_p": 0.2507,
-   "indep_p": 0.2507,
+   "model_p": 0.2542,
+   "indep_p": 0.2542,
    "status": "pending",
    "legs": [
     {
@@ -13266,8 +13285,8 @@
    "type": "Combo: win + lead RB yards",
    "subject": "SF wins + Christian McCaffrey 30+ rush yds",
    "games": "2026_14_LA_SF",
-   "model_p": 0.4598,
-   "indep_p": 0.4174,
+   "model_p": 0.4624,
+   "indep_p": 0.4202,
    "status": "pending",
    "legs": [
     {
@@ -13285,8 +13304,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Brock Purdy 200+ pass yds + Keenan Allen 3+ catches",
    "games": "2026_14_LA_SF",
-   "model_p": 0.4659,
-   "indep_p": 0.415,
+   "model_p": 0.4682,
+   "indep_p": 0.4176,
    "status": "pending",
    "legs": [
     {
@@ -13302,14 +13321,14 @@
   {
    "week": 14,
    "type": "Combo: top two pass catchers",
-   "subject": "George Kittle 5+ catches + Keenan Allen 3+ catches",
+   "subject": "George Kittle 4+ catches + Keenan Allen 3+ catches",
    "games": "2026_14_LA_SF",
-   "model_p": 0.3949,
-   "indep_p": 0.3906,
+   "model_p": 0.4569,
+   "indep_p": 0.4531,
    "status": "pending",
    "legs": [
     {
-     "t": "George Kittle 5+ catches",
+     "t": "George Kittle 4+ catches",
      "r": "pending"
     },
     {
@@ -13323,8 +13342,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Matthew Stafford 175+ pass yds + Konata Mumpfield 2+ catches",
    "games": "2026_14_LA_SF",
-   "model_p": 0.5686,
-   "indep_p": 0.5263,
+   "model_p": 0.5763,
+   "indep_p": 0.5348,
    "status": "pending",
    "legs": [
     {
@@ -13361,8 +13380,8 @@
    "type": "Combo: favorite's RB yards + underdog's WR1 catches",
    "subject": "Christian McCaffrey 30+ rush yds + Konata Mumpfield 2+ catches",
    "games": "2026_14_LA_SF",
-   "model_p": 0.5012,
-   "indep_p": 0.5022,
+   "model_p": 0.5047,
+   "indep_p": 0.5057,
    "status": "pending",
    "legs": [
     {
@@ -13378,10 +13397,10 @@
   {
    "week": 14,
    "type": "Combo: QB yards + top TE catches",
-   "subject": "Brock Purdy 200+ pass yds + George Kittle 5+ catches",
+   "subject": "Brock Purdy 200+ pass yds + George Kittle 4+ catches",
    "games": "2026_14_LA_SF",
-   "model_p": 0.4542,
-   "indep_p": 0.415,
+   "model_p": 0.5192,
+   "indep_p": 0.4844,
    "status": "pending",
    "legs": [
     {
@@ -13389,7 +13408,7 @@
      "r": "pending"
     },
     {
-     "t": "George Kittle 5+ catches",
+     "t": "George Kittle 4+ catches",
      "r": "pending"
     }
    ]
@@ -13399,8 +13418,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Christian McCaffrey 30+ rush yds + Brock Purdy 200+ pass yds",
    "games": "2026_14_LA_SF",
-   "model_p": 0.4469,
-   "indep_p": 0.46,
+   "model_p": 0.4531,
+   "indep_p": 0.466,
    "status": "pending",
    "legs": [
     {
@@ -13418,8 +13437,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Matthew Stafford 175+ pass yds + Tyler Higbee 2+ catches",
    "games": "2026_14_LA_SF",
-   "model_p": 0.592,
-   "indep_p": 0.5626,
+   "model_p": 0.6006,
+   "indep_p": 0.5717,
    "status": "pending",
    "legs": [
     {
@@ -13437,8 +13456,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Blake Corum 30+ rush yds + Matthew Stafford 175+ pass yds",
    "games": "2026_14_LA_SF",
-   "model_p": 0.5053,
-   "indep_p": 0.5168,
+   "model_p": 0.5123,
+   "indep_p": 0.5236,
    "status": "pending",
    "legs": [
     {
@@ -13456,8 +13475,8 @@
    "type": "Combo: shootout, both QBs' yards",
    "subject": "Brock Purdy 200+ pass yds + Matthew Stafford 175+ pass yds",
    "games": "2026_14_LA_SF",
-   "model_p": 0.496,
-   "indep_p": 0.4821,
+   "model_p": 0.5064,
+   "indep_p": 0.4929,
    "status": "pending",
    "legs": [
     {
@@ -13475,8 +13494,8 @@
    "type": "Combo: ground battle, both lead RBs' yards",
    "subject": "Christian McCaffrey 30+ rush yds + Blake Corum 30+ rush yds",
    "games": "2026_14_LA_SF",
-   "model_p": 0.4782,
-   "indep_p": 0.4931,
+   "model_p": 0.4803,
+   "indep_p": 0.4951,
    "status": "pending",
    "legs": [
     {
@@ -13494,8 +13513,8 @@
    "type": "Combo: upset, underdog wins + its RB yards",
    "subject": "LA wins + Blake Corum 30+ rush yds",
    "games": "2026_14_LA_SF",
-   "model_p": 0.3223,
-   "indep_p": 0.2829,
+   "model_p": 0.3217,
+   "indep_p": 0.2821,
    "status": "pending",
    "legs": [
     {
@@ -13513,8 +13532,8 @@
    "type": "Combo: blowout, favorite wins + its RB yards + underdog QB yards",
    "subject": "SF wins + Christian McCaffrey 30+ rush yds + Matthew Stafford 175+ pass yds",
    "games": "2026_14_LA_SF",
-   "model_p": 0.3231,
-   "indep_p": 0.303,
+   "model_p": 0.3306,
+   "indep_p": 0.31,
    "status": "pending",
    "legs": [
     {
@@ -13555,8 +13574,8 @@
    "type": "Combo: win + likeliest TD scorer",
    "subject": "SF wins + Christian McCaffrey scores a TD",
    "games": "2026_14_LA_SF",
-   "model_p": 0.2964,
-   "indep_p": 0.2964,
+   "model_p": 0.2946,
+   "indep_p": 0.2946,
    "status": "pending",
    "legs": [
     {
@@ -13574,8 +13593,8 @@
    "type": "Combo: win + lead RB yards",
    "subject": "SEA wins + Zach Charbonnet 50+ rush yds",
    "games": "2026_14_NYG_SEA",
-   "model_p": 0.5332,
-   "indep_p": 0.4951,
+   "model_p": 0.5345,
+   "indep_p": 0.4965,
    "status": "pending",
    "legs": [
     {
@@ -13593,8 +13612,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Sam Darnold 175+ pass yds + Jaxon Smith-Njigba 6+ catches",
    "games": "2026_14_NYG_SEA",
-   "model_p": 0.4968,
-   "indep_p": 0.4481,
+   "model_p": 0.4969,
+   "indep_p": 0.4482,
    "status": "pending",
    "legs": [
     {
@@ -13629,10 +13648,10 @@
   {
    "week": 14,
    "type": "Combo: QB yards + WR1 catches",
-   "subject": "J.J. McCarthy 150+ pass yds + Malachi Fields 3+ catches",
+   "subject": "J.J. McCarthy 150+ pass yds + Malachi Fields 2+ catches",
    "games": "2026_14_NYG_SEA",
-   "model_p": 0.4601,
-   "indep_p": 0.4087,
+   "model_p": 0.5501,
+   "indep_p": 0.5086,
    "status": "pending",
    "legs": [
     {
@@ -13640,7 +13659,7 @@
      "r": "pending"
     },
     {
-     "t": "Malachi Fields 3+ catches",
+     "t": "Malachi Fields 2+ catches",
      "r": "pending"
     }
    ]
@@ -13648,14 +13667,14 @@
   {
    "week": 14,
    "type": "Combo: top two pass catchers",
-   "subject": "Malachi Fields 3+ catches + Isaiah Likely 3+ catches",
+   "subject": "Malachi Fields 2+ catches + Isaiah Likely 3+ catches",
    "games": "2026_14_NYG_SEA",
-   "model_p": 0.4259,
-   "indep_p": 0.4219,
+   "model_p": 0.5263,
+   "indep_p": 0.5231,
    "status": "pending",
    "legs": [
     {
-     "t": "Malachi Fields 3+ catches",
+     "t": "Malachi Fields 2+ catches",
      "r": "pending"
     },
     {
@@ -13667,10 +13686,10 @@
   {
    "week": 14,
    "type": "Combo: favorite's RB yards + underdog's WR1 catches",
-   "subject": "Zach Charbonnet 50+ rush yds + Malachi Fields 3+ catches",
+   "subject": "Zach Charbonnet 50+ rush yds + Malachi Fields 2+ catches",
    "games": "2026_14_NYG_SEA",
-   "model_p": 0.429,
-   "indep_p": 0.4301,
+   "model_p": 0.534,
+   "indep_p": 0.5349,
    "status": "pending",
    "legs": [
     {
@@ -13678,7 +13697,7 @@
      "r": "pending"
     },
     {
-     "t": "Malachi Fields 3+ catches",
+     "t": "Malachi Fields 2+ catches",
      "r": "pending"
     }
    ]
@@ -13688,8 +13707,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Sam Darnold 175+ pass yds + AJ Barner 3+ catches",
    "games": "2026_14_NYG_SEA",
-   "model_p": 0.4541,
-   "indep_p": 0.4149,
+   "model_p": 0.4542,
+   "indep_p": 0.415,
    "status": "pending",
    "legs": [
     {
@@ -13707,8 +13726,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Zach Charbonnet 50+ rush yds + Sam Darnold 175+ pass yds",
    "games": "2026_14_NYG_SEA",
-   "model_p": 0.4437,
-   "indep_p": 0.4568,
+   "model_p": 0.4452,
+   "indep_p": 0.4583,
    "status": "pending",
    "legs": [
     {
@@ -13726,8 +13745,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "J.J. McCarthy 150+ pass yds + Isaiah Likely 3+ catches",
    "games": "2026_14_NYG_SEA",
-   "model_p": 0.4792,
-   "indep_p": 0.4414,
+   "model_p": 0.4807,
+   "indep_p": 0.4429,
    "status": "pending",
    "legs": [
     {
@@ -13745,8 +13764,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Cam Skattebo 30+ rush yds + J.J. McCarthy 150+ pass yds",
    "games": "2026_14_NYG_SEA",
-   "model_p": 0.4591,
-   "indep_p": 0.4717,
+   "model_p": 0.4576,
+   "indep_p": 0.4703,
    "status": "pending",
    "legs": [
     {
@@ -13764,8 +13783,8 @@
    "type": "Combo: shootout, both QBs' yards",
    "subject": "Sam Darnold 175+ pass yds + J.J. McCarthy 150+ pass yds",
    "games": "2026_14_NYG_SEA",
-   "model_p": 0.4494,
-   "indep_p": 0.4341,
+   "model_p": 0.451,
+   "indep_p": 0.4357,
    "status": "pending",
    "legs": [
     {
@@ -13783,8 +13802,8 @@
    "type": "Combo: ground battle, both lead RBs' yards",
    "subject": "Zach Charbonnet 50+ rush yds + Cam Skattebo 30+ rush yds",
    "games": "2026_14_NYG_SEA",
-   "model_p": 0.4818,
-   "indep_p": 0.4965,
+   "model_p": 0.4799,
+   "indep_p": 0.4947,
    "status": "pending",
    "legs": [
     {
@@ -13802,8 +13821,8 @@
    "type": "Combo: upset, underdog wins + its RB yards",
    "subject": "NYG wins + Cam Skattebo 30+ rush yds",
    "games": "2026_14_NYG_SEA",
-   "model_p": 0.2351,
-   "indep_p": 0.2024,
+   "model_p": 0.2341,
+   "indep_p": 0.2011,
    "status": "pending",
    "legs": [
     {
@@ -13821,8 +13840,8 @@
    "type": "Combo: blowout, favorite wins + its RB yards + underdog QB yards",
    "subject": "SEA wins + Zach Charbonnet 50+ rush yds + J.J. McCarthy 150+ pass yds",
    "games": "2026_14_NYG_SEA",
-   "model_p": 0.3385,
-   "indep_p": 0.3237,
+   "model_p": 0.3407,
+   "indep_p": 0.3258,
    "status": "pending",
    "legs": [
     {
@@ -13842,10 +13861,10 @@
   {
    "week": 14,
    "type": "Combo: WR1 duel, both top receivers' catches",
-   "subject": "Jaxon Smith-Njigba 6+ catches + Malachi Fields 3+ catches",
+   "subject": "Jaxon Smith-Njigba 6+ catches + Malachi Fields 2+ catches",
    "games": "2026_14_NYG_SEA",
-   "model_p": 0.4272,
-   "indep_p": 0.4219,
+   "model_p": 0.5274,
+   "indep_p": 0.5231,
    "status": "pending",
    "legs": [
     {
@@ -13853,7 +13872,7 @@
      "r": "pending"
     },
     {
-     "t": "Malachi Fields 3+ catches",
+     "t": "Malachi Fields 2+ catches",
      "r": "pending"
     }
    ]
@@ -13863,8 +13882,8 @@
    "type": "Combo: win + likeliest TD scorer",
    "subject": "SEA wins + Jaxon Smith-Njigba scores a TD",
    "games": "2026_14_NYG_SEA",
-   "model_p": 0.4208,
-   "indep_p": 0.4208,
+   "model_p": 0.4151,
+   "indep_p": 0.4151,
    "status": "pending",
    "legs": [
     {
@@ -13882,8 +13901,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Jordan Love 175+ pass yds + Savion Williams 2+ catches",
    "games": "2026_14_BUF_GB",
-   "model_p": 0.5743,
-   "indep_p": 0.5326,
+   "model_p": 0.5781,
+   "indep_p": 0.5369,
    "status": "pending",
    "legs": [
     {
@@ -13920,8 +13939,8 @@
    "type": "Combo: win + lead RB yards",
    "subject": "BUF wins + James Cook 70+ rush yds",
    "games": "2026_14_BUF_GB",
-   "model_p": 0.466,
-   "indep_p": 0.4233,
+   "model_p": 0.4637,
+   "indep_p": 0.4208,
    "status": "pending",
    "legs": [
     {
@@ -13937,14 +13956,14 @@
   {
    "week": 14,
    "type": "Combo: QB yards + WR1 catches",
-   "subject": "Josh Allen 150+ pass yds + Khalil Shakir 3+ catches",
+   "subject": "Josh Allen 175+ pass yds + Khalil Shakir 3+ catches",
    "games": "2026_14_BUF_GB",
-   "model_p": 0.5188,
-   "indep_p": 0.475,
+   "model_p": 0.4839,
+   "indep_p": 0.4343,
    "status": "pending",
    "legs": [
     {
-     "t": "Josh Allen 150+ pass yds",
+     "t": "Josh Allen 175+ pass yds",
      "r": "pending"
     },
     {
@@ -13958,8 +13977,8 @@
    "type": "Combo: top two pass catchers",
    "subject": "Khalil Shakir 3+ catches + DJ Moore 2+ catches",
    "games": "2026_14_BUF_GB",
-   "model_p": 0.4859,
-   "indep_p": 0.4844,
+   "model_p": 0.5246,
+   "indep_p": 0.5231,
    "status": "pending",
    "legs": [
     {
@@ -13977,8 +13996,8 @@
    "type": "Combo: favorite's RB yards + underdog's WR1 catches",
    "subject": "James Cook 70+ rush yds + Savion Williams 2+ catches",
    "games": "2026_14_BUF_GB",
-   "model_p": 0.4906,
-   "indep_p": 0.4916,
+   "model_p": 0.4877,
+   "indep_p": 0.4887,
    "status": "pending",
    "legs": [
     {
@@ -13994,14 +14013,14 @@
   {
    "week": 14,
    "type": "Combo: QB yards + top TE catches",
-   "subject": "Josh Allen 150+ pass yds + Dalton Kincaid 1+ catches",
+   "subject": "Josh Allen 175+ pass yds + Dalton Kincaid 1+ catches",
    "games": "2026_14_BUF_GB",
-   "model_p": 0.6512,
-   "indep_p": 0.627,
+   "model_p": 0.5586,
+   "indep_p": 0.5308,
    "status": "pending",
    "legs": [
     {
-     "t": "Josh Allen 150+ pass yds",
+     "t": "Josh Allen 175+ pass yds",
      "r": "pending"
     },
     {
@@ -14013,10 +14032,10 @@
   {
    "week": 14,
    "type": "Combo: lead RB yards + own QB yards",
-   "subject": "James Cook 70+ rush yds + Josh Allen 150+ pass yds",
+   "subject": "James Cook 70+ rush yds + Josh Allen 175+ pass yds",
    "games": "2026_14_BUF_GB",
-   "model_p": 0.504,
-   "indep_p": 0.5153,
+   "model_p": 0.42,
+   "indep_p": 0.4337,
    "status": "pending",
    "legs": [
     {
@@ -14024,7 +14043,7 @@
      "r": "pending"
     },
     {
-     "t": "Josh Allen 150+ pass yds",
+     "t": "Josh Allen 175+ pass yds",
      "r": "pending"
     }
    ]
@@ -14034,8 +14053,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Jordan Love 175+ pass yds + Tucker Kraft 4+ catches",
    "games": "2026_14_BUF_GB",
-   "model_p": 0.4946,
-   "indep_p": 0.4591,
+   "model_p": 0.4979,
+   "indep_p": 0.4628,
    "status": "pending",
    "legs": [
     {
@@ -14053,8 +14072,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Kaleb Johnson 10+ rush yds + Jordan Love 175+ pass yds",
    "games": "2026_14_BUF_GB",
-   "model_p": 0.5087,
-   "indep_p": 0.5201,
+   "model_p": 0.5164,
+   "indep_p": 0.5276,
    "status": "pending",
    "legs": [
     {
@@ -14070,14 +14089,14 @@
   {
    "week": 14,
    "type": "Combo: shootout, both QBs' yards",
-   "subject": "Josh Allen 150+ pass yds + Jordan Love 175+ pass yds",
+   "subject": "Josh Allen 175+ pass yds + Jordan Love 175+ pass yds",
    "games": "2026_14_BUF_GB",
-   "model_p": 0.5701,
-   "indep_p": 0.5583,
+   "model_p": 0.4903,
+   "indep_p": 0.4764,
    "status": "pending",
    "legs": [
     {
-     "t": "Josh Allen 150+ pass yds",
+     "t": "Josh Allen 175+ pass yds",
      "r": "pending"
     },
     {
@@ -14091,8 +14110,8 @@
    "type": "Combo: ground battle, both lead RBs' yards",
    "subject": "James Cook 70+ rush yds + Kaleb Johnson 10+ rush yds",
    "games": "2026_14_BUF_GB",
-   "model_p": 0.4648,
-   "indep_p": 0.48,
+   "model_p": 0.4651,
+   "indep_p": 0.4803,
    "status": "pending",
    "legs": [
     {
@@ -14110,8 +14129,8 @@
    "type": "Combo: upset, underdog wins + its RB yards",
    "subject": "GB wins + Kaleb Johnson 10+ rush yds",
    "games": "2026_14_BUF_GB",
-   "model_p": 0.3048,
-   "indep_p": 0.266,
+   "model_p": 0.3062,
+   "indep_p": 0.2677,
    "status": "pending",
    "legs": [
     {
@@ -14129,8 +14148,8 @@
    "type": "Combo: blowout, favorite wins + its RB yards + underdog QB yards",
    "subject": "BUF wins + James Cook 70+ rush yds + Jordan Love 175+ pass yds",
    "games": "2026_14_BUF_GB",
-   "model_p": 0.3322,
-   "indep_p": 0.3109,
+   "model_p": 0.3335,
+   "indep_p": 0.3116,
    "status": "pending",
    "legs": [
     {
@@ -14152,8 +14171,8 @@
    "type": "Combo: WR1 duel, both top receivers' catches",
    "subject": "Khalil Shakir 3+ catches + Savion Williams 2+ catches",
    "games": "2026_14_BUF_GB",
-   "model_p": 0.4581,
-   "indep_p": 0.4531,
+   "model_p": 0.4941,
+   "indep_p": 0.4894,
    "status": "pending",
    "legs": [
     {
@@ -14171,8 +14190,8 @@
    "type": "Combo: win + likeliest TD scorer",
    "subject": "BUF wins + James Cook scores a TD",
    "games": "2026_14_BUF_GB",
-   "model_p": 0.3839,
-   "indep_p": 0.3839,
+   "model_p": 0.3765,
+   "indep_p": 0.3765,
    "status": "pending",
    "legs": [
     {
@@ -14190,8 +14209,8 @@
    "type": "Combo: win + lead RB yards",
    "subject": "JAX wins + Chris Rodriguez Jr. 20+ rush yds",
    "games": "2026_14_PIT_JAX",
-   "model_p": 0.5624,
-   "indep_p": 0.5266,
+   "model_p": 0.5648,
+   "indep_p": 0.5292,
    "status": "pending",
    "legs": [
     {
@@ -14209,8 +14228,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Trevor Lawrence 175+ pass yds + Jakobi Meyers 4+ catches",
    "games": "2026_14_PIT_JAX",
-   "model_p": 0.5749,
-   "indep_p": 0.5333,
+   "model_p": 0.5725,
+   "indep_p": 0.5306,
    "status": "pending",
    "legs": [
     {
@@ -14247,8 +14266,8 @@
    "type": "Combo: QB yards + WR1 catches",
    "subject": "Mason Rudolph 150+ pass yds + DK Metcalf 2+ catches",
    "games": "2026_14_PIT_JAX",
-   "model_p": 0.513,
-   "indep_p": 0.4667,
+   "model_p": 0.5195,
+   "indep_p": 0.4736,
    "status": "pending",
    "legs": [
     {
@@ -14285,8 +14304,8 @@
    "type": "Combo: favorite's RB yards + underdog's WR1 catches",
    "subject": "Chris Rodriguez Jr. 20+ rush yds + DK Metcalf 2+ catches",
    "games": "2026_14_PIT_JAX",
-   "model_p": 0.5199,
-   "indep_p": 0.5208,
+   "model_p": 0.5224,
+   "indep_p": 0.5234,
    "status": "pending",
    "legs": [
     {
@@ -14304,8 +14323,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Trevor Lawrence 175+ pass yds + Nate Boerkircher 1+ catches",
    "games": "2026_14_PIT_JAX",
-   "model_p": 0.5652,
-   "indep_p": 0.5333,
+   "model_p": 0.5627,
+   "indep_p": 0.5306,
    "status": "pending",
    "legs": [
     {
@@ -14323,8 +14342,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Chris Rodriguez Jr. 20+ rush yds + Trevor Lawrence 175+ pass yds",
    "games": "2026_14_PIT_JAX",
-   "model_p": 0.5173,
-   "indep_p": 0.5285,
+   "model_p": 0.5172,
+   "indep_p": 0.5284,
    "status": "pending",
    "legs": [
     {
@@ -14342,8 +14361,8 @@
    "type": "Combo: QB yards + top TE catches",
    "subject": "Mason Rudolph 150+ pass yds + Darnell Washington 1+ catches",
    "games": "2026_14_PIT_JAX",
-   "model_p": 0.5023,
-   "indep_p": 0.4667,
+   "model_p": 0.5089,
+   "indep_p": 0.4736,
    "status": "pending",
    "legs": [
     {
@@ -14361,8 +14380,8 @@
    "type": "Combo: lead RB yards + own QB yards",
    "subject": "Jaylen Warren 30+ rush yds + Mason Rudolph 150+ pass yds",
    "games": "2026_14_PIT_JAX",
-   "model_p": 0.4637,
-   "indep_p": 0.476,
+   "model_p": 0.4705,
+   "indep_p": 0.4826,
    "status": "pending",
    "legs": [
     {
@@ -14380,8 +14399,8 @@
    "type": "Combo: shootout, both QBs' yards",
    "subject": "Trevor Lawrence 175+ pass yds + Mason Rudolph 150+ pass yds",
    "games": "2026_14_PIT_JAX",
-   "model_p": 0.4875,
-   "indep_p": 0.4735,
+   "model_p": 0.492,
+   "indep_p": 0.4781,
    "status": "pending",
    "legs": [
     {
@@ -14399,8 +14418,8 @@
    "type": "Combo: ground battle, both lead RBs' yards",
    "subject": "Chris Rodriguez Jr. 20+ rush yds + Jaylen Warren 30+ rush yds",
    "games": "2026_14_PIT_JAX",
-   "model_p": 0.5178,
-   "indep_p": 0.5313,
+   "model_p": 0.52,
+   "indep_p": 0.5334,
    "status": "pending",
    "legs": [
     {
@@ -14418,8 +14437,8 @@
    "type": "Combo: upset, underdog wins + its RB yards",
    "subject": "PIT wins + Jaylen Warren 30+ rush yds",
    "games": "2026_14_PIT_JAX",
-   "model_p": 0.2279,
-   "indep_p": 0.1974,
+   "model_p": 0.2278,
+   "indep_p": 0.1973,
    "status": "pending",
    "legs": [
     {
@@ -14437,8 +14456,8 @@
    "type": "Combo: blowout, favorite wins + its RB yards + underdog QB yards",
    "subject": "JAX wins + Chris Rodriguez Jr. 20+ rush yds + Mason Rudolph 150+ pass yds",
    "games": "2026_14_PIT_JAX",
-   "model_p": 0.3517,
-   "indep_p": 0.339,
+   "model_p": 0.3586,
+   "indep_p": 0.3456,
    "status": "pending",
    "legs": [
     {
@@ -14479,8 +14498,8 @@
    "type": "Combo: win + likeliest TD scorer",
    "subject": "JAX wins + Jakobi Meyers scores a TD",
    "games": "2026_14_PIT_JAX",
-   "model_p": 0.2947,
-   "indep_p": 0.2947,
+   "model_p": 0.2881,
+   "indep_p": 0.2881,
    "status": "pending",
    "legs": [
     {
@@ -14498,8 +14517,8 @@
    "type": "Combo: steady pair across games",
    "subject": "Hunter Henry 2+ catches + Dylan Sampson 10+ rush yds",
    "games": "2026_14_MIN_NE,2026_14_ATL_CLE",
-   "model_p": 0.4205,
-   "indep_p": 0.4205,
+   "model_p": 0.4212,
+   "indep_p": 0.4212,
    "status": "pending",
    "legs": [
     {
@@ -14517,8 +14536,8 @@
    "type": "Combo: steady pair across games",
    "subject": "Ollie Gordon II 60+ rush yds + Jaylen Waddle 3+ catches",
    "games": "2026_14_CHI_MIA,2026_14_DEN_NYJ",
-   "model_p": 0.4354,
-   "indep_p": 0.4354,
+   "model_p": 0.4375,
+   "indep_p": 0.4375,
    "status": "pending",
    "legs": [
     {
@@ -14553,18 +14572,18 @@
   {
    "week": 14,
    "type": "Combo: steady pair across games",
-   "subject": "Josh Downs 3+ catches + Chris Olave 5+ catches",
+   "subject": "Josh Downs 2+ catches + Chris Olave 4+ catches",
    "games": "2026_14_KC_CIN,2026_14_NO_CAR",
-   "model_p": 0.3906,
-   "indep_p": 0.3906,
+   "model_p": 0.5619,
+   "indep_p": 0.5619,
    "status": "pending",
    "legs": [
     {
-     "t": "Josh Downs 3+ catches",
+     "t": "Josh Downs 2+ catches",
      "r": "pending"
     },
     {
-     "t": "Chris Olave 5+ catches",
+     "t": "Chris Olave 4+ catches",
      "r": "pending"
     }
    ]
@@ -14574,8 +14593,8 @@
    "type": "Combo: steady pair across games",
    "subject": "Bucky Irving 60+ rush yds + Amon-Ra St. Brown 5+ catches",
    "games": "2026_14_TB_BAL,2026_14_TEN_DET",
-   "model_p": 0.4714,
-   "indep_p": 0.4714,
+   "model_p": 0.4719,
+   "indep_p": 0.4719,
    "status": "pending",
    "legs": [
     {
@@ -14591,10 +14610,10 @@
   {
    "week": 14,
    "type": "Combo: steady pair across games",
-   "subject": "Justin Herbert 150+ pass yds + George Kittle 5+ catches",
+   "subject": "Justin Herbert 150+ pass yds + George Kittle 4+ catches",
    "games": "2026_14_LAC_LV,2026_14_LA_SF",
-   "model_p": 0.4579,
-   "indep_p": 0.4579,
+   "model_p": 0.5303,
+   "indep_p": 0.5303,
    "status": "pending",
    "legs": [
     {
@@ -14602,7 +14621,7 @@
      "r": "pending"
     },
     {
-     "t": "George Kittle 5+ catches",
+     "t": "George Kittle 4+ catches",
      "r": "pending"
     }
    ]
@@ -14612,8 +14631,8 @@
    "type": "Combo: steady pair across games",
    "subject": "Jaxon Smith-Njigba 6+ catches + James Cook 70+ rush yds",
    "games": "2026_14_NYG_SEA,2026_14_BUF_GB",
-   "model_p": 0.4577,
-   "indep_p": 0.4577,
+   "model_p": 0.455,
+   "indep_p": 0.455,
    "status": "pending",
    "legs": [
     {
@@ -14631,8 +14650,8 @@
    "type": "Combo: steady trio across games",
    "subject": "Hunter Henry 2+ catches + Dylan Sampson 10+ rush yds + Ollie Gordon II 60+ rush yds",
    "games": "2026_14_MIN_NE,2026_14_ATL_CLE,2026_14_CHI_MIA",
-   "model_p": 0.293,
-   "indep_p": 0.293,
+   "model_p": 0.2949,
+   "indep_p": 0.2949,
    "status": "pending",
    "legs": [
     {
@@ -14675,18 +14694,18 @@
   {
    "week": 14,
    "type": "Combo: steady trio across games",
-   "subject": "Josh Downs 3+ catches + Chris Olave 5+ catches + Bucky Irving 60+ rush yds",
+   "subject": "Josh Downs 2+ catches + Chris Olave 4+ catches + Bucky Irving 60+ rush yds",
    "games": "2026_14_KC_CIN,2026_14_NO_CAR,2026_14_TB_BAL",
-   "model_p": 0.2728,
-   "indep_p": 0.2728,
+   "model_p": 0.3928,
+   "indep_p": 0.3928,
    "status": "pending",
    "legs": [
     {
-     "t": "Josh Downs 3+ catches",
+     "t": "Josh Downs 2+ catches",
      "r": "pending"
     },
     {
-     "t": "Chris Olave 5+ catches",
+     "t": "Chris Olave 4+ catches",
      "r": "pending"
     },
     {
@@ -14698,10 +14717,10 @@
   {
    "week": 14,
    "type": "Combo: steady trio across games",
-   "subject": "Amon-Ra St. Brown 5+ catches + Justin Herbert 150+ pass yds + George Kittle 5+ catches",
+   "subject": "Amon-Ra St. Brown 5+ catches + Justin Herbert 150+ pass yds + George Kittle 4+ catches",
    "games": "2026_14_TEN_DET,2026_14_LAC_LV,2026_14_LA_SF",
-   "model_p": 0.3091,
-   "indep_p": 0.3091,
+   "model_p": 0.358,
+   "indep_p": 0.358,
    "status": "pending",
    "legs": [
     {
@@ -14713,7 +14732,7 @@
      "r": "pending"
     },
     {
-     "t": "George Kittle 5+ catches",
+     "t": "George Kittle 4+ catches",
      "r": "pending"
     }
    ]
@@ -14723,8 +14742,8 @@
    "type": "Combo: steady trio across games",
    "subject": "Jaxon Smith-Njigba 6+ catches + James Cook 70+ rush yds + Jakobi Meyers 4+ catches",
    "games": "2026_14_NYG_SEA,2026_14_BUF_GB,2026_14_PIT_JAX",
-   "model_p": 0.3318,
-   "indep_p": 0.3318,
+   "model_p": 0.3299,
+   "indep_p": 0.3299,
    "status": "pending",
    "legs": [
     {
@@ -14746,8 +14765,8 @@
    "type": "Control: random pair across games",
    "subject": "Keenan Allen 3+ catches + Jonah Coleman 30+ rush yds",
    "games": "2026_14_LA_SF,2026_14_DEN_NYJ",
-   "model_p": 0.4201,
-   "indep_p": 0.4201,
+   "model_p": 0.4246,
+   "indep_p": 0.4246,
    "status": "pending",
    "legs": [
     {
@@ -14763,14 +14782,14 @@
   {
    "week": 14,
    "type": "Control: random pair across games",
-   "subject": "Saquon Barkley 25+ rush yds + Jaxon Smith-Njigba 6+ catches",
+   "subject": "Saquon Barkley 30+ rush yds + Jaxon Smith-Njigba 6+ catches",
    "games": "2026_14_IND_PHI,2026_14_NYG_SEA",
-   "model_p": 0.4907,
-   "indep_p": 0.4907,
+   "model_p": 0.4531,
+   "indep_p": 0.4531,
    "status": "pending",
    "legs": [
     {
-     "t": "Saquon Barkley 25+ rush yds",
+     "t": "Saquon Barkley 30+ rush yds",
      "r": "pending"
     },
     {
@@ -14784,8 +14803,8 @@
    "type": "Control: random pair across games",
    "subject": "Roman Wilson 1+ catches + Geno Smith 150+ pass yds",
    "games": "2026_14_PIT_JAX,2026_14_DEN_NYJ",
-   "model_p": 0.4851,
-   "indep_p": 0.4851,
+   "model_p": 0.4959,
+   "indep_p": 0.4959,
    "status": "pending",
    "legs": [
     {
@@ -14803,8 +14822,8 @@
    "type": "Control: random pair across games",
    "subject": "Zach Charbonnet 50+ rush yds + Tucker Kraft 4+ catches",
    "games": "2026_14_NYG_SEA,2026_14_BUF_GB",
-   "model_p": 0.4301,
-   "indep_p": 0.4301,
+   "model_p": 0.4314,
+   "indep_p": 0.4314,
    "status": "pending",
    "legs": [
     {
@@ -14822,8 +14841,8 @@
    "type": "Control: random pair across games",
    "subject": "Calvin Ridley 2+ catches + Chase Brown 25+ rush yds",
    "games": "2026_14_TEN_DET,2026_14_KC_CIN",
-   "model_p": 0.4523,
-   "indep_p": 0.4523,
+   "model_p": 0.4592,
+   "indep_p": 0.4592,
    "status": "pending",
    "legs": [
     {
