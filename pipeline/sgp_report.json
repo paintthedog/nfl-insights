@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-05 09:22 ET",
+ "asof": "2026-12-05 18:52 ET",
  "stories": [
   {
    "key": "cover_rb",
@@ -1290,7 +1290,7 @@
    "story": "cover_rb",
    "story_name": "Favorite wins (alt spread) + its lead RB yards",
    "subject": "DET -1.5 + Jahmyr Gibbs 70+ rush yds",
-   "model_p": 0.5165,
+   "model_p": 0.5146,
    "fair": 1.94,
    "status": "pending",
    "legs": [
@@ -1310,7 +1310,7 @@
    "story": "qb_wr1",
    "story_name": "QB yards + WR1 catches",
    "subject": "Jared Goff 225+ pass yds + Amon-Ra St. Brown 5+ catches",
-   "model_p": 0.5179,
+   "model_p": 0.519,
    "fair": 1.93,
    "status": "pending",
    "legs": [
@@ -1350,8 +1350,8 @@
    "story": "qb_wr1",
    "story_name": "QB yards + WR1 catches",
    "subject": "Trevor Lawrence 175+ pass yds + Jakobi Meyers 5+ catches",
-   "model_p": 0.5093,
-   "fair": 1.96,
+   "model_p": 0.5146,
+   "fair": 1.94,
    "status": "pending",
    "legs": [
     {
@@ -1389,13 +1389,13 @@
    "game_id": "2026_13_JAX_CHI",
    "story": "over_qb_wr1",
    "story_name": "Over + QB yards + WR1 yards",
-   "subject": "Over 34.5 + Trevor Lawrence 175+ pass yds + Jakobi Meyers 40+ rec yds",
-   "model_p": 0.5242,
-   "fair": 1.91,
+   "subject": "Over 35.5 + Trevor Lawrence 175+ pass yds + Jakobi Meyers 40+ rec yds",
+   "model_p": 0.5158,
+   "fair": 1.94,
    "status": "pending",
    "legs": [
     {
-     "t": "Over 34.5",
+     "t": "Over 35.5",
      "r": "pending"
     },
     {
@@ -1493,17 +1493,17 @@
    "game_id": "2026_13_GB_NO",
    "story": "qb_wr1",
    "story_name": "QB yards + WR1 catches",
-   "subject": "Jordan Love 200+ pass yds + Matthew Golden 4+ catches",
-   "model_p": 0.5243,
-   "fair": 1.91,
+   "subject": "Spencer Rattler 150+ pass yds + Chris Olave 5+ catches",
+   "model_p": 0.5262,
+   "fair": 1.9,
    "status": "pending",
    "legs": [
     {
-     "t": "Jordan Love 200+ pass yds",
+     "t": "Spencer Rattler 150+ pass yds",
      "r": "pending"
     },
     {
-     "t": "Matthew Golden 4+ catches",
+     "t": "Chris Olave 5+ catches",
      "r": "pending"
     }
    ]
@@ -1533,13 +1533,13 @@
    "game_id": "2026_13_SF_NYG",
    "story": "cover_rb",
    "story_name": "Favorite wins (alt spread) + its lead RB yards",
-   "subject": "SF -0.5 + Christian McCaffrey 40+ rush yds",
-   "model_p": 0.5046,
-   "fair": 1.98,
+   "subject": "SF -1.5 + Christian McCaffrey 40+ rush yds",
+   "model_p": 0.5016,
+   "fair": 1.99,
    "status": "pending",
    "legs": [
     {
-     "t": "SF -0.5",
+     "t": "SF -1.5",
      "r": "pending"
     },
     {
@@ -1554,8 +1554,8 @@
    "story": "qb_wr1",
    "story_name": "QB yards + WR1 catches",
    "subject": "J.J. McCarthy 150+ pass yds + Malachi Fields 3+ catches",
-   "model_p": 0.502,
-   "fair": 1.99,
+   "model_p": 0.4997,
+   "fair": 2.0,
    "status": "pending",
    "legs": [
     {
@@ -1573,17 +1573,17 @@
    "game_id": "2026_13_SF_NYG",
    "story": "top2",
    "story_name": "Top two pass catchers' catches",
-   "subject": "Keenan Allen 3+ catches + George Kittle 4+ catches",
-   "model_p": 0.4929,
-   "fair": 2.03,
+   "subject": "Keenan Allen 2+ catches + George Kittle 5+ catches",
+   "model_p": 0.5185,
+   "fair": 1.93,
    "status": "pending",
    "legs": [
     {
-     "t": "Keenan Allen 3+ catches",
+     "t": "Keenan Allen 2+ catches",
      "r": "pending"
     },
     {
-     "t": "George Kittle 4+ catches",
+     "t": "George Kittle 5+ catches",
      "r": "pending"
     }
    ]
@@ -1594,7 +1594,7 @@
    "story": "cover_rb",
    "story_name": "Favorite wins (alt spread) + its lead RB yards",
    "subject": "TB -0.5 + Bucky Irving 70+ rush yds",
-   "model_p": 0.5032,
+   "model_p": 0.5027,
    "fair": 1.99,
    "status": "pending",
    "legs": [
@@ -1614,8 +1614,8 @@
    "story": "qb_wr1",
    "story_name": "QB yards + WR1 catches",
    "subject": "Baker Mayfield 175+ pass yds + Chris Godwin Jr. 3+ catches",
-   "model_p": 0.5114,
-   "fair": 1.96,
+   "model_p": 0.5238,
+   "fair": 1.91,
    "status": "pending",
    "legs": [
     {
@@ -1631,23 +1631,19 @@
   {
    "week": 13,
    "game_id": "2026_13_LAC_TB",
-   "story": "over_qb_wr1",
-   "story_name": "Over + QB yards + WR1 yards",
-   "subject": "Over 31.5 + Baker Mayfield 150+ pass yds + Chris Godwin Jr. 20+ rec yds",
-   "model_p": 0.5152,
-   "fair": 1.94,
+   "story": "top2",
+   "story_name": "Top two pass catchers' catches",
+   "subject": "Tre Harris 3+ catches + Ladd McConkey 2+ catches",
+   "model_p": 0.4859,
+   "fair": 2.06,
    "status": "pending",
    "legs": [
     {
-     "t": "Over 31.5",
+     "t": "Tre Harris 3+ catches",
      "r": "pending"
     },
     {
-     "t": "Baker Mayfield 150+ pass yds",
-     "r": "pending"
-    },
-    {
-     "t": "Chris Godwin Jr. 20+ rec yds",
+     "t": "Ladd McConkey 2+ catches",
      "r": "pending"
     }
    ]
@@ -1658,8 +1654,8 @@
    "story": "cover_rb",
    "story_name": "Favorite wins (alt spread) + its lead RB yards",
    "subject": "WAS -0.5 + Jacory Croskey-Merritt 20+ rush yds",
-   "model_p": 0.505,
-   "fair": 1.98,
+   "model_p": 0.5094,
+   "fair": 1.96,
    "status": "pending",
    "legs": [
     {
@@ -1677,13 +1673,13 @@
    "game_id": "2026_13_WAS_TEN",
    "story": "qb_wr1",
    "story_name": "QB yards + WR1 catches",
-   "subject": "Jayden Daniels 150+ pass yds + Stefon Diggs 4+ catches",
-   "model_p": 0.5243,
-   "fair": 1.91,
+   "subject": "Jayden Daniels 175+ pass yds + Stefon Diggs 4+ catches",
+   "model_p": 0.466,
+   "fair": 2.15,
    "status": "pending",
    "legs": [
     {
-     "t": "Jayden Daniels 150+ pass yds",
+     "t": "Jayden Daniels 175+ pass yds",
      "r": "pending"
     },
     {
@@ -1718,7 +1714,7 @@
    "story": "cover_rb",
    "story_name": "Favorite wins (alt spread) + its lead RB yards",
    "subject": "PHI -0.5 + Saquon Barkley 20+ rush yds",
-   "model_p": 0.5095,
+   "model_p": 0.5109,
    "fair": 1.96,
    "status": "pending",
    "legs": [
@@ -1738,8 +1734,8 @@
    "story": "qb_wr1",
    "story_name": "QB yards + WR1 catches",
    "subject": "Joe Milton III 150+ pass yds + Makai Lemon 3+ catches",
-   "model_p": 0.5032,
-   "fair": 1.99,
+   "model_p": 0.5001,
+   "fair": 2.0,
    "status": "pending",
    "legs": [
     {
@@ -1778,7 +1774,7 @@
    "story": "cover_rb",
    "story_name": "Favorite wins (alt spread) + its lead RB yards",
    "subject": "DEN -9.5 + Jonah Coleman 40+ rush yds",
-   "model_p": 0.5211,
+   "model_p": 0.522,
    "fair": 1.92,
    "status": "pending",
    "legs": [
@@ -1798,8 +1794,8 @@
    "story": "qb_wr1",
    "story_name": "QB yards + WR1 catches",
    "subject": "Kyle McCord 150+ pass yds + Caleb Douglas 3+ catches",
-   "model_p": 0.4663,
-   "fair": 2.14,
+   "model_p": 0.4749,
+   "fair": 2.11,
    "status": "pending",
    "legs": [
     {
@@ -1982,8 +1978,8 @@
    "story": "over_qb_wr1",
    "story_name": "Over + QB yards + WR1 yards",
    "subject": "Over 28.5 + C.J. Stroud 150+ pass yds + Nico Collins 30+ rec yds",
-   "model_p": 0.5028,
-   "fair": 1.99,
+   "model_p": 0.5078,
+   "fair": 1.97,
    "status": "pending",
    "legs": [
     {
@@ -2006,8 +2002,8 @@
    "story": "qb_te1",
    "story_name": "QB yards + top TE catches",
    "subject": "C.J. Stroud 175+ pass yds + Dalton Schultz 2+ catches",
-   "model_p": 0.5044,
-   "fair": 1.98,
+   "model_p": 0.5078,
+   "fair": 1.97,
    "status": "pending",
    "legs": [
     {
@@ -2025,9 +2021,9 @@
    "game_id": "2026_13_DAL_SEA",
    "story": "cover_rb",
    "story_name": "Favorite wins (alt spread) + its lead RB yards",
-   "subject": "SEA -0.5 + Zach Charbonnet 60+ rush yds",
-   "model_p": 0.4847,
-   "fair": 2.06,
+   "subject": "SEA -0.5 + Zach Charbonnet 50+ rush yds",
+   "model_p": 0.5164,
+   "fair": 1.94,
    "status": "pending",
    "legs": [
     {
@@ -2035,7 +2031,7 @@
      "r": "pending"
     },
     {
-     "t": "Zach Charbonnet 60+ rush yds",
+     "t": "Zach Charbonnet 50+ rush yds",
      "r": "pending"
     }
    ]
@@ -2046,8 +2042,8 @@
    "story": "qb_wr1",
    "story_name": "QB yards + WR1 catches",
    "subject": "Dak Prescott 200+ pass yds + CeeDee Lamb 6+ catches",
-   "model_p": 0.5256,
-   "fair": 1.9,
+   "model_p": 0.5217,
+   "fair": 1.92,
    "status": "pending",
    "legs": [
     {
@@ -2065,17 +2061,17 @@
    "game_id": "2026_13_DAL_SEA",
    "story": "top2",
    "story_name": "Top two pass catchers' catches",
-   "subject": "CeeDee Lamb 5+ catches + George Pickens 5+ catches",
-   "model_p": 0.5169,
-   "fair": 1.93,
+   "subject": "Jaxon Smith-Njigba 8+ catches + Tory Horton 1+ catches",
+   "model_p": 0.4859,
+   "fair": 2.06,
    "status": "pending",
    "legs": [
     {
-     "t": "CeeDee Lamb 5+ catches",
+     "t": "Jaxon Smith-Njigba 8+ catches",
      "r": "pending"
     },
     {
-     "t": "George Pickens 5+ catches",
+     "t": "Tory Horton 1+ catches",
      "r": "pending"
     }
    ]
@@ -2086,7 +2082,7 @@
    "story": "cover_rb",
    "story_name": "Favorite wins (alt spread) + its lead RB yards",
    "subject": "MIN -1.5 + Jordan Mason 30+ rush yds",
-   "model_p": 0.5186,
+   "model_p": 0.5188,
    "fair": 1.93,
    "status": "pending",
    "legs": [
@@ -2106,8 +2102,8 @@
    "story": "qb_wr1",
    "story_name": "QB yards + WR1 catches",
    "subject": "Kirk Cousins 175+ pass yds + Justin Jefferson 5+ catches",
-   "model_p": 0.497,
-   "fair": 2.01,
+   "model_p": 0.4952,
+   "fair": 2.02,
    "status": "pending",
    "legs": [
     {
@@ -2143,11 +2139,31 @@
   {
    "week": 14,
    "game_id": "2026_14_TB_BAL",
+   "story": "qb_wr1",
+   "story_name": "QB yards + WR1 catches",
+   "subject": "Jacoby Brissett 175+ pass yds + Zay Flowers 4+ catches",
+   "model_p": 0.4952,
+   "fair": 2.02,
+   "status": "pending",
+   "legs": [
+    {
+     "t": "Jacoby Brissett 175+ pass yds",
+     "r": "pending"
+    },
+    {
+     "t": "Zay Flowers 4+ catches",
+     "r": "pending"
+    }
+   ]
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_TB_BAL",
    "story": "top2",
    "story_name": "Top two pass catchers' catches",
-   "subject": "Zay Flowers 4+ catches + Mark Andrews 2+ catches",
-   "model_p": 0.4929,
-   "fair": 2.03,
+   "subject": "Zay Flowers 4+ catches + Rashod Bateman 1+ catches",
+   "model_p": 0.5246,
+   "fair": 1.91,
    "status": "pending",
    "legs": [
     {
@@ -2155,7 +2171,7 @@
      "r": "pending"
     },
     {
-     "t": "Mark Andrews 2+ catches",
+     "t": "Rashod Bateman 1+ catches",
      "r": "pending"
     }
    ]
@@ -2165,9 +2181,9 @@
    "game_id": "2026_14_TB_BAL",
    "story": "over_qb_wr1",
    "story_name": "Over + QB yards + WR1 yards",
-   "subject": "Over 34.5 + Baker Mayfield 150+ pass yds + Chris Godwin Jr. 20+ rec yds",
-   "model_p": 0.5125,
-   "fair": 1.95,
+   "subject": "Over 34.5 + Jacoby Brissett 150+ pass yds + Zay Flowers 30+ rec yds",
+   "model_p": 0.5258,
+   "fair": 1.9,
    "status": "pending",
    "legs": [
     {
@@ -2175,31 +2191,11 @@
      "r": "pending"
     },
     {
-     "t": "Baker Mayfield 150+ pass yds",
+     "t": "Jacoby Brissett 150+ pass yds",
      "r": "pending"
     },
     {
-     "t": "Chris Godwin Jr. 20+ rec yds",
-     "r": "pending"
-    }
-   ]
-  },
-  {
-   "week": 14,
-   "game_id": "2026_14_TB_BAL",
-   "story": "qb_te1",
-   "story_name": "QB yards + top TE catches",
-   "subject": "Baker Mayfield 175+ pass yds + Cade Otton 2+ catches",
-   "model_p": 0.5184,
-   "fair": 1.93,
-   "status": "pending",
-   "legs": [
-    {
-     "t": "Baker Mayfield 175+ pass yds",
-     "r": "pending"
-    },
-    {
-     "t": "Cade Otton 2+ catches",
+     "t": "Zay Flowers 30+ rec yds",
      "r": "pending"
     }
    ]
@@ -2210,8 +2206,8 @@
    "story": "cover_rb",
    "story_name": "Favorite wins (alt spread) + its lead RB yards",
    "subject": "CAR -0.5 + Chuba Hubbard 60+ rush yds",
-   "model_p": 0.4876,
-   "fair": 2.05,
+   "model_p": 0.4913,
+   "fair": 2.04,
    "status": "pending",
    "legs": [
     {
@@ -2230,8 +2226,8 @@
    "story": "qb_wr1",
    "story_name": "QB yards + WR1 catches",
    "subject": "Bryce Young 175+ pass yds + Tetairoa McMillan 4+ catches",
-   "model_p": 0.4921,
-   "fair": 2.03,
+   "model_p": 0.4867,
+   "fair": 2.05,
    "status": "pending",
    "legs": [
     {
@@ -2314,8 +2310,8 @@
    "story": "cover_rb",
    "story_name": "Favorite wins (alt spread) + its lead RB yards",
    "subject": "DET -6.5 + Jahmyr Gibbs 70+ rush yds",
-   "model_p": 0.5144,
-   "fair": 1.94,
+   "model_p": 0.5127,
+   "fair": 1.95,
    "status": "pending",
    "legs": [
     {
@@ -2334,8 +2330,8 @@
    "story": "qb_wr1",
    "story_name": "QB yards + WR1 catches",
    "subject": "Jared Goff 250+ pass yds + Amon-Ra St. Brown 5+ catches",
-   "model_p": 0.4919,
-   "fair": 2.03,
+   "model_p": 0.5005,
+   "fair": 2.0,
    "status": "pending",
    "legs": [
     {
@@ -2621,17 +2617,17 @@
    "game_id": "2026_14_LAC_LV",
    "story": "qb_wr1",
    "story_name": "QB yards + WR1 catches",
-   "subject": "Fernando Mendoza 175+ pass yds + Tre Tucker 2+ catches",
-   "model_p": 0.4716,
-   "fair": 2.12,
+   "subject": "Justin Herbert 150+ pass yds + Tre Harris 3+ catches",
+   "model_p": 0.5042,
+   "fair": 1.98,
    "status": "pending",
    "legs": [
     {
-     "t": "Fernando Mendoza 175+ pass yds",
+     "t": "Justin Herbert 150+ pass yds",
      "r": "pending"
     },
     {
-     "t": "Tre Tucker 2+ catches",
+     "t": "Tre Harris 3+ catches",
      "r": "pending"
     }
    ]
@@ -2641,17 +2637,17 @@
    "game_id": "2026_14_LAC_LV",
    "story": "top2",
    "story_name": "Top two pass catchers' catches",
-   "subject": "Tre Harris 3+ catches + Ladd McConkey 2+ catches",
-   "model_p": 0.5246,
-   "fair": 1.91,
+   "subject": "Tre Harris 2+ catches + Ladd McConkey 3+ catches",
+   "model_p": 0.5169,
+   "fair": 1.93,
    "status": "pending",
    "legs": [
     {
-     "t": "Tre Harris 3+ catches",
+     "t": "Tre Harris 2+ catches",
      "r": "pending"
     },
     {
-     "t": "Ladd McConkey 2+ catches",
+     "t": "Ladd McConkey 3+ catches",
      "r": "pending"
     }
    ]
@@ -2661,13 +2657,13 @@
    "game_id": "2026_14_LAC_LV",
    "story": "over_qb_wr1",
    "story_name": "Over + QB yards + WR1 yards",
-   "subject": "Over 32.5 + Fernando Mendoza 150+ pass yds + Tre Tucker 15+ rec yds",
-   "model_p": 0.5076,
-   "fair": 1.97,
+   "subject": "Over 33.5 + Fernando Mendoza 150+ pass yds + Tre Tucker 10+ rec yds",
+   "model_p": 0.526,
+   "fair": 1.9,
    "status": "pending",
    "legs": [
     {
-     "t": "Over 32.5",
+     "t": "Over 33.5",
      "r": "pending"
     },
     {
@@ -2675,7 +2671,7 @@
      "r": "pending"
     },
     {
-     "t": "Tre Tucker 15+ rec yds",
+     "t": "Tre Tucker 10+ rec yds",
      "r": "pending"
     }
    ]
@@ -2750,8 +2746,8 @@
    "story": "cover_rb",
    "story_name": "Favorite wins (alt spread) + its lead RB yards",
    "subject": "SEA -0.5 + Zach Charbonnet 50+ rush yds",
-   "model_p": 0.5035,
-   "fair": 1.99,
+   "model_p": 0.5223,
+   "fair": 1.91,
    "status": "pending",
    "legs": [
     {
@@ -2770,8 +2766,8 @@
    "story": "qb_wr1",
    "story_name": "QB yards + WR1 catches",
    "subject": "Sam Darnold 175+ pass yds + Jaxon Smith-Njigba 6+ catches",
-   "model_p": 0.4692,
-   "fair": 2.13,
+   "model_p": 0.4968,
+   "fair": 2.01,
    "status": "pending",
    "legs": [
     {
@@ -2789,9 +2785,9 @@
    "game_id": "2026_14_NYG_SEA",
    "story": "top2",
    "story_name": "Top two pass catchers' catches",
-   "subject": "Jaxon Smith-Njigba 6+ catches + AJ Barner 2+ catches",
-   "model_p": 0.4878,
-   "fair": 2.05,
+   "subject": "Jaxon Smith-Njigba 6+ catches + Cooper Kupp 2+ catches",
+   "model_p": 0.491,
+   "fair": 2.04,
    "status": "pending",
    "legs": [
     {
@@ -2799,7 +2795,7 @@
      "r": "pending"
     },
     {
-     "t": "AJ Barner 2+ catches",
+     "t": "Cooper Kupp 2+ catches",
      "r": "pending"
     }
    ]
@@ -2809,13 +2805,13 @@
    "game_id": "2026_14_LA_SF",
    "story": "qb_wr1",
    "story_name": "QB yards + WR1 catches",
-   "subject": "Brock Purdy 200+ pass yds + Keenan Allen 3+ catches",
-   "model_p": 0.4967,
-   "fair": 2.01,
+   "subject": "Brock Purdy 175+ pass yds + Keenan Allen 3+ catches",
+   "model_p": 0.5252,
+   "fair": 1.9,
    "status": "pending",
    "legs": [
     {
-     "t": "Brock Purdy 200+ pass yds",
+     "t": "Brock Purdy 175+ pass yds",
      "r": "pending"
     },
     {
@@ -2829,17 +2825,17 @@
    "game_id": "2026_14_LA_SF",
    "story": "top2",
    "story_name": "Top two pass catchers' catches",
-   "subject": "Keenan Allen 2+ catches + George Kittle 5+ catches",
-   "model_p": 0.5185,
-   "fair": 1.93,
+   "subject": "Konata Mumpfield 2+ catches + Tutu Atwell 1+ catches",
+   "model_p": 0.491,
+   "fair": 2.04,
    "status": "pending",
    "legs": [
     {
-     "t": "Keenan Allen 2+ catches",
+     "t": "Konata Mumpfield 2+ catches",
      "r": "pending"
     },
     {
-     "t": "George Kittle 5+ catches",
+     "t": "Tutu Atwell 1+ catches",
      "r": "pending"
     }
    ]
@@ -2850,8 +2846,8 @@
    "story": "over_qb_wr1",
    "story_name": "Over + QB yards + WR1 yards",
    "subject": "Over 37.5 + Brock Purdy 175+ pass yds + Keenan Allen 20+ rec yds",
-   "model_p": 0.504,
-   "fair": 1.98,
+   "model_p": 0.4992,
+   "fair": 2.0,
    "status": "pending",
    "legs": [
     {
@@ -2937,17 +2933,17 @@
    "game_id": "2026_14_PIT_JAX",
    "story": "cover_rb",
    "story_name": "Favorite wins (alt spread) + its lead RB yards",
-   "subject": "JAX -0.5 + Chris Rodriguez Jr. 25+ rush yds",
-   "model_p": 0.5048,
-   "fair": 1.98,
+   "subject": "JAX -1.5 + Chris Rodriguez Jr. 20+ rush yds",
+   "model_p": 0.5222,
+   "fair": 1.92,
    "status": "pending",
    "legs": [
     {
-     "t": "JAX -0.5",
+     "t": "JAX -1.5",
      "r": "pending"
     },
     {
-     "t": "Chris Rodriguez Jr. 25+ rush yds",
+     "t": "Chris Rodriguez Jr. 20+ rush yds",
      "r": "pending"
     }
    ]
@@ -2958,8 +2954,8 @@
    "story": "qb_wr1",
    "story_name": "QB yards + WR1 catches",
    "subject": "Mason Rudolph 150+ pass yds + DK Metcalf 2+ catches",
-   "model_p": 0.5181,
-   "fair": 1.93,
+   "model_p": 0.513,
+   "fair": 1.95,
    "status": "pending",
    "legs": [
     {
@@ -2978,8 +2974,8 @@
    "story": "over_qb_wr1",
    "story_name": "Over + QB yards + WR1 yards",
    "subject": "Over 33.5 + Trevor Lawrence 175+ pass yds + Jakobi Meyers 30+ rec yds",
-   "model_p": 0.5206,
-   "fair": 1.92,
+   "model_p": 0.5189,
+   "fair": 1.93,
    "status": "pending",
    "legs": [
     {

@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-05T10:30 ET",
+ "asof": "2026-12-05T18:55 ET",
  "source": "Seeded 2026-11-25 from week 12 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 13 reports.",
  "out": [
   "Carter Runyon",
@@ -60,11 +60,11 @@
   "Kenny Gainwell",
   "Derius Davis",
   "Brenen Thompson",
-  "Carson Beck"
+  "Carson Beck",
+  "Jake Ferguson",
+  "Jadarian Price"
  ],
- "p_play": {
-  "Jake Ferguson": 0.5
- },
+ "p_play": {},
  "qb_start": {
   "PHI": "Joe Milton III",
   "NYG": "J.J. McCarthy",
@@ -96,22 +96,23 @@
   "NYJ": "Backfield near even over Wk11-12: Hall 31 carries, Braelon Allen 29 (pbp); lead_back Hall 0.50.",
   "NYG": "Skattebo (calf) out, Tracy (IR) not activated; Singletary expected to lead (Yahoo/RotoWire Dec 4). Nabers (heel) questionable after three DNPs.",
   "IND": "Daniel Jones released; Anthony Richardson named starter (Colts.com).",
-  "SEA": "Darnold remains the starter; Drew Lock to IR, Nick Mullens signed as backup (Seattle Times Dec 2). Charbonnet lead back.",
+  "SEA": "Darnold remains the starter; Drew Lock to IR, Nick Mullens signed as backup (Seattle Times Dec 2). Charbonnet lead back. RB Jadarian Price torn ACL, out for the season (NFL.com roundup Dec 5).",
   "NE": "Drake Maye fractured fibula, out at least six weeks (Yahoo Nov 23); Tommy DeVito started Wk12 (CBS Nov 29).",
-  "LAC": "Herbert questionable: full Thu+Fri, awaiting final concussion clearance (PFT Dec 4). Vidal, Derius Davis, Brenen Thompson out; Njoku and Tre Harris questionable. Hampton lead back (22 carries Wk12).",
+  "LAC": "Herbert cleared concussion protocol and will start (Rapoport/Schefter, NFL.com Dec 5). Vidal, Derius Davis, Brenen Thompson out; Njoku and Tre Harris questionable. Hampton lead back (22 carries Wk12).",
   "WAS": "Croskey-Merritt (groin) played MNF Wk11: 13 of 20 RB carries (Ekeler 7, White 0; box score). Roster feed still lists him reserve, so he is listed under back. lead_back 0.50 kept (committee with Ekeler).",
   "LA": "Puka Nacua MCL surgery, out months (CBS Nov 22). Kyren Williams (toe) limited Sunday.",
   "GB": "Josh Jacobs (finger) limited Thu in a goalie glove; calls it a game-time decision, Rapoport: glove should let him play (NBC Dec 3). lead_back Jacobs 0.55.",
   "PIT": "Rudolph starts. Jaylen Warren back at practice Friday, no designation; Metcalf cleared; Pittman and Freiermuth questionable (Steelers Depot Dec 4).",
   "HOU": "Woody Marks (concussion) full practice Wed, trending toward playing (RotoWire Nov 25); NBC Nov 25: No. 2 behind David Montgomery (26 carries Wk11). Marvin Harrison Jr. (hamstring) resumed practice (NBC Nov 25).",
-  "SF": "Purdy questionable (personal): did not travel Friday, wife expecting their second child (NFL.com/Yahoo Dec 4); Mac Jones questionable (knee/oblique); Rourke third. Deebo Samuel out; Mike Evans game-time.",
+  "SF": "Purdy cleared and will start Sunday (Shanahan Dec 4 via Heavy/Yahoo; Schefter; Garafolo via PFT/NFLTradeRumors Dec 5). Mac Jones backup. Deebo Samuel out; Mike Evans game-time.",
   "CIN": "Perine 20 vs Chase Brown 18 carries over Wk11-12 (pbp): committee. Tee Higgins (hamstring) inactive Wk12; Burrow ankle soreness, did not miss a snap (NFL.com Nov 29). Burrow and Higgins questionable; Taylor 'feels good' about both (Dec 4).",
   "CLE": "Deshaun Watson fractured tibial plateau/knee ligaments Wk12, season-ending surgery (NFL.com Nov 30). Shedeur Sanders named Wk13 starter (Browns.com Nov 30).",
   "MIA": "WR Malik Washington torn ACL, IR (Hafley Nov 30).",
   "NO": "Tyler Shough (AC joint, throwing shoulder) out indefinitely; Spencer Rattler starts (The Ringer via CBS Dec 1; Athlon/Yahoo Dec 1).",
   "PHI": "Dallas Goedert (shoulder) out Wk13, week to week (Rapoport, NFL.com Dec 2). DeVonta Smith DNP; Bigsby's IR window opened, Sirianni unsure he'll be ready.",
   "JAX": "Tuten, Parker Washington, Brenton Strange out (Jaguars report Dec 4). Chris Rodriguez leads with Abdullah. LT Walker Little season over.",
-  "ATL": "Penix (back) questionable: DNP Friday, MRI; Andy Dalton starts if out (Stefanski, NFL.com Dec 4). Jahan Dotson out; Zachariah Branch questionable."
+  "ATL": "Penix (back) questionable: DNP Friday, MRI; Andy Dalton starts if out (Stefanski, NFL.com Dec 4). Jahan Dotson out; Zachariah Branch questionable. No MRI result reported as of Sat evening (Glory FM roundup Dec 5); stays 50%.",
+  "DAL": "TE Jake Ferguson (knee/ankle) out Wk13 MNF (USA Today via Yahoo Dec 5; SI Cowboys final report Dec 5). Turpin out; Booker questionable."
  },
  "back": [
   "Jalen Nailor",
@@ -144,18 +145,6 @@
   "Dyami Brown"
  ],
  "qb_uncertain": {
-  "SF": {
-   "starter": "Brock Purdy",
-   "backup": "Mac Jones",
-   "p": 0.5,
-   "note": "personal: did not travel to New York Friday, wife expecting their second child; questionable (NFL.com/Yahoo Dec 4). Mac Jones questionable (knee/oblique, limited all week); Rourke third"
-  },
-  "LAC": {
-   "starter": "Justin Herbert",
-   "backup": "DJ Uiagalelei",
-   "p": 0.85,
-   "note": "questionable; full practice Thu+Fri, awaiting final concussion clearance, signs point to playing (PFT Dec 4)"
-  },
   "ATL": {
    "starter": "Michael Penix Jr.",
    "backup": "Andy Dalton",
