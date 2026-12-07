@@ -1,8 +1,11 @@
-Staleness audit, week 13: 19 item(s)
-  [TRADE] Jared Wayne moved HOU -> MIA (12 targets+carries with HOU) and is not in the MIA projections
+Staleness audit, week 13: 24 item(s)
+  [QB] WAS: feed lists Jayden Daniels, last starter M.Mariota — confirm and set qb_start
+  [TRADE] Kaytron Allen moved WAS -> MIA (12 targets+carries with WAS) and is not in the MIA projections
+  [TRADE] AJ Dillon moved CAR -> PHI (19 targets+carries with CAR) and is not in the PHI projections
+  [TRADE] Cody White moved LV -> MIN (21 targets+carries with LV) and is not in the MIN projections
+  [TRADE] Kirk Cousins moved LV -> MIN (22 targets+carries with LV) and is not in the MIN projections
   [TRADE] Josh Downs moved IND -> KC (58 targets+carries with IND) and is not in the KC projections
-  [INJURY] Michael Penix Jr. (ATL) practice 'Did Not Participate In Practice' but projected as healthy (p_play 1.00)
-  [CARRYOVER] David Njoku was out last week, now projected 4.8 pts with no Week 13 status — confirm he's back
+  [TRADE] Keenan Allen moved IND -> SF (58 targets+carries with IND) and is not in the SF projections
   [CARRYOVER] OL Alijah Vera-Tucker was out last week, not listed this week — confirm
   [CARRYOVER] OL Jaylon Moore was out last week, not listed this week — confirm
   [CARRYOVER] OL Tyler Booker was out last week, not listed this week — confirm
@@ -18,3 +21,5 @@ Staleness audit, week 13: 19 item(s)
   [CARRYOVER] OL Christian Darrisaw was out last week, not listed this week — confirm
   [CARRYOVER] OL Jon Gaines II was out last week, not listed this week — confirm
   [CARRYOVER] OL Jackson Powers-Johnson was out last week, not listed this week — confirm
+  [STALE] lead_back GB set 2026-12-03 (4 days ago) - re-verify or remove
+  [STALE] lead_back KC set 2026-12-03 (4 days ago) - re-verify or remove

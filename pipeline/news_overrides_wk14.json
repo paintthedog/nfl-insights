@@ -1,27 +1,20 @@
 {
- "asof": "2026-12-06T09:30 ET",
+ "asof": "2026-12-07T09:45 ET",
  "source": "Seeded 2026-12-02 from week 13 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 14 reports.",
  "out": [
   "Carter Runyon",
   "Jalen Hurts",
-  "Marcus Mariota",
-  "Raheim Sanders",
-  "Skyy Moore",
   "Tank Bigsby",
   "Davante Adams",
   "Terry McLaurin",
   "Elijah Arroyo",
   "KaVontae Turpin",
-  "Tyler Badie",
   "Najee Harris",
   "Dameon Pierce",
   "Lamar Jackson",
   "Kendrick Bourne",
-  "RJ Harvey",
   "Jeremiyah Love",
   "Tyrone Tracy Jr.",
-  "Travis Etienne",
-  "CJ Donaldson",
   "Brian Robinson",
   "TreVeyon Henderson",
   "Jeremy McNichols",
@@ -29,13 +22,8 @@
   "Garrett Wilson",
   "Christian Kirk",
   "Rashid Shaheed",
-  "Dyami Brown",
-  "Zachariah Branch",
   "Terrance Ferguson",
   "Josh Whyle",
-  "David Njoku",
-  "Demarcus Robinson",
-  "Jaylen Wright",
   "Gardner Minshew",
   "Malik Willis",
   "Puka Nacua",
@@ -72,26 +60,29 @@
   "Josh Simmons",
   "Teven Jenkins",
   "Trevor Penning",
-  "Walker Little"
+  "Walker Little",
+  "Penei Sewell"
  ],
  "team_notes": {
   "KC": "Kenneth Walker III returned Wk13 (TNF at LA): 20 of 21 RB carries, Emmett Johnson 1 (pbp). lead_back Walker 0.75.",
-  "DEN": "Jonah Coleman the clear lead back; J.K. Dobbins reinstated from a one-game suspension as depth (Particle Dec 2). Harvey and Badie on IR.",
+  "DEN": "Coleman lead back (18 carries Wk13); Badie 8 and Harvey (back from IR) 4 (pbp Dec 6).",
   "ARI": "Carson Beck (back) starts Wk13 if healthy, otherwise Kedon Slovis, not Josh Johnson (LaFleur via ESPN/CBS Nov 30). Jeremiyah Love (ankle) expected back at practice Thursday (Big Lead Dec 1).",
   "NYJ": "Backfield near even over Wk11-12: Hall 31 carries, Braelon Allen 29 (pbp); lead_back Hall 0.50.",
-  "NYG": "Skattebo had all 18 RB carries in the Wk10 TNF game (box score, Nov 12).",
+  "NYG": "Skattebo (right calf) missed Wk13 after missing Wed-Fri practice (Giants.com via FFBallers Dec 5); Singletary 8 / Mafah 6 carries Wk13. Wk14 status unknown until Wednesday's report.",
   "SEA": "Darnold (quad) expected back from the bye as the starter vs SF (RotoBaller Nov 20; Seahawks 'optimistic' per FOX 13; Yahoo Nov 23 'a shot to get back'). Lock starts if not. Charbonnet lead back (36 of 68 carries Wk9-10). Charbonnet hurt his shoulder Wk12 but returned (Yahoo Nov 29; 15 carries).",
   "NE": "Drake Maye fractured fibula, out at least six weeks (Yahoo Nov 23); Tommy DeVito started Wk12 (CBS Nov 29).",
   "LAC": "Herbert still in concussion protocol (Chargers.com Nov 30). Kimani Vidal (knee) out at least two weeks (Harbaugh Nov 30); Hampton lead back (22 carries Wk12); Jaleel McLaughlin claimed off waivers.",
-  "WAS": "Croskey-Merritt (groin) played MNF Wk11: 13 of 20 RB carries (Ekeler 7, White 0; box score). Roster feed still lists him reserve, so he is listed under back. lead_back 0.50 kept (committee with Ekeler).",
+  "WAS": "Jayden Daniels (left ankle) carted off Wk13, X-rays negative, more tests Mon Dec 7; Mariota (26 att Wk13) starts if he can't (NBC Dec 6). Croskey-Merritt 14 of 16 RB carries Wk13 (pbp).",
   "GB": "Josh Jacobs (finger) back at practice (limited Wed Dec 2, NBC); lead_back Jacobs 0.55 carried from Wk13 news.",
-  "HOU": "Woody Marks (concussion) full practice Wed, trending toward playing (RotoWire Nov 25); NBC Nov 25: No. 2 behind David Montgomery (26 carries Wk11). Marvin Harrison Jr. (hamstring) resumed practice (NBC Nov 25).",
+  "HOU": "Committee: Marks 10 / Montgomery 7 carries Wk13, Montgomery 13 / Marks 7 Wk12 (pbp). Montgomery (foot) was limited Wed-Thu Wk13, then full.",
   "SF": "Purdy (ankle) could practice Wednesday; Shanahan: cautious but 'not a long thing' (ESPN Nov 30). Mac Jones starts if not. Deebo Samuel (shoulder) evaluated during the week.",
   "CIN": "Perine 20 vs Chase Brown 18 carries over Wk11-12 (pbp): committee. Tee Higgins (hamstring) inactive Wk12; Burrow ankle soreness, did not miss a snap (NFL.com Nov 29).",
   "CLE": "Deshaun Watson fractured tibial plateau/knee ligaments Wk12, season-ending surgery (NFL.com Nov 30). Shedeur Sanders named Wk13 starter (Browns.com Nov 30).",
   "MIA": "WR Malik Washington torn ACL, IR (Hafley Nov 30).",
   "NO": "Tyler Shough (AC joint, throwing shoulder) out indefinitely; Spencer Rattler starts (The Ringer via CBS Dec 1; Athlon/Yahoo Dec 1).",
-  "JAX": "Tuten (ankle/foot) iffy for Wk13 (Coen, NBC Dec 2); Rodriguez 12 and Abdullah 8 carries in Wk12. Committee until Tuten's Wk13 status is known."
+  "JAX": "Tuten (ankle/foot) iffy for Wk13 (Coen, NBC Dec 2); Rodriguez 12 and Abdullah 8 carries in Wk12. Committee until Tuten's Wk13 status is known.",
+  "ATL": "Penix hurt his throwing shoulder on the first play Wk13; MRI pending (Stefanski, Dec 6). Dalton (40 att Wk13) starts if not; Bijan 15 carries.",
+  "DET": "Gibbs (ankle) carted off Wk13 but said 'a week of treatment I'll be fine' (Yahoo Dec 7). LT Penei Sewell likely MCL sprain, could miss multiple weeks (Campbell, NFL.com Dec 6)."
  },
  "back": [
   "Jalen Nailor",
@@ -133,14 +124,20 @@
   "ATL": {
    "starter": "Michael Penix Jr.",
    "backup": "Andy Dalton",
-   "p": 0.75,
-   "note": "back: DNP Fri Wk13, MRI pending; questionable vs DET (NFL.com Dec 4)"
+   "p": 0.35,
+   "note": "throwing (left) shoulder hurt on first play Wk13 vs DET; MRI pending, Stefanski: status TBD; Dalton starts if not (NFL.com/Yahoo Dec 6-7)"
+  },
+  "WAS": {
+   "starter": "Jayden Daniels",
+   "backup": "Marcus Mariota",
+   "p": 0.5,
+   "note": "left ankle: carted off Wk13 at TEN, X-rays negative, walking boot, more tests Mon Dec 7 (NBC/ESPN Keim Dec 6); Mariota starts if not"
   }
  },
  "lead_back": {
   "DEN": [
    "Jonah Coleman",
-   0.65
+   0.6
   ],
   "SF": [
    "Christian McCaffrey",
@@ -149,10 +146,6 @@
   "NYJ": [
    "Breece Hall",
    0.5
-  ],
-  "NYG": [
-   "Cam Skattebo",
-   0.65
   ],
   "KC": [
    "Kenneth Walker III",
@@ -168,11 +161,7 @@
   ],
   "GB": [
    "Josh Jacobs",
-   0.55
-  ],
-  "HOU": [
-   "David Montgomery",
-   0.55
+   0.65
   ],
   "LAC": [
    "Omarion Hampton",
@@ -181,7 +170,9 @@
  },
  "committee": [
   "CIN",
-  "JAX"
+  "HOU",
+  "JAX",
+  "NYG"
  ],
  "news_q": {}
 }
