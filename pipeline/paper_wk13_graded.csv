@@ -26,8 +26,8 @@ week,type,game_id,subject,market,side,line,price,model_p,legs,placed_at,market_s
 13,Control: random,2026_13_PHI_ARI,PHI@ARI,game_total,Under,38.5,1.885,0.3424,,2026-12-06T14:09Z,nflverse,loss,77.0,,-1.0,,0.0
 13,Control: random,2026_13_JAX_CHI,JAX@CHI,game_total,Under,42.5,1.926,0.4432,,2026-12-06T14:09Z,nflverse,win,36.0,,0.9259999999999999,,0.0
 13,Control: random,2026_13_SF_NYG,SF@NYG,game_total,Under,47.5,1.893,0.524,,2026-12-06T14:09Z,nflverse,loss,56.0,,-1.0,,0.0
-13,"Moneyline, model differs 4+ pts",2026_13_DAL_SEA,DAL,ml,ML,,3.36,0.4815,,2026-12-07T14:11Z,nflverse,pending,,,0.0,,
-13,"Game totals, model differs 3+ pts",2026_13_DAL_SEA,DAL@SEA,game_total,Under,51.5,1.935,0.6324,,2026-12-07T14:11Z,nflverse,pending,,,0.0,,
-13,Trend unders: wind 10–19 mph,2026_13_DAL_SEA,DAL@SEA,game_total,Under,51.5,1.935,0.579,,2026-12-07T14:11Z,nflverse,pending,,,0.0,,
-13,Trend unders: prime time,2026_13_DAL_SEA,DAL@SEA,game_total,Under,51.5,1.935,0.563,,2026-12-07T14:11Z,nflverse,pending,,,0.0,,
-13,Control: random,2026_13_DAL_SEA,DAL@SEA,game_total,Over,51.5,1.893,0.3676,,2026-12-07T14:11Z,nflverse,pending,,,0.0,,
+13,"Moneyline, model differs 4+ pts",2026_13_DAL_SEA,DAL,ml,ML,,3.36,0.4815,,2026-12-07T14:11Z,nflverse,loss,-26.0,,-1.0,0.1016,
+13,"Game totals, model differs 3+ pts",2026_13_DAL_SEA,DAL@SEA,game_total,Under,51.5,1.935,0.6324,,2026-12-07T14:11Z,nflverse,win,46.0,,0.935,,1.0
+13,Trend unders: wind 10–19 mph,2026_13_DAL_SEA,DAL@SEA,game_total,Under,51.5,1.935,0.579,,2026-12-07T14:11Z,nflverse,win,46.0,,0.935,,1.0
+13,Trend unders: prime time,2026_13_DAL_SEA,DAL@SEA,game_total,Under,51.5,1.935,0.563,,2026-12-07T14:11Z,nflverse,win,46.0,,0.935,,1.0
+13,Control: random,2026_13_DAL_SEA,DAL@SEA,game_total,Over,51.5,1.893,0.3676,,2026-12-07T14:11Z,nflverse,loss,46.0,,-1.0,,-1.0

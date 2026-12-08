@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-07T09:45 ET",
+ "asof": "2026-12-08T09:40 ET",
  "source": "Seeded 2026-12-02 from week 13 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 14 reports.",
  "out": [
   "Carter Runyon",
@@ -39,7 +39,10 @@
   "Dallas Goedert",
   "Jadarian Price"
  ],
- "p_play": {},
+ "p_play": {
+  "Jahmyr Gibbs": 0.65,
+  "Colston Loveland": 0.2
+ },
  "qb_start": {
   "PHI": "Joe Milton III",
   "NYG": "J.J. McCarthy",
@@ -53,7 +56,8 @@
   "SEA": "Sam Darnold",
   "PIT": "Mason Rudolph",
   "CLE": "Shedeur Sanders",
-  "NO": "Spencer Rattler"
+  "NO": "Spencer Rattler",
+  "ATL": "Andy Dalton"
  },
  "next_man": {},
  "ol_out": [
@@ -67,22 +71,24 @@
   "KC": "Kenneth Walker III returned Wk13 (TNF at LA): 20 of 21 RB carries, Emmett Johnson 1 (pbp). lead_back Walker 0.75.",
   "DEN": "Coleman lead back (18 carries Wk13); Badie 8 and Harvey (back from IR) 4 (pbp Dec 6).",
   "ARI": "Carson Beck (back) starts Wk13 if healthy, otherwise Kedon Slovis, not Josh Johnson (LaFleur via ESPN/CBS Nov 30). Jeremiyah Love (ankle) expected back at practice Thursday (Big Lead Dec 1).",
-  "NYJ": "Backfield near even over Wk11-12: Hall 31 carries, Braelon Allen 29 (pbp); lead_back Hall 0.50.",
-  "NYG": "Skattebo (right calf) missed Wk13 after missing Wed-Fri practice (Giants.com via FFBallers Dec 5); Singletary 8 / Mafah 6 carries Wk13. Wk14 status unknown until Wednesday's report.",
+  "NYJ": "Backfield near even: Allen 13 / Hall 11 carries Wk12 (pbp; bye Wk13); lead_back Hall 0.50.",
+  "NYG": "Harbaugh 'pretty optimistic' Skattebo (calf) plays Wk14 (RotoBaller/NBC Dec 7). Tracy on IR.",
   "SEA": "Darnold (quad) expected back from the bye as the starter vs SF (RotoBaller Nov 20; Seahawks 'optimistic' per FOX 13; Yahoo Nov 23 'a shot to get back'). Lock starts if not. Charbonnet lead back (36 of 68 carries Wk9-10). Charbonnet hurt his shoulder Wk12 but returned (Yahoo Nov 29; 15 carries).",
   "NE": "Drake Maye fractured fibula, out at least six weeks (Yahoo Nov 23); Tommy DeVito started Wk12 (CBS Nov 29).",
   "LAC": "Herbert still in concussion protocol (Chargers.com Nov 30). Kimani Vidal (knee) out at least two weeks (Harbaugh Nov 30); Hampton lead back (22 carries Wk12); Jaleel McLaughlin claimed off waivers.",
-  "WAS": "Jayden Daniels (left ankle) carted off Wk13, X-rays negative, more tests Mon Dec 7; Mariota (26 att Wk13) starts if he can't (NBC Dec 6). Croskey-Merritt 14 of 16 RB carries Wk13 (pbp).",
+  "WAS": "Daniels (left ankle sprain): MRI clean, Quinn says he will practice this week (NBC Dec 7); team expects him to face HOU (Washington Post Dec 7). Mariota starts if not. Croskey-Merritt 14 of 16 RB carries Wk13.",
   "GB": "Josh Jacobs (finger) back at practice (limited Wed Dec 2, NBC); lead_back Jacobs 0.55 carried from Wk13 news.",
   "HOU": "Committee: Marks 10 / Montgomery 7 carries Wk13, Montgomery 13 / Marks 7 Wk12 (pbp). Montgomery (foot) was limited Wed-Thu Wk13, then full.",
-  "SF": "Purdy (ankle) could practice Wednesday; Shanahan: cautious but 'not a long thing' (ESPN Nov 30). Mac Jones starts if not. Deebo Samuel (shoulder) evaluated during the week.",
-  "CIN": "Perine 20 vs Chase Brown 18 carries over Wk11-12 (pbp): committee. Tee Higgins (hamstring) inactive Wk12; Burrow ankle soreness, did not miss a snap (NFL.com Nov 29).",
+  "SF": "McCaffrey 28 of 37 RB carries Wk12-13 (pbp); lead_back 0.70. Purdy played Wk13.",
+  "CIN": "Tee Higgins (hamstring) expected back vs KC (Yahoo/Forbes Dec 7). Perine/Chase Brown committee.",
   "CLE": "Deshaun Watson fractured tibial plateau/knee ligaments Wk12, season-ending surgery (NFL.com Nov 30). Shedeur Sanders named Wk13 starter (Browns.com Nov 30).",
   "MIA": "WR Malik Washington torn ACL, IR (Hafley Nov 30).",
   "NO": "Tyler Shough (AC joint, throwing shoulder) out indefinitely; Spencer Rattler starts (The Ringer via CBS Dec 1; Athlon/Yahoo Dec 1).",
-  "JAX": "Tuten (ankle/foot) iffy for Wk13 (Coen, NBC Dec 2); Rodriguez 12 and Abdullah 8 carries in Wk12. Committee until Tuten's Wk13 status is known.",
-  "ATL": "Penix hurt his throwing shoulder on the first play Wk13; MRI pending (Stefanski, Dec 6). Dalton (40 att Wk13) starts if not; Bijan 15 carries.",
-  "DET": "Gibbs (ankle) carted off Wk13 but said 'a week of treatment I'll be fine' (Yahoo Dec 7). LT Penei Sewell likely MCL sprain, could miss multiple weeks (Campbell, NFL.com Dec 6)."
+  "JAX": "Signed J.K. Dobbins (NFL.com Dec 7); Tuten (ankle) unclear. Committee.",
+  "ATL": "Penix (left shoulder) ruled out Wk14 at CLE; Andy Dalton starts (Stefanski via NFL.com Dec 7).",
+  "DET": "Gibbs low-ankle sprain, day-to-day; could sit as a precaution (Campbell Dec 7; Rapoport). Sione Vaki leads if he sits; Pacheco (back) comes off IR only if Gibbs can't go (NBC Dec 8). LT Sewell MCL, ~6 weeks.",
+  "LV": "Brock Bowers (ankle) likely to play vs LAC (Yahoo Dec 7).",
+  "CHI": "TE Colston Loveland (knee) likely out Wk14 (Yahoo Dec 7)."
  },
  "back": [
   "Jalen Nailor",
@@ -106,32 +112,16 @@
   "Cam Skattebo",
   "Kyle Monangai",
   "Sam Darnold",
-  "Jacory Croskey-Merritt"
+  "Jacory Croskey-Merritt",
+  "Brock Bowers",
+  "Tee Higgins"
  ],
  "qb_uncertain": {
-  "LAC": {
-   "starter": "Justin Herbert",
-   "backup": "DJ Uiagalelei",
-   "p": 0.95,
-   "note": "cleared concussion protocol, starts Wk13 (Rapoport/Schefter, NFL.com Dec 5)"
-  },
-  "SF": {
-   "starter": "Brock Purdy",
-   "backup": "Mac Jones",
-   "p": 0.9,
-   "note": "ankle; limited Wed+Thu Wk13 and expected to play vs NYG (NBC Dec 3)"
-  },
-  "ATL": {
-   "starter": "Michael Penix Jr.",
-   "backup": "Andy Dalton",
-   "p": 0.35,
-   "note": "throwing (left) shoulder hurt on first play Wk13 vs DET; MRI pending, Stefanski: status TBD; Dalton starts if not (NFL.com/Yahoo Dec 6-7)"
-  },
   "WAS": {
    "starter": "Jayden Daniels",
    "backup": "Marcus Mariota",
-   "p": 0.5,
-   "note": "left ankle: carted off Wk13 at TEN, X-rays negative, walking boot, more tests Mon Dec 7 (NBC/ESPN Keim Dec 6); Mariota starts if not"
+   "p": 0.8,
+   "note": "left ankle sprain, MRI clean; Quinn: will practice this week (NBC Dec 7); Commanders expect him vs HOU (Washington Post Dec 7)"
   }
  },
  "lead_back": {
@@ -141,7 +131,7 @@
   ],
   "SF": [
    "Christian McCaffrey",
-   0.55
+   0.7
   ],
   "NYJ": [
    "Breece Hall",
@@ -157,7 +147,7 @@
   ],
   "WAS": [
    "Jacory Croskey-Merritt",
-   0.5
+   0.6
   ],
   "GB": [
    "Josh Jacobs",

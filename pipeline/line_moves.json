@@ -2177,18 +2177,40 @@
    "gap": 2.0,
    "move": -5.0,
    "result": "away"
+  },
+  {
+   "week": 13,
+   "game_id": "2026_13_DAL_SEA",
+   "market": "spread",
+   "model": 0.2,
+   "line_then": 6.0,
+   "close": 6.5,
+   "gap": -5.8,
+   "move": 0.5,
+   "result": "away"
+  },
+  {
+   "week": 13,
+   "game_id": "2026_13_DAL_SEA",
+   "market": "total",
+   "model": 46.1,
+   "line_then": 50.5,
+   "close": 51.5,
+   "gap": -4.4,
+   "move": 1.0,
+   "result": "away"
   }
  ],
  "spread": {
-  "n": 77,
+  "n": 78,
   "toward": 23,
-  "away": 31,
+  "away": 32,
   "still": 23
  },
  "total": {
-  "n": 64,
+  "n": 65,
   "toward": 23,
-  "away": 24,
+  "away": 25,
   "still": 17
  }
 }
