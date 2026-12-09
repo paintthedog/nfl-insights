@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-08T09:40 ET",
+ "asof": "2026-12-09T09:45 ET",
  "source": "Seeded 2026-12-02 from week 13 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 14 reports.",
  "out": [
   "Carter Runyon",
@@ -82,13 +82,14 @@
   "SF": "McCaffrey 28 of 37 RB carries Wk12-13 (pbp); lead_back 0.70. Purdy played Wk13.",
   "CIN": "Tee Higgins (hamstring) expected back vs KC (Yahoo/Forbes Dec 7). Perine/Chase Brown committee.",
   "CLE": "Deshaun Watson fractured tibial plateau/knee ligaments Wk12, season-ending surgery (NFL.com Nov 30). Shedeur Sanders named Wk13 starter (Browns.com Nov 30).",
-  "MIA": "WR Malik Washington torn ACL, IR (Hafley Nov 30).",
+  "MIA": "Malik Willis (core) practice window opened; limited Wednesday; starter vs CHI 'to be determined' (Hafley via XFN/Yahoo Dec 7). McCord starts unless Willis is activated. WR Malik Washington torn ACL (IR).",
   "NO": "Tyler Shough (AC joint, throwing shoulder) out indefinitely; Spencer Rattler starts (The Ringer via CBS Dec 1; Athlon/Yahoo Dec 1).",
   "JAX": "Signed J.K. Dobbins (NFL.com Dec 7); Tuten (ankle) unclear. Committee.",
   "ATL": "Penix (left shoulder) ruled out Wk14 at CLE; Andy Dalton starts (Stefanski via NFL.com Dec 7).",
   "DET": "Gibbs low-ankle sprain, day-to-day; could sit as a precaution (Campbell Dec 7; Rapoport). Sione Vaki leads if he sits; Pacheco (back) comes off IR only if Gibbs can't go (NBC Dec 8). LT Sewell MCL, ~6 weeks.",
   "LV": "Brock Bowers (ankle) likely to play vs LAC (Yahoo Dec 7).",
-  "CHI": "TE Colston Loveland (knee) likely out Wk14 (Yahoo Dec 7)."
+  "CHI": "TE Colston Loveland (knee) likely out Wk14 (Yahoo Dec 7).",
+  "LA": "Corum lead back: 32 carries Wk12 and 19 Wk13 vs Kyren Williams 12 and 4 (pbp); Williams' turf toe limits his workload (McVay via Athlon Dec 8). lead_back Corum 0.70."
  },
  "back": [
   "Jalen Nailor",
@@ -156,6 +157,10 @@
   "LAC": [
    "Omarion Hampton",
    0.75
+  ],
+  "LA": [
+   "Blake Corum",
+   0.7
   ]
  },
  "committee": [
