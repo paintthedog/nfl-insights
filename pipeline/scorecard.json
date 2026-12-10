@@ -1,5 +1,5 @@
 {
- "asof": "Dec 9, 2026",
+ "asof": "Dec 10, 2026",
  "weeks": [
   4,
   5,
@@ -106,7 +106,7 @@
   },
   {
    "stat": "Targets",
-   "n": 1766,
+   "n": 1770,
    "proj": 3.3,
    "act": 3.1,
    "bias": -0.16,
@@ -117,7 +117,7 @@
   },
   {
    "stat": "Receptions",
-   "n": 1742,
+   "n": 1746,
    "proj": 2.2,
    "act": 2.1,
    "bias": -0.14,
@@ -128,10 +128,10 @@
   },
   {
    "stat": "Receiving yards",
-   "n": 1786,
+   "n": 1790,
    "proj": 23.4,
-   "act": 23.9,
-   "bias": 0.45,
+   "act": 23.8,
+   "bias": 0.41,
    "mae": 17.31,
    "n_line": 0,
    "mae_model_l": null,
@@ -139,7 +139,7 @@
   },
   {
    "stat": "Fantasy points (PPR)",
-   "n": 1996,
+   "n": 2000,
    "proj": 7.8,
    "act": 7.7,
    "bias": -0.15,
@@ -173,31 +173,31 @@
   },
   {
    "stat": "Targets",
-   "n": 1786,
-   "below": 0.119,
+   "n": 1790,
+   "below": 0.12,
    "above": 0.091,
-   "mid": 0.483
+   "mid": 0.482
   },
   {
    "stat": "Receptions",
-   "n": 1786,
-   "below": 0.11,
+   "n": 1790,
+   "below": 0.111,
    "above": 0.086,
-   "mid": 0.492
+   "mid": 0.491
   },
   {
    "stat": "Receiving yards",
-   "n": 1786,
-   "below": 0.127,
-   "above": 0.114,
-   "mid": 0.448
+   "n": 1790,
+   "below": 0.128,
+   "above": 0.113,
+   "mid": 0.447
   },
   {
    "stat": "Fantasy points (PPR)",
-   "n": 1996,
-   "below": 0.127,
+   "n": 2000,
+   "below": 0.128,
    "above": 0.107,
-   "mid": 0.471
+   "mid": 0.47
   }
  ],
  "probs": [
@@ -446,8 +446,8 @@
  },
  "no_shows": {
   "n": 1220,
-  "missed": 11,
-  "rate": 0.009,
+  "missed": 10,
+  "rate": 0.008,
   "week": 13,
   "names": [
    "Tee Higgins (CIN WR, 9.4)"
@@ -521,9 +521,9 @@
   {
    "week": 8,
    "fp_mae": 4.44,
-   "fp_bias": -0.11,
-   "below": 0.141,
-   "above": 0.119,
+   "fp_bias": -0.12,
+   "below": 0.142,
+   "above": 0.118,
    "td_said": 51.2,
    "td_hap": 62,
    "td_n": 243,
@@ -536,9 +536,9 @@
   },
   {
    "week": 9,
-   "fp_mae": 4.27,
-   "fp_bias": -0.34,
-   "below": 0.096,
+   "fp_mae": 4.26,
+   "fp_bias": -0.35,
+   "below": 0.097,
    "above": 0.1,
    "td_said": 53.2,
    "td_hap": 55,
@@ -569,7 +569,7 @@
   {
    "week": 11,
    "fp_mae": 4.13,
-   "fp_bias": -0.4,
+   "fp_bias": -0.41,
    "below": 0.117,
    "above": 0.08,
    "td_said": 46.7,
@@ -600,9 +600,9 @@
   },
   {
    "week": 13,
-   "fp_mae": 4.28,
-   "fp_bias": -0.02,
-   "below": 0.126,
+   "fp_mae": 4.27,
+   "fp_bias": -0.03,
+   "below": 0.127,
    "above": 0.106,
    "td_said": 47.3,
    "td_hap": 54,
@@ -633,40 +633,40 @@
     {
      "stat": "Receptions",
      "unit": "catches",
-     "n": 1742,
+     "n": 1746,
      "proj": 2.2,
      "act": 2.1,
      "mae": 1.32,
      "bias": -0.14,
-     "inside": 0.804,
-     "n_range": 1786,
+     "inside": 0.803,
+     "n_range": 1790,
      "above": 0.086,
      "verdict": "Runs high"
     },
     {
      "stat": "Targets",
      "unit": "targets",
-     "n": 1766,
+     "n": 1770,
      "proj": 3.3,
      "act": 3.1,
      "mae": 1.71,
      "bias": -0.16,
-     "inside": 0.79,
-     "n_range": 1786,
+     "inside": 0.789,
+     "n_range": 1790,
      "above": 0.091,
-     "verdict": "About right"
+     "verdict": "Runs high"
     },
     {
      "stat": "Receiving yards",
      "unit": "yds",
-     "n": 1786,
+     "n": 1790,
      "proj": 23.4,
-     "act": 23.9,
+     "act": 23.8,
      "mae": 17.31,
-     "bias": 0.45,
+     "bias": 0.41,
      "inside": 0.759,
-     "n_range": 1786,
-     "above": 0.114,
+     "n_range": 1790,
+     "above": 0.113,
      "verdict": "Ranges too narrow"
     },
     {
@@ -711,13 +711,13 @@
     {
      "stat": "Fantasy points (PPR)",
      "unit": "pts",
-     "n": 1996,
+     "n": 2000,
      "proj": 7.8,
      "act": 7.7,
      "mae": 4.43,
      "bias": -0.15,
      "inside": 0.765,
-     "n_range": 1996,
+     "n_range": 2000,
      "above": 0.107,
      "verdict": "About right"
     }
@@ -1018,40 +1018,40 @@
      {
       "stat": "Receptions",
       "unit": "catches",
-      "n": 248,
+      "n": 249,
       "proj": 2.2,
       "act": 2.1,
       "mae": 1.39,
-      "bias": -0.07,
+      "bias": -0.08,
       "inside": 0.772,
-      "n_range": 253,
-      "above": 0.102,
+      "n_range": 254,
+      "above": 0.101,
       "verdict": "About right"
      },
      {
       "stat": "Targets",
       "unit": "targets",
-      "n": 253,
+      "n": 254,
       "proj": 3.1,
       "act": 3.0,
-      "mae": 1.71,
-      "bias": -0.12,
-      "inside": 0.768,
-      "n_range": 253,
+      "mae": 1.72,
+      "bias": -0.13,
+      "inside": 0.766,
+      "n_range": 254,
       "above": 0.094,
       "verdict": "About right"
      },
      {
       "stat": "Receiving yards",
       "unit": "yds",
-      "n": 253,
-      "proj": 22.6,
-      "act": 22.5,
+      "n": 254,
+      "proj": 22.5,
+      "act": 22.4,
       "mae": 17.26,
-      "bias": -0.08,
+      "bias": -0.15,
       "inside": 0.765,
-      "n_range": 253,
-      "above": 0.103,
+      "n_range": 254,
+      "above": 0.102,
       "verdict": "About right"
      },
      {
@@ -1096,14 +1096,14 @@
      {
       "stat": "Fantasy points (PPR)",
       "unit": "pts",
-      "n": 282,
+      "n": 283,
       "proj": 7.7,
-      "act": 7.6,
+      "act": 7.5,
       "mae": 4.44,
-      "bias": -0.11,
+      "bias": -0.12,
       "inside": 0.74,
-      "n_range": 282,
-      "above": 0.119,
+      "n_range": 283,
+      "above": 0.118,
       "verdict": "Ranges too narrow"
      }
     ],
@@ -1174,40 +1174,40 @@
      {
       "stat": "Receptions",
       "unit": "catches",
-      "n": 261,
+      "n": 262,
       "proj": 2.2,
       "act": 2.1,
       "mae": 1.16,
-      "bias": -0.12,
-      "inside": 0.842,
-      "n_range": 265,
-      "above": 0.059,
+      "bias": -0.13,
+      "inside": 0.841,
+      "n_range": 266,
+      "above": 0.058,
       "verdict": "Ceilings too high"
      },
      {
       "stat": "Targets",
       "unit": "targets",
-      "n": 264,
+      "n": 265,
       "proj": 3.3,
       "act": 3.2,
       "mae": 1.57,
-      "bias": -0.11,
-      "inside": 0.825,
-      "n_range": 265,
-      "above": 0.07,
+      "bias": -0.12,
+      "inside": 0.823,
+      "n_range": 266,
+      "above": 0.069,
       "verdict": "About right"
      },
      {
       "stat": "Receiving yards",
       "unit": "yds",
-      "n": 265,
+      "n": 266,
       "proj": 23.9,
-      "act": 24.6,
+      "act": 24.5,
       "mae": 15.72,
-      "bias": 0.71,
-      "inside": 0.788,
-      "n_range": 265,
-      "above": 0.091,
+      "bias": 0.64,
+      "inside": 0.787,
+      "n_range": 266,
+      "above": 0.09,
       "verdict": "About right"
      },
      {
@@ -1252,13 +1252,13 @@
      {
       "stat": "Fantasy points (PPR)",
       "unit": "pts",
-      "n": 294,
+      "n": 295,
       "proj": 8.0,
       "act": 7.7,
-      "mae": 4.27,
-      "bias": -0.34,
-      "inside": 0.804,
-      "n_range": 294,
+      "mae": 4.26,
+      "bias": -0.35,
+      "inside": 0.803,
+      "n_range": 295,
       "above": 0.1,
       "verdict": "About right"
      }
@@ -1486,39 +1486,39 @@
      {
       "stat": "Receptions",
       "unit": "catches",
-      "n": 221,
+      "n": 222,
       "proj": 2.3,
       "act": 2.2,
       "mae": 1.38,
       "bias": -0.1,
       "inside": 0.79,
-      "n_range": 222,
+      "n_range": 223,
       "above": 0.105,
       "verdict": "About right"
      },
      {
       "stat": "Targets",
       "unit": "targets",
-      "n": 221,
+      "n": 222,
       "proj": 3.4,
       "act": 3.4,
       "mae": 1.93,
-      "bias": 0.02,
-      "inside": 0.758,
-      "n_range": 222,
+      "bias": 0.01,
+      "inside": 0.757,
+      "n_range": 223,
       "above": 0.133,
       "verdict": "About right"
      },
      {
       "stat": "Receiving yards",
       "unit": "yds",
-      "n": 222,
+      "n": 223,
       "proj": 24.5,
-      "act": 23.5,
+      "act": 23.3,
       "mae": 17.12,
-      "bias": -1.09,
+      "bias": -1.15,
       "inside": 0.762,
-      "n_range": 222,
+      "n_range": 223,
       "above": 0.11,
       "verdict": "About right"
      },
@@ -1564,13 +1564,13 @@
      {
       "stat": "Fantasy points (PPR)",
       "unit": "pts",
-      "n": 250,
-      "proj": 8.2,
-      "act": 7.8,
+      "n": 251,
+      "proj": 8.1,
+      "act": 7.7,
       "mae": 4.13,
-      "bias": -0.4,
+      "bias": -0.41,
       "inside": 0.803,
-      "n_range": 250,
+      "n_range": 251,
       "above": 0.08,
       "verdict": "About right"
      }
@@ -1798,39 +1798,39 @@
      {
       "stat": "Receptions",
       "unit": "catches",
-      "n": 242,
+      "n": 243,
       "proj": 2.1,
       "act": 2.0,
       "mae": 1.24,
-      "bias": -0.12,
-      "inside": 0.828,
-      "n_range": 251,
+      "bias": -0.13,
+      "inside": 0.827,
+      "n_range": 252,
       "above": 0.072,
       "verdict": "About right"
      },
      {
       "stat": "Targets",
       "unit": "targets",
-      "n": 246,
+      "n": 247,
       "proj": 3.2,
       "act": 3.0,
       "mae": 1.63,
-      "bias": -0.2,
-      "inside": 0.807,
-      "n_range": 251,
+      "bias": -0.21,
+      "inside": 0.805,
+      "n_range": 252,
       "above": 0.079,
       "verdict": "About right"
      },
      {
       "stat": "Receiving yards",
       "unit": "yds",
-      "n": 251,
-      "proj": 21.9,
-      "act": 24.4,
+      "n": 252,
+      "proj": 21.8,
+      "act": 24.3,
       "mae": 17.18,
-      "bias": 2.54,
+      "bias": 2.46,
       "inside": 0.763,
-      "n_range": 251,
+      "n_range": 252,
       "above": 0.127,
       "verdict": "About right"
      },
@@ -1876,13 +1876,13 @@
      {
       "stat": "Fantasy points (PPR)",
       "unit": "pts",
-      "n": 282,
-      "proj": 7.5,
+      "n": 283,
+      "proj": 7.4,
       "act": 7.4,
-      "mae": 4.28,
-      "bias": -0.02,
-      "inside": 0.768,
-      "n_range": 282,
+      "mae": 4.27,
+      "bias": -0.03,
+      "inside": 0.767,
+      "n_range": 283,
       "above": 0.106,
       "verdict": "About right"
      }
@@ -1960,7 +1960,7 @@
   {
    "name": "Floors and ceilings",
    "label": "On target",
-   "text": "Over 1996 player-games, about 1 in 5 results land outside the floor-to-ceiling range, as designed."
+   "text": "Over 2000 player-games, about 1 in 5 results land outside the floor-to-ceiling range, as designed."
   },
   {
    "name": "Ranges by stat",
@@ -1975,7 +1975,7 @@
   {
    "name": "Expected to play, didn't",
    "label": "On target",
-   "text": "11 of 1220 players projected to play for 5+ PPR points never took an offensive snap (0.9%). Every number the site showed for them was wrong before kickoff, and the averages above leave them out. Week 13: Tee Higgins (CIN WR, 9.4)."
+   "text": "10 of 1220 players projected to play for 5+ PPR points never took an offensive snap (0.8%). Every number the site showed for them was wrong before kickoff, and the averages above leave them out. Week 13: Tee Higgins (CIN WR, 9.4)."
   },
   {
    "name": "Game lines",

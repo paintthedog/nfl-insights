@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-09T09:45 ET",
+ "asof": "2026-12-10T09:55 ET",
  "source": "Seeded 2026-12-09 from week 14 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 15 reports.",
  "out": [
   "Carter Runyon",
@@ -37,7 +37,8 @@
   "Kimani Vidal",
   "Malik Washington",
   "Dallas Goedert",
-  "Jadarian Price"
+  "Jadarian Price",
+  "David Montgomery"
  ],
  "p_play": {},
  "qb_start": {
@@ -112,7 +113,14 @@
   "Brock Bowers",
   "Tee Higgins"
  ],
- "qb_uncertain": {},
+ "qb_uncertain": {
+  "WAS": {
+   "starter": "Jayden Daniels",
+   "backup": "Marcus Mariota",
+   "p": 0.8,
+   "note": "Daniels limited Wednesday Dec 9 (NBC/Yahoo); expected to start Wk14 vs HOU (Washington Post Dec 7)"
+  }
+ },
  "lead_back": {
   "DEN": [
    "Jonah Coleman",
@@ -153,11 +161,14 @@
   "DAL": [
    "Javonte Williams",
    0.7
+  ],
+  "HOU": [
+   "Woody Marks",
+   0.7
   ]
  },
  "committee": [
   "CIN",
-  "HOU",
   "JAX",
   "NO",
   "NYG"
