@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-10T09:55 ET",
+ "asof": "2026-12-11T09:30 ET",
  "source": "Seeded 2026-12-02 from week 13 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 14 reports.",
  "out": [
   "Carter Runyon",
@@ -41,9 +41,9 @@
   "David Montgomery"
  ],
  "p_play": {
-  "Jahmyr Gibbs": 0.55,
+  "Jahmyr Gibbs": 0.35,
   "Colston Loveland": 0.2,
-  "Cam Skattebo": 0.55
+  "Cam Skattebo": 0.7
  },
  "qb_start": {
   "PHI": "Joe Milton III",
@@ -59,7 +59,8 @@
   "PIT": "Mason Rudolph",
   "CLE": "Shedeur Sanders",
   "NO": "Spencer Rattler",
-  "ATL": "Andy Dalton"
+  "ATL": "Andy Dalton",
+  "WAS": "Jayden Daniels"
  },
  "next_man": {},
  "ol_out": [
@@ -74,21 +75,21 @@
   "DEN": "Coleman lead back (18 carries Wk13); Badie 8 and Harvey (back from IR) 4 (pbp Dec 6).",
   "ARI": "Carson Beck (back) starts Wk13 if healthy, otherwise Kedon Slovis, not Josh Johnson (LaFleur via ESPN/CBS Nov 30). Jeremiyah Love (ankle) expected back at practice Thursday (Big Lead Dec 1).",
   "NYJ": "Backfield near even: Allen 13 / Hall 11 carries Wk12 (pbp; bye Wk13); lead_back Hall 0.50.",
-  "NYG": "Skattebo (calf) DNP Wednesday (Dec 9 report); Harbaugh 'pretty optimistic' he plays (Dec 7). p_play 0.55 until the official status.",
+  "NYG": "Skattebo (calf) returned to practice Thursday after sitting Wednesday (NFL.com roundup Dec 10): p_play 0.70 until the official status. Tracy limited.",
   "SEA": "Darnold (quad) expected back from the bye as the starter vs SF (RotoBaller Nov 20; Seahawks 'optimistic' per FOX 13; Yahoo Nov 23 'a shot to get back'). Lock starts if not. Charbonnet lead back (36 of 68 carries Wk9-10). Charbonnet hurt his shoulder Wk12 but returned (Yahoo Nov 29; 15 carries).",
   "NE": "Drake Maye (fibula) out; Tommy DeVito starts TNF vs MIN (Dec 10 injury report via RawChili).",
   "LAC": "Herbert still in concussion protocol (Chargers.com Nov 30). Kimani Vidal (knee) out at least two weeks (Harbaugh Nov 30); Hampton lead back (22 carries Wk12); Jaleel McLaughlin claimed off waivers.",
-  "WAS": "Daniels (left ankle sprain): MRI clean, Quinn says he will practice this week (NBC Dec 7); team expects him to face HOU (Washington Post Dec 7). Mariota starts if not. Croskey-Merritt 14 of 16 RB carries Wk13.",
+  "WAS": "Daniels (ankle) full practice Thursday and says he won't be limited vs HOU (Washington Post/Yahoo Dec 10): qb_start Daniels. Croskey-Merritt 14 of 16 RB carries Wk13.",
   "GB": "Josh Jacobs (finger) back at practice (limited Wed Dec 2, NBC); lead_back Jacobs 0.55 carried from Wk13 news.",
   "HOU": "David Montgomery (foot) placed on IR (NFL.com Dec 9). Marks led when Montgomery missed Wk7/9/10 (19/18/12 carries vs Demercado 0/6/7, pbp): lead_back Marks 0.70.",
   "SF": "McCaffrey 28 of 37 RB carries Wk12-13 (pbp); lead_back 0.70. Purdy played Wk13.",
   "CIN": "Tee Higgins (hamstring) expected back vs KC (Yahoo/Forbes Dec 7). Perine/Chase Brown committee.",
   "CLE": "Deshaun Watson fractured tibial plateau/knee ligaments Wk12, season-ending surgery (NFL.com Nov 30). Shedeur Sanders named Wk13 starter (Browns.com Nov 30). Judkins (concussion) DNP Wednesday; Raheim Sanders activated from IR (NBC).",
-  "MIA": "Malik Willis (groin) back at practice, limited, sharing reps with McCord (Hafley via NFL.com Dec 9); still on IR, no starter named. McCord starts unless Willis is activated.",
+  "MIA": "Willis (groin; IR window) limited Wed and Thu; Hafley undecided between Willis and McCord (Yahoo Dec 9; NBC Dec 10). McCord starts unless Willis is activated: treat the MIA QB as a coin flip.",
   "NO": "Tyler Shough (AC joint, throwing shoulder) out indefinitely; Spencer Rattler starts (The Ringer via CBS Dec 1; Athlon/Yahoo Dec 1).",
   "JAX": "Signed J.K. Dobbins (NFL.com Dec 7); Tuten (ankle) unclear. Committee.",
   "ATL": "Penix (left shoulder) ruled out Wk14 at CLE; Andy Dalton starts (Stefanski via NFL.com Dec 7).",
-  "DET": "Gibbs (ankle) did not take part in Wednesday walkthrough; Campbell says the ankle is feeling better (Dec 9 report via RawChili Dec 10). Pacheco full practice. LT Sewell out.",
+  "DET": "Gibbs (low ankle sprain) DNP Wed and Thu; Campbell: 'Still possible that he practices this week... I don't know' (ClickOnDetroit Dec 10). Petzing named Vaki and Pacheco as next up. p_play 0.35. LT Sewell DNP.",
   "LV": "Brock Bowers (ankle) likely to play vs LAC (Yahoo Dec 7).",
   "CHI": "TE Colston Loveland (knee) likely out Wk14 (Yahoo Dec 7).",
   "LA": "Corum lead back: 32 carries Wk12 and 19 Wk13 vs Kyren Williams 12 and 4 (pbp); Williams' turf toe limits his workload (McVay via Athlon Dec 8). lead_back Corum 0.70."
@@ -124,14 +125,7 @@
   "Malachi Corley",
   "Raheim Sanders"
  ],
- "qb_uncertain": {
-  "WAS": {
-   "starter": "Jayden Daniels",
-   "backup": "Marcus Mariota",
-   "p": 0.8,
-   "note": "Daniels (ankle/left hand/elbow) limited Wednesday Dec 9 (NFL injury report via NBC/Yahoo Dec 9); Commanders expect him vs HOU (Washington Post Dec 7). Mariota if not."
-  }
- },
+ "qb_uncertain": {},
  "lead_back": {
   "DEN": [
    "Jonah Coleman",

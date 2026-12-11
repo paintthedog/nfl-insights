@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-10T09:55 ET",
+ "asof": "2026-12-11T09:30 ET",
  "source": "Seeded 2026-12-09 from week 14 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 15 reports.",
  "out": [
   "Carter Runyon",
@@ -55,7 +55,8 @@
   "PIT": "Mason Rudolph",
   "CLE": "Shedeur Sanders",
   "NO": "Spencer Rattler",
-  "ATL": "Andy Dalton"
+  "ATL": "Andy Dalton",
+  "WAS": "Jayden Daniels"
  },
  "next_man": {},
  "ol_out": [
@@ -113,14 +114,7 @@
   "Brock Bowers",
   "Tee Higgins"
  ],
- "qb_uncertain": {
-  "WAS": {
-   "starter": "Jayden Daniels",
-   "backup": "Marcus Mariota",
-   "p": 0.8,
-   "note": "Daniels limited Wednesday Dec 9 (NBC/Yahoo); expected to start Wk14 vs HOU (Washington Post Dec 7)"
-  }
- },
+ "qb_uncertain": {},
  "lead_back": {
   "DEN": [
    "Jonah Coleman",

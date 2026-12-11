@@ -2199,11 +2199,33 @@
    "gap": -4.4,
    "move": 1.0,
    "result": "away"
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_MIN_NE",
+   "market": "spread",
+   "model": -0.8,
+   "line_then": -6.0,
+   "close": -4.5,
+   "gap": 5.2,
+   "move": 1.5,
+   "result": "toward"
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_MIN_NE",
+   "market": "total",
+   "model": 40.2,
+   "line_then": 39.5,
+   "close": 39.5,
+   "gap": 0.7,
+   "move": 0.0,
+   "result": "no move"
   }
  ],
  "spread": {
-  "n": 78,
-  "toward": 23,
+  "n": 79,
+  "toward": 24,
   "away": 32,
   "still": 23
  },
