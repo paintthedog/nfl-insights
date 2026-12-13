@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-12T18:55 ET",
+ "asof": "2026-12-13T09:35 ET",
  "source": "Seeded 2026-12-02 from week 13 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 14 reports.",
  "out": [
   "Carter Runyon",
@@ -80,17 +80,17 @@
   "WAS": "Daniels (ankle) full practice Thursday and says he won't be limited vs HOU (Washington Post/Yahoo Dec 10): qb_start Daniels. Croskey-Merritt 14 of 16 RB carries Wk13.",
   "GB": "Josh Jacobs (finger) back at practice (limited Wed Dec 2, NBC); lead_back Jacobs 0.55 carried from Wk13 news.",
   "HOU": "David Montgomery (foot) placed on IR (NFL.com Dec 9). Marks led when Montgomery missed Wk7/9/10 (19/18/12 carries vs Demercado 0/6/7, pbp): lead_back Marks 0.70.",
-  "SF": "McCaffrey 28 of 37 RB carries Wk12-13 (pbp); lead_back 0.70. Purdy played Wk13.",
+  "SF": "McCaffrey 28 of 37 RB carries Wk12-13 (pbp); lead_back 0.70. Purdy played Wk13. Deebo Samuel expected to play (Schefter Dec 13); Mike Evans trending toward playing.",
   "CIN": "Tee Higgins (hamstring) expected back vs KC (Yahoo/Forbes Dec 7). Perine/Chase Brown committee.",
   "CLE": "Judkins (concussion) ruled out; Monken: Sampson and Raheim Sanders get the heavy dose (RotoWire Dec 11): committee. Shedeur Sanders starts. Pitts (ATL) game-time decision.",
   "MIA": "Willis (groin) not activated from IR, out; McCord makes his fifth start (NFL.com Dec 12). Ollie Gordon out.",
   "NO": "Tyler Shough (AC joint, throwing shoulder) out indefinitely; Spencer Rattler starts (The Ringer via CBS Dec 1; Athlon/Yahoo Dec 1).",
   "JAX": "Parker Washington ruled out (Times-Union via RotoWire Dec 12). Tuten questionable, unsure (SI Dec 12). J.K. Dobbins to debut (Coen via NFL.com Dec 12). Committee.",
   "ATL": "Penix (left shoulder) ruled out Wk14 at CLE; Andy Dalton starts (Stefanski via NFL.com Dec 7).",
-  "DET": "Gibbs (ankle) questionable: DNP Wed/Thu then limited-to-full Fri; Campbell decides Saturday ('he'll be good if he can go'; Yahoo/NBC Dec 11). Pacheco (IR) questionable, activated only if Gibbs can't go. LT Sewell out. Dec 12: Pacheco activated from IR; no Gibbs decision reported by Sat evening (NFL.com/NBC).",
+  "DET": "Gibbs (ankle) unlikely to play; Lions bracing for him to sit, hope he improves in warmups (ESPN Dec 13). Vaki expected lead back if Gibbs sits; Pacheco (activated from IR Sat) also in line for carries, volume unclear (RotoWire Dec 13). LT Sewell out.",
   "LV": "Brock Bowers (ankle) likely to play vs LAC (Yahoo Dec 7).",
-  "CHI": "TE Colston Loveland (knee) out (RotoWire Dec 11). Swift questionable after limited week.",
-  "LA": "Corum lead back: 32 carries Wk12 and 19 Wk13 vs Kyren Williams 12 and 4 (pbp); Williams' turf toe limits his workload (McVay via Athlon Dec 8). lead_back Corum 0.70.",
+  "CHI": "Swift (knee) not expected to play; Kyle Monangai starts (Schefter via RotoWire Dec 13): lead_back Monangai 0.60. TE Loveland out.",
+  "LA": "Corum lead back: 32 carries Wk12 and 19 Wk13 vs Kyren Williams 12 and 4 (pbp); Williams' turf toe limits his workload (McVay via Athlon Dec 8). lead_back Corum 0.70. Re-verified Dec 13 (pbp; no LA game since Wk13).",
   "PHI": "Tank Bigsby activated from IR (NFL.com Dec 12)."
  },
  "back": [
@@ -171,6 +171,10 @@
   "HOU": [
    "Woody Marks",
    0.7
+  ],
+  "CHI": [
+   "Kyle Monangai",
+   0.6
   ]
  },
  "committee": [
@@ -181,9 +185,9 @@
  ],
  "news_q": {
   "Jahmyr Gibbs": [
-   "gtd",
-   "2026-12-12",
-   "no Sat decision reported; Pacheco activated from IR (NBC/NFL.com Dec 12)"
+   "unlikely",
+   "2026-12-13",
+   "unlikely to play; Lions bracing for him to sit (ESPN Schefter/Rapoport Dec 13)"
   ],
   "Tyrone Tracy Jr.": [
    "expected",
@@ -192,18 +196,18 @@
   ],
   "Josh Jacobs": [
    "expected",
-   "2026-12-11",
-   "questionable expected to play (RotoWire Dec 11)"
+   "2026-12-13",
+   "good to go (Pelissero via RotoWire Dec 13)"
   ],
   "Brock Bowers": [
    "expected",
-   "2026-12-11",
-   "Kubiak: full practice (RotoWire Dec 11)"
+   "2026-12-13",
+   "expected to play (Pelissero via RotoWire Dec 13)"
   ],
   "Kyle Pitts": [
-   "gtd",
-   "2026-12-11",
-   "game-time decision (RotoWire Dec 11)"
+   "expected",
+   "2026-12-13",
+   "expected to play (Rapoport via RotoWire Dec 13)"
   ],
   "Tre Harris": [
    "gtd",
@@ -219,6 +223,21 @@
    "expected",
    "2026-12-12",
    "Coen: will make Jaguars debut (NFL.com Dec 12)"
+  ],
+  "D'Andre Swift": [
+   "unlikely",
+   "2026-12-13",
+   "not expected to play; Monangai to start (Schefter via RotoWire Dec 13)"
+  ],
+  "Deebo Samuel": [
+   "expected",
+   "2026-12-13",
+   "49ers expect him to play (Schefter via RotoWire Dec 13)"
+  ],
+  "Mike Evans": [
+   "expected",
+   "2026-12-13",
+   "trending toward playing (RotoWire Dec 13)"
   ]
  }
 }
