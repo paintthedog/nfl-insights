@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-11T09:30 ET",
+ "asof": "2026-12-14T09:30 ET",
  "source": "Seeded 2026-12-09 from week 14 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 15 reports.",
  "out": [
   "Carter Runyon",
@@ -37,7 +37,8 @@
   "Malik Washington",
   "Dallas Goedert",
   "Jadarian Price",
-  "David Montgomery"
+  "David Montgomery",
+  "Tucker Kraft"
  ],
  "p_play": {},
  "qb_start": {
@@ -72,20 +73,22 @@
   "NYG": "Tracy (hamstring) set to return from IR Wk14 (Harbaugh via Draft Sharks Dec 11). Skattebo (calf) played through two limited practices for Wk14.",
   "SEA": "Darnold (quad) expected back from the bye as the starter vs SF (RotoBaller Nov 20; Seahawks 'optimistic' per FOX 13; Yahoo Nov 23 'a shot to get back'). Lock starts if not. Charbonnet lead back (36 of 68 carries Wk9-10). Charbonnet hurt his shoulder Wk12 but returned (Yahoo Nov 29; 15 carries).",
   "LAC": "Herbert still in concussion protocol (Chargers.com Nov 30). Kimani Vidal (knee) out at least two weeks (Harbaugh Nov 30); Hampton lead back (22 carries Wk12); Jaleel McLaughlin claimed off waivers.",
-  "WAS": "Daniels (left ankle sprain): MRI clean, Quinn says he will practice this week (NBC Dec 7); team expects him to face HOU (Washington Post Dec 7). Mariota starts if not. Croskey-Merritt 14 of 16 RB carries Wk13.",
-  "GB": "Josh Jacobs (finger) back at practice (limited Wed Dec 2, NBC); lead_back Jacobs 0.55 carried from Wk13 news.",
-  "HOU": "Committee: Marks 10 / Montgomery 7 carries Wk13, Montgomery 13 / Marks 7 Wk12 (pbp). Montgomery (foot) was limited Wed-Thu Wk13, then full.",
+  "WAS": "Daniels (left ankle sprain): MRI clean, Quinn says he will practice this week (NBC Dec 7); team expects him to face HOU (Washington Post Dec 7). Mariota starts if not. Croskey-Merritt 14 of 16 RB carries Wk13. Dyami Brown (knee) carted off Wk14, no timeline (RotoWire Dec 13).",
+  "GB": "Josh Jacobs (finger) back at practice (limited Wed Dec 2, NBC); lead_back Jacobs 0.55 carried from Wk13 news. Tucker Kraft (knee) hurt in Wk14 Q1: not an ACL tear but could miss multiple weeks, possibly the rest of the regular season (Yahoo Dec 14): out.",
+  "HOU": "Montgomery on IR. Wk14 split: Marks 13 / J. Jordan 12 carries (pbp Dec 14): committee (lead_back Marks removed).",
   "SF": "McCaffrey 28 of 37 RB carries Wk12-13 (pbp); lead_back 0.70. Purdy played Wk13.",
   "CIN": "Tee Higgins (hamstring) expected back vs KC (Yahoo/Forbes Dec 7). Perine/Chase Brown committee.",
   "JAX": "Signed J.K. Dobbins (NFL.com Dec 7); Tuten (ankle) unclear. Committee.",
   "ATL": "Penix (left shoulder) ruled out Wk14 at CLE; Andy Dalton starts (Stefanski via NFL.com Dec 7).",
-  "DET": "Gibbs low-ankle sprain, day-to-day; could sit as a precaution (Campbell Dec 7; Rapoport). Sione Vaki leads if he sits; Pacheco (back) comes off IR only if Gibbs can't go (NBC Dec 8). LT Sewell MCL, ~6 weeks.",
-  "LV": "Brock Bowers (ankle) likely to play vs LAC (Yahoo Dec 7).",
+  "DET": "Gibbs (ankle) missed Wk14; Pacheco 15 / Vaki 7 carries (pbp). Gibbs had 21 and 17 of DET's RB carries Wk12-13: lead_back Gibbs 0.65 if he plays; his status waits for the Wk15 report.",
+  "LV": "Mendoza pulled in the 4th quarter of the 41-18 loss, not injured (NBC Dec 13); starts Wk15.",
   "CHI": "TE Colston Loveland (knee) likely out Wk14 (Yahoo Dec 7).",
   "LA": "Corum lead back: 32 carries Wk12 and 19 Wk13 vs Kyren Williams 12 and 4 (pbp); Williams' turf toe limits his workload (McVay via Athlon Dec 8). lead_back Corum 0.70.",
   "MIA": "Malik Willis (core) practice window opened; limited Wednesday; starter vs CHI 'to be determined' (Hafley via XFN/Yahoo Dec 7). McCord starts unless Willis is activated. WR Malik Washington torn ACL (IR).",
   "NO": "Committee: Etienne 17 / Estime 19 carries Wk13 (pbp; Yahoo Dec 6).",
-  "DAL": "Javonte Williams lead back (14 of 21 RB carries Wk13; 29 Wk12); Kendre Miller 7 (pbp)."
+  "DAL": "Javonte Williams lead back (14 of 21 RB carries Wk13; 29 Wk12); Kendre Miller 7 (pbp).",
+  "PHI": "Milton benched for Tanner McKee late in the 27-0 loss to IND; Sirianni gave no starter for Wk15 vs SEA (Inquirer/Yahoo Dec 13): uncertain 50/50.",
+  "CLE": "Denzel Boston in concussion protocol after Wk14 (The Athletic via RotoWire Dec 13)."
  },
  "back": [
   "Jalen Nailor",
@@ -114,7 +117,14 @@
   "Tee Higgins",
   "Tyrone Tracy Jr."
  ],
- "qb_uncertain": {},
+ "qb_uncertain": {
+  "PHI": {
+   "starter": "Joe Milton III",
+   "backup": "Tanner McKee",
+   "p": 0.5,
+   "note": "Milton benched for McKee late in 27-0 loss; Sirianni: back to the drawing board, no starter named (Inquirer Dec 13)"
+  }
+ },
  "lead_back": {
   "DEN": [
    "Jonah Coleman",
@@ -156,9 +166,9 @@
    "Javonte Williams",
    0.7
   ],
-  "HOU": [
-   "Woody Marks",
-   0.7
+  "DET": [
+   "Jahmyr Gibbs",
+   0.65
   ]
  },
  "committee": [
@@ -166,7 +176,8 @@
   "JAX",
   "NO",
   "NYG",
-  "CHI"
+  "CHI",
+  "HOU"
  ],
  "news_q": {}
 }

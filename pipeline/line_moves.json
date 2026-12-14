@@ -2221,18 +2221,304 @@
    "gap": 0.7,
    "move": 0.0,
    "result": "no move"
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_TB_BAL",
+   "market": "spread",
+   "model": 1.9,
+   "line_then": 1.5,
+   "close": 2.5,
+   "gap": 0.4,
+   "move": 1.0,
+   "result": "no gap"
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_TB_BAL",
+   "market": "total",
+   "model": 42.0,
+   "line_then": 43.5,
+   "close": 43.5,
+   "gap": -1.5,
+   "move": 0.0,
+   "result": "no move"
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_NO_CAR",
+   "market": "spread",
+   "model": 7.4,
+   "line_then": 6.5,
+   "close": 5.5,
+   "gap": 0.9,
+   "move": -1.0,
+   "result": "no gap"
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_NO_CAR",
+   "market": "total",
+   "model": 43.0,
+   "line_then": 44.5,
+   "close": 44.5,
+   "gap": -1.5,
+   "move": 0.0,
+   "result": "no move"
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_ATL_CLE",
+   "market": "spread",
+   "model": -0.2,
+   "line_then": 1.5,
+   "close": 3.0,
+   "gap": -1.7,
+   "move": 1.5,
+   "result": "away"
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_ATL_CLE",
+   "market": "total",
+   "model": 36.1,
+   "line_then": 40.5,
+   "close": 37.5,
+   "gap": -4.4,
+   "move": -3.0,
+   "result": "toward"
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_TEN_DET",
+   "market": "spread",
+   "model": 12.5,
+   "line_then": 12.5,
+   "close": 9.5,
+   "gap": 0.0,
+   "move": -3.0,
+   "result": "no gap"
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_TEN_DET",
+   "market": "total",
+   "model": 51.4,
+   "line_then": 54.5,
+   "close": 53.5,
+   "gap": -3.1,
+   "move": -1.0,
+   "result": "toward"
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_CHI_MIA",
+   "market": "spread",
+   "model": -11.8,
+   "line_then": -15.5,
+   "close": -16.5,
+   "gap": 3.7,
+   "move": -1.0,
+   "result": "away"
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_CHI_MIA",
+   "market": "total",
+   "model": 42.1,
+   "line_then": 44.5,
+   "close": 39.5,
+   "gap": -2.4,
+   "move": -5.0,
+   "result": "toward"
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_DEN_NYJ",
+   "market": "spread",
+   "model": 3.2,
+   "line_then": -3.5,
+   "close": -3.0,
+   "gap": 6.7,
+   "move": 0.5,
+   "result": "toward"
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_DEN_NYJ",
+   "market": "total",
+   "model": 43.6,
+   "line_then": 42.5,
+   "close": 43.5,
+   "gap": 1.1,
+   "move": 1.0,
+   "result": "toward"
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_IND_PHI",
+   "market": "spread",
+   "model": -1.5,
+   "line_then": 3.5,
+   "close": 3.0,
+   "gap": -5.0,
+   "move": -0.5,
+   "result": "toward"
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_IND_PHI",
+   "market": "total",
+   "model": 39.9,
+   "line_then": 42.5,
+   "close": 42.5,
+   "gap": -2.6,
+   "move": 0.0,
+   "result": "no move"
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_HOU_WAS",
+   "market": "spread",
+   "model": 0.7,
+   "line_then": -2.5,
+   "close": -3.0,
+   "gap": 3.2,
+   "move": -0.5,
+   "result": "away"
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_HOU_WAS",
+   "market": "total",
+   "model": 45.5,
+   "line_then": 46.5,
+   "close": 45.5,
+   "gap": -1.0,
+   "move": -1.0,
+   "result": "toward"
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_LAC_LV",
+   "market": "spread",
+   "model": 4.7,
+   "line_then": 3.0,
+   "close": 3.0,
+   "gap": 1.7,
+   "move": 0.0,
+   "result": "no move"
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_LAC_LV",
+   "market": "total",
+   "model": 38.7,
+   "line_then": 42.5,
+   "close": 43.5,
+   "gap": -3.8,
+   "move": 1.0,
+   "result": "away"
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_KC_CIN",
+   "market": "spread",
+   "model": -0.6,
+   "line_then": 1.5,
+   "close": -2.5,
+   "gap": -2.1,
+   "move": -4.0,
+   "result": "toward"
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_KC_CIN",
+   "market": "total",
+   "model": 49.7,
+   "line_then": 49.5,
+   "close": 48.5,
+   "gap": 0.2,
+   "move": -1.0,
+   "result": "no gap"
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_NYG_SEA",
+   "market": "spread",
+   "model": 6.0,
+   "line_then": 7.0,
+   "close": 9.5,
+   "gap": -1.0,
+   "move": 2.5,
+   "result": "away"
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_NYG_SEA",
+   "market": "total",
+   "model": 41.6,
+   "line_then": 41.5,
+   "close": 39.5,
+   "gap": 0.1,
+   "move": -2.0,
+   "result": "no gap"
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_LA_SF",
+   "market": "spread",
+   "model": -4.5,
+   "line_then": 3.5,
+   "close": 5.5,
+   "gap": -8.0,
+   "move": 2.0,
+   "result": "away"
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_LA_SF",
+   "market": "total",
+   "model": 43.9,
+   "line_then": 46.5,
+   "close": 46.5,
+   "gap": -2.6,
+   "move": 0.0,
+   "result": "no move"
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_BUF_GB",
+   "market": "spread",
+   "model": -3.5,
+   "line_then": -3.0,
+   "close": -2.5,
+   "gap": -0.5,
+   "move": 0.5,
+   "result": "no gap"
+  },
+  {
+   "week": 14,
+   "game_id": "2026_14_BUF_GB",
+   "market": "total",
+   "model": 46.4,
+   "line_then": 46.5,
+   "close": 51.5,
+   "gap": -0.1,
+   "move": 5.0,
+   "result": "no gap"
   }
  ],
  "spread": {
-  "n": 79,
-  "toward": 24,
-  "away": 32,
-  "still": 23
+  "n": 88,
+  "toward": 27,
+  "away": 37,
+  "still": 24
  },
  "total": {
-  "n": 65,
-  "toward": 23,
-  "away": 25,
-  "still": 17
+  "n": 75,
+  "toward": 28,
+  "away": 26,
+  "still": 21
  }
 }

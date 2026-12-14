@@ -15,10 +15,6 @@ week,type,game_id,subject,market,side,line,price,model_p,legs,placed_at,market_s
 14,"Game totals, model differs 3+ pts",2026_14_NYG_SEA,NYG@SEA,game_total,Over,39.5,1.862,0.6381,,2026-12-13T14:12Z,nflverse
 14,"Game totals, model differs 3+ pts",2026_14_BUF_GB,BUF@GB,game_total,Under,51.5,1.847,0.711,,2026-12-13T14:12Z,nflverse
 14,Trend unders: prime time,2026_14_BUF_GB,BUF@GB,game_total,Under,51.5,1.847,0.563,,2026-12-13T14:12Z,nflverse
-14,"Moneyline, model differs 4+ pts",2026_14_PIT_JAX,JAX,ml,ML,,1.334,0.774,,2026-12-13T14:12Z,nflverse
-14,"Game totals, model differs 3+ pts",2026_14_PIT_JAX,PIT@JAX,game_total,Over,37.5,1.909,0.6009,,2026-12-13T14:12Z,nflverse
-14,Trend unders: wind 10–19 mph,2026_14_PIT_JAX,PIT@JAX,game_total,Under,37.5,1.917,0.579,,2026-12-13T14:12Z,nflverse
-14,Trend unders: prime time,2026_14_PIT_JAX,PIT@JAX,game_total,Under,37.5,1.917,0.563,,2026-12-13T14:12Z,nflverse
 14,"Teasers: small underdogs +6, 2 legs",,CIN +8.5 + TB +8.5,parlay,All,,1.8,0.5995,"[{""gid"": ""2026_14_KC_CIN"", ""player"": ""CIN"", ""stat"": ""spread"", ""line"": 8.5, ""price"": 1.3416, ""p"": 0.7743, ""label"": ""CIN +8.5""}, {""gid"": ""2026_14_TB_BAL"", ""player"": ""TB"", ""stat"": ""spread"", ""line"": 8.5, ""price"": 1.3416, ""p"": 0.7743, ""label"": ""TB +8.5""}]",2026-12-13T14:12Z,nflverse
 14,Teaser legs: small underdogs +6,2026_14_KC_CIN,CIN +8.5,parlay,All,,1.342,0.7743,"[{""gid"": ""2026_14_KC_CIN"", ""player"": ""CIN"", ""stat"": ""spread"", ""line"": 8.5, ""price"": 1.3416, ""p"": 0.7743, ""label"": ""CIN +8.5""}]",2026-12-13T14:12Z,nflverse
 14,Teaser legs: small underdogs +6,2026_14_TB_BAL,TB +8.5,parlay,All,,1.342,0.7743,"[{""gid"": ""2026_14_TB_BAL"", ""player"": ""TB"", ""stat"": ""spread"", ""line"": 8.5, ""price"": 1.3416, ""p"": 0.7743, ""label"": ""TB +8.5""}]",2026-12-13T14:12Z,nflverse
@@ -54,3 +50,8 @@ week,type,game_id,subject,market,side,line,price,model_p,legs,placed_at,market_s
 14,Control: random,2026_14_IND_PHI,IND@PHI,game_total,Under,42.5,1.926,0.53,,2026-12-13T14:12Z,nflverse
 14,Control: random,2026_14_NYG_SEA,NYG@SEA,game_total,Under,39.5,1.962,0.3619,,2026-12-13T14:12Z,nflverse
 14,Control: random,2026_14_LA_SF,LA@SF,game_total,Under,46.5,1.885,0.3396,,2026-12-13T14:12Z,nflverse
+14,"Moneyline, model differs 4+ pts",2026_14_PIT_JAX,JAX,ml,ML,,1.35,0.774,,2026-12-14T14:28Z,nflverse
+14,"Game totals, model differs 3+ pts",2026_14_PIT_JAX,PIT@JAX,game_total,Over,37.5,1.935,0.6067,,2026-12-14T14:28Z,nflverse
+14,Trend unders: wind 10–19 mph,2026_14_PIT_JAX,PIT@JAX,game_total,Under,37.5,1.885,0.579,,2026-12-14T14:28Z,nflverse
+14,Trend unders: prime time,2026_14_PIT_JAX,PIT@JAX,game_total,Under,37.5,1.885,0.563,,2026-12-14T14:28Z,nflverse
+14,Control: random,2026_14_PIT_JAX,PIT@JAX,game_total,Under,37.5,1.885,0.3933,,2026-12-14T14:28Z,nflverse
