@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-14T09:30 ET",
+ "asof": "2026-12-15T09:25 ET",
  "source": "Seeded 2026-12-09 from week 14 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 15 reports.",
  "out": [
   "Carter Runyon",
@@ -13,7 +13,6 @@
   "Dameon Pierce",
   "Lamar Jackson",
   "Kendrick Bourne",
-  "Jeremiyah Love",
   "Brian Robinson",
   "TreVeyon Henderson",
   "Jeremy McNichols",
@@ -38,9 +37,12 @@
   "Dallas Goedert",
   "Jadarian Price",
   "David Montgomery",
-  "Tucker Kraft"
+  "Tucker Kraft",
+  "Colston Loveland"
  ],
- "p_play": {},
+ "p_play": {
+  "Jeremiyah Love": 0.75
+ },
  "qb_start": {
   "PHI": "Joe Milton III",
   "NYG": "J.J. McCarthy",
@@ -49,7 +51,6 @@
   "MIA": "Kyle McCord",
   "LV": "Fernando Mendoza",
   "NYJ": "Geno Smith",
-  "NE": "Tommy DeVito",
   "IND": "Anthony Richardson",
   "SEA": "Sam Darnold",
   "PIT": "Mason Rudolph",
@@ -64,31 +65,34 @@
   "Teven Jenkins",
   "Trevor Penning",
   "Walker Little",
-  "Penei Sewell"
+  "Penei Sewell",
+  "Caleb Lomu"
  ],
  "team_notes": {
-  "KC": "Kenneth Walker III returned Wk13 (TNF at LA): 20 of 21 RB carries, Emmett Johnson 1 (pbp). lead_back Walker 0.75.",
-  "DEN": "Coleman lead back (18 carries Wk13); Badie 8 and Harvey (back from IR) 4 (pbp Dec 6).",
-  "NYJ": "Backfield near even: Allen 13 / Hall 11 carries Wk12 (pbp; bye Wk13); lead_back Hall 0.50.",
+  "KC": "Mahomes (hamstring) expects to play Monday vs NE (The Big Lead Dec 15); Fields next up. Walker lead back: 19 of 20 RB carries Wk14 (pbp).",
+  "DEN": "Coleman lead back: 14 of 16 RB carries Wk14, 18 Wk13 (pbp); Harvey 2 in Wk14.",
+  "NYJ": "Allen 29 / Hall 22 carries over Wk12 and Wk14 (pbp): lead_back Allen 0.55.",
   "NYG": "Tracy (hamstring) set to return from IR Wk14 (Harbaugh via Draft Sharks Dec 11). Skattebo (calf) played through two limited practices for Wk14.",
   "SEA": "Darnold (quad) expected back from the bye as the starter vs SF (RotoBaller Nov 20; Seahawks 'optimistic' per FOX 13; Yahoo Nov 23 'a shot to get back'). Lock starts if not. Charbonnet lead back (36 of 68 carries Wk9-10). Charbonnet hurt his shoulder Wk12 but returned (Yahoo Nov 29; 15 carries).",
-  "LAC": "Herbert still in concussion protocol (Chargers.com Nov 30). Kimani Vidal (knee) out at least two weeks (Harbaugh Nov 30); Hampton lead back (22 carries Wk12); Jaleel McLaughlin claimed off waivers.",
-  "WAS": "Daniels (left ankle sprain): MRI clean, Quinn says he will practice this week (NBC Dec 7); team expects him to face HOU (Washington Post Dec 7). Mariota starts if not. Croskey-Merritt 14 of 16 RB carries Wk13. Dyami Brown (knee) carted off Wk14, no timeline (RotoWire Dec 13).",
+  "LAC": "Hampton lead back (16 carries Wk13 and Wk14, pbp); Vidal (knee) DNP Dec 14, Tre Harris (back) limited. Herbert healthy.",
+  "WAS": "Daniels started Wk14 (9 carries). Croskey-Merritt 17 of 27 RB carries Wk14 (pbp). Dyami Brown (knee) left Wk14, no timeline.",
   "GB": "Josh Jacobs (finger) back at practice (limited Wed Dec 2, NBC); lead_back Jacobs 0.55 carried from Wk13 news. Tucker Kraft (knee) hurt in Wk14 Q1: not an ACL tear but could miss multiple weeks, possibly the rest of the regular season (Yahoo Dec 14): out.",
   "HOU": "Montgomery on IR. Wk14 split: Marks 13 / J. Jordan 12 carries (pbp Dec 14): committee (lead_back Marks removed).",
-  "SF": "McCaffrey 28 of 37 RB carries Wk12-13 (pbp); lead_back 0.70. Purdy played Wk13.",
+  "SF": "Mike Evans (Achilles) estimated DNP Mon Dec 14, uncertain for Thursday. McCaffrey lead back, 16 of 22 RB carries Wk14 (pbp).",
   "CIN": "Tee Higgins (hamstring) expected back vs KC (Yahoo/Forbes Dec 7). Perine/Chase Brown committee.",
-  "JAX": "Signed J.K. Dobbins (NFL.com Dec 7); Tuten (ankle) unclear. Committee.",
+  "JAX": "Lawrence in concussion protocol after the Wk14 MNF win (ESPN Dec 15); Quinn Ewers starts at HOU if he can't go. Tuten returned: 20 carries, Dobbins 9 (pbp). Parker Washington (shoulder) hoped back (Forbes Dec 15).",
   "ATL": "Penix (left shoulder) ruled out Wk14 at CLE; Andy Dalton starts (Stefanski via NFL.com Dec 7).",
-  "DET": "Gibbs (ankle) missed Wk14; Pacheco 15 / Vaki 7 carries (pbp). Gibbs had 21 and 17 of DET's RB carries Wk12-13: lead_back Gibbs 0.65 if he plays; his status waits for the Wk15 report.",
+  "DET": "Gibbs (ankle) sat out Wk14; Campbell: 'the goal is to get him ready for Minnesota' (Dec 13-14). Vaki (ribs) hurt; Pacheco 15 carries. lead_back Gibbs 0.65 if he plays.",
   "LV": "Mendoza pulled in the 4th quarter of the 41-18 loss, not injured (NBC Dec 13); starts Wk15.",
-  "CHI": "TE Colston Loveland (knee) likely out Wk14 (Yahoo Dec 7).",
-  "LA": "Corum lead back: 32 carries Wk12 and 19 Wk13 vs Kyren Williams 12 and 4 (pbp); Williams' turf toe limits his workload (McVay via Athlon Dec 8). lead_back Corum 0.70.",
-  "MIA": "Malik Willis (core) practice window opened; limited Wednesday; starter vs CHI 'to be determined' (Hafley via XFN/Yahoo Dec 7). McCord starts unless Willis is activated. WR Malik Washington torn ACL (IR).",
+  "CHI": "Swift (knee) missed Wk14; return in Wk15 believed likely (Yahoo Dec 13). Monangai 21 carries. TE Loveland (MCL) 2-4 weeks, Wk16 the better bet (Garafolo via Yahoo Dec 13): out.",
+  "LA": "Corum 11 / Kyren Williams 6 carries Wk14 (pbp); lead_back Corum 0.65. Davante Adams not close to a return (McVay via The Big Lead Dec 15).",
+  "MIA": "Willis (groin/core) still on IR; Hafley hopeful he has a shot vs GB (Dec 13). McCord starts unless activated. Wk14 carries: K. Allen 15 / Wright 9 with Gordon (ankle) out (pbp).",
   "NO": "Committee: Etienne 17 / Estime 19 carries Wk13 (pbp; Yahoo Dec 6).",
   "DAL": "Javonte Williams lead back (14 of 21 RB carries Wk13; 29 Wk12); Kendre Miller 7 (pbp).",
-  "PHI": "Milton benched for Tanner McKee late in the 27-0 loss to IND; Sirianni gave no starter for Wk15 vs SEA (Inquirer/Yahoo Dec 13): uncertain 50/50.",
-  "CLE": "Denzel Boston in concussion protocol after Wk14 (The Athletic via RotoWire Dec 13)."
+  "PHI": "Milton benched for McKee late in the 27-0 loss to IND; no starter named for SEA as of Dec 15: 50/50.",
+  "CLE": "Judkins (concussion) missed Wk14: R. Sanders 24 / Sampson 10 carries (pbp); his Wk15 status is open. WR Denzel Boston also in concussion protocol (Forbes Dec 15).",
+  "NE": "DeVito (ribs): Vrabel 'would imagine he'll be out there' (Dec 14); Behren Morton if not. Maye out Wk15. OT Caleb Lomu (knee) to miss time (Dec 14).",
+  "ARI": "QB undecided between Beck (back) and Slovis (LaFleur Dec 7-8). Love (ankle) expected back from IR after the bye, likely eased in; not yet activated. Allgeier 50 carries Wk12-13."
  },
  "back": [
   "Jalen Nailor",
@@ -123,20 +127,38 @@
    "backup": "Tanner McKee",
    "p": 0.5,
    "note": "Milton benched for McKee late in 27-0 loss; Sirianni: back to the drawing board, no starter named (Inquirer Dec 13)"
+  },
+  "JAX": {
+   "starter": "Trevor Lawrence",
+   "backup": "Quinn Ewers",
+   "p": 0.5,
+   "note": "Concussion protocol after MNF win (ESPN Dec 15); status for Sunday at HOU in doubt; Ewers likely if out. 50% is a placeholder, not a report"
+  },
+  "NE": {
+   "starter": "Tommy DeVito",
+   "backup": "Behren Morton",
+   "p": 0.75,
+   "note": "Ribs; Vrabel 'I would imagine he'll be out there' (Dec 14); Monday game at KC. Morton if not"
+  },
+  "ARI": {
+   "starter": "Carson Beck",
+   "backup": "Kedon Slovis",
+   "p": 0.5,
+   "note": "LaFleur undecided (Dec 7-8): Beck (back) starts when healthy but a second Slovis start not ruled out; Beck expected healthy after bye (FantasyPros Dec 7)"
   }
  },
  "lead_back": {
   "DEN": [
    "Jonah Coleman",
-   0.6
+   0.7
   ],
   "SF": [
    "Christian McCaffrey",
    0.7
   ],
   "NYJ": [
-   "Breece Hall",
-   0.5
+   "Braelon Allen",
+   0.55
   ],
   "KC": [
    "Kenneth Walker III",
@@ -160,7 +182,7 @@
   ],
   "LA": [
    "Blake Corum",
-   0.7
+   0.65
   ],
   "DAL": [
    "Javonte Williams",
@@ -169,15 +191,21 @@
   "DET": [
    "Jahmyr Gibbs",
    0.65
+  ],
+  "JAX": [
+   "Bhayshul Tuten",
+   0.6
   ]
  },
  "committee": [
   "CIN",
-  "JAX",
   "NO",
   "NYG",
   "CHI",
-  "HOU"
+  "HOU",
+  "ARI",
+  "CLE",
+  "MIA"
  ],
  "news_q": {}
 }

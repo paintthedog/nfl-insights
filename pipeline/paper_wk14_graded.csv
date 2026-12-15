@@ -50,8 +50,8 @@ week,type,game_id,subject,market,side,line,price,model_p,legs,placed_at,market_s
 14,Control: random,2026_14_IND_PHI,IND@PHI,game_total,Under,42.5,1.926,0.53,,2026-12-13T14:12Z,nflverse,win,27.0,,0.9259999999999999,,1.0
 14,Control: random,2026_14_NYG_SEA,NYG@SEA,game_total,Under,39.5,1.962,0.3619,,2026-12-13T14:12Z,nflverse,loss,48.0,,-1.0,,0.0
 14,Control: random,2026_14_LA_SF,LA@SF,game_total,Under,46.5,1.885,0.3396,,2026-12-13T14:12Z,nflverse,win,39.0,,0.885,,0.0
-14,"Moneyline, model differs 4+ pts",2026_14_PIT_JAX,JAX,ml,ML,,1.35,0.774,,2026-12-14T14:28Z,nflverse,pending,,,0.0,,
-14,"Game totals, model differs 3+ pts",2026_14_PIT_JAX,PIT@JAX,game_total,Over,37.5,1.935,0.6067,,2026-12-14T14:28Z,nflverse,pending,,,0.0,,
-14,Trend unders: wind 10–19 mph,2026_14_PIT_JAX,PIT@JAX,game_total,Under,37.5,1.885,0.579,,2026-12-14T14:28Z,nflverse,pending,,,0.0,,
-14,Trend unders: prime time,2026_14_PIT_JAX,PIT@JAX,game_total,Under,37.5,1.885,0.563,,2026-12-14T14:28Z,nflverse,pending,,,0.0,,
-14,Control: random,2026_14_PIT_JAX,PIT@JAX,game_total,Under,37.5,1.885,0.3933,,2026-12-14T14:28Z,nflverse,pending,,,0.0,,
+14,"Moneyline, model differs 4+ pts",2026_14_PIT_JAX,JAX,ml,ML,,1.35,0.774,,2026-12-14T14:28Z,nflverse,win,18.0,,0.3500000000000001,-0.0292,
+14,"Game totals, model differs 3+ pts",2026_14_PIT_JAX,PIT@JAX,game_total,Over,37.5,1.935,0.6067,,2026-12-14T14:28Z,nflverse,loss,36.0,,-1.0,,0.0
+14,Trend unders: wind 10–19 mph,2026_14_PIT_JAX,PIT@JAX,game_total,Under,37.5,1.885,0.579,,2026-12-14T14:28Z,nflverse,win,36.0,,0.885,,0.0
+14,Trend unders: prime time,2026_14_PIT_JAX,PIT@JAX,game_total,Under,37.5,1.885,0.563,,2026-12-14T14:28Z,nflverse,win,36.0,,0.885,,0.0
+14,Control: random,2026_14_PIT_JAX,PIT@JAX,game_total,Under,37.5,1.885,0.3933,,2026-12-14T14:28Z,nflverse,win,36.0,,0.885,,0.0
