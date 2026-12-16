@@ -1,10 +1,8 @@
 {
- "asof": "2026-12-15T09:25 ET",
+ "asof": "2026-12-16T09:26 ET",
  "source": "Seeded 2026-12-09 from week 14 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 15 reports.",
  "out": [
-  "Carter Runyon",
   "Jalen Hurts",
-  "Tank Bigsby",
   "Davante Adams",
   "Terry McLaurin",
   "Elijah Arroyo",
@@ -17,16 +15,13 @@
   "TreVeyon Henderson",
   "Jeremy McNichols",
   "A.J. Brown",
-  "Garrett Wilson",
   "Christian Kirk",
-  "Rashid Shaheed",
   "Terrance Ferguson",
   "Josh Whyle",
   "Gardner Minshew",
   "Malik Willis",
   "Puka Nacua",
   "Michael Wilson",
-  "Jake Ferguson",
   "Tyler Goodson",
   "Drake Maye",
   "Dontayvion Wicks",
@@ -34,14 +29,34 @@
   "Deshaun Watson",
   "Kimani Vidal",
   "Malik Washington",
-  "Dallas Goedert",
   "Jadarian Price",
   "David Montgomery",
   "Tucker Kraft",
-  "Colston Loveland"
+  "Colston Loveland",
+  "Bucky Irving",
+  "Dyami Brown"
  ],
  "p_play": {
-  "Jeremiyah Love": 0.75
+  "Jeremiyah Love": 0.75,
+  "Rashid Shaheed": 0.5,
+  "Jake Ferguson": 0.55,
+  "Dallas Goedert": 0.5,
+  "Quinshon Judkins": 0.5,
+  "Denzel Boston": 0.5,
+  "Antonio Williams": 0.5,
+  "Darnell Mooney": 0.5,
+  "Kayshon Boutte": 0.4,
+  "Darren Waller": 0.5,
+  "Rashod Bateman": 0.6,
+  "Devontez Walker": 0.5,
+  "Beaux Collins": 0.5,
+  "Ollie Gordon II": 0.5,
+  "Sione Vaki": 0.4,
+  "Darius Cooper": 0.3,
+  "Jack Bech": 0.5,
+  "Jawhar Jordan": 0.8,
+  "Kendre Miller": 0.65,
+  "Mike Evans": 0.8
  },
  "qb_start": {
   "PHI": "Joe Milton III",
@@ -66,37 +81,38 @@
   "Trevor Penning",
   "Walker Little",
   "Penei Sewell",
-  "Caleb Lomu"
+  "Caleb Lomu",
+  "Aireontae Ersery"
  ],
  "team_notes": {
-  "KC": "Mahomes (hamstring) expects to play Monday vs NE (The Big Lead Dec 15); Fields next up. Walker lead back: 19 of 20 RB carries Wk14 (pbp).",
+  "KC": "Mahomes (hamstring) expected to play Monday (RotoWire Dec 15). Walker lead back: 19 of 20 RB carries Wk14 (pbp).",
   "DEN": "Coleman lead back: 14 of 16 RB carries Wk14, 18 Wk13 (pbp); Harvey 2 in Wk14.",
-  "NYJ": "Allen 29 / Hall 22 carries over Wk12 and Wk14 (pbp): lead_back Allen 0.55.",
+  "NYJ": "Allen 29 / Hall 22 carries over Wk12 and Wk14 (pbp): lead_back Allen 0.55. Garrett Wilson healthy: 8 targets Wk14.",
   "NYG": "Tracy (hamstring) set to return from IR Wk14 (Harbaugh via Draft Sharks Dec 11). Skattebo (calf) played through two limited practices for Wk14.",
-  "SEA": "Darnold (quad) expected back from the bye as the starter vs SF (RotoBaller Nov 20; Seahawks 'optimistic' per FOX 13; Yahoo Nov 23 'a shot to get back'). Lock starts if not. Charbonnet lead back (36 of 68 carries Wk9-10). Charbonnet hurt his shoulder Wk12 but returned (Yahoo Nov 29; 15 carries).",
+  "SEA": "Charbonnet lead back (18 of 28 RB carries Wk14, pbp); rest day Tue. Shaheed (ankle) and G Quenton Nelson (knee) did not practice Tue (Seahawks.com Dec 15).",
   "LAC": "Hampton lead back (16 carries Wk13 and Wk14, pbp); Vidal (knee) DNP Dec 14, Tre Harris (back) limited. Herbert healthy.",
   "WAS": "Daniels started Wk14 (9 carries). Croskey-Merritt 17 of 27 RB carries Wk14 (pbp). Dyami Brown (knee) left Wk14, no timeline.",
-  "GB": "Josh Jacobs (finger) back at practice (limited Wed Dec 2, NBC); lead_back Jacobs 0.55 carried from Wk13 news. Tucker Kraft (knee) hurt in Wk14 Q1: not an ACL tear but could miss multiple weeks, possibly the rest of the regular season (Yahoo Dec 14): out.",
-  "HOU": "Montgomery on IR. Wk14 split: Marks 13 / J. Jordan 12 carries (pbp Dec 14): committee (lead_back Marks removed).",
-  "SF": "Mike Evans (Achilles) estimated DNP Mon Dec 14, uncertain for Thursday. McCaffrey lead back, 16 of 22 RB carries Wk14 (pbp).",
+  "GB": "Tucker Kraft (MCL) done for the year; Jonnu Smith the lead TE (RotoWire Dec 15). Jacobs 19 carries Wk14 (pbp).",
+  "HOU": "Marks 13 / J. Jordan 12 carries Wk14 (pbp): committee. Jordan is back on the practice squad and needs another call-up (80% is a judgment). T Fisher to IR; T Ersery (groin) could miss two weeks (DK Network Dec 15).",
+  "SF": "Evans (Achilles) limited Tue after a Monday DNP and should play; Deebo (shoulder) limited (RotoWire Dec 15). McCaffrey 16 of 22 RB carries Wk14 (pbp).",
   "CIN": "Tee Higgins (hamstring) expected back vs KC (Yahoo/Forbes Dec 7). Perine/Chase Brown committee.",
-  "JAX": "Lawrence in concussion protocol after the Wk14 MNF win (ESPN Dec 15); Quinn Ewers starts at HOU if he can't go. Tuten returned: 20 carries, Dobbins 9 (pbp). Parker Washington (shoulder) hoped back (Forbes Dec 15).",
+  "JAX": "Lawrence in concussion protocol; Coen: 'tight' for Sunday (NBC Dec 15). Ewers starts if he isn't cleared. Tuten 20 / Dobbins 9 carries Wk14 (pbp). Parker Washington (shoulder) looks ready to return.",
   "ATL": "Penix (left shoulder) ruled out Wk14 at CLE; Andy Dalton starts (Stefanski via NFL.com Dec 7).",
-  "DET": "Gibbs (ankle) sat out Wk14; Campbell: 'the goal is to get him ready for Minnesota' (Dec 13-14). Vaki (ribs) hurt; Pacheco 15 carries. lead_back Gibbs 0.65 if he plays.",
+  "DET": "Gibbs (ankle) sat out Wk14; Campbell hopeful he plays vs MIN (Yahoo Dec 15). Vaki in concussion protocol; Pacheco next up.",
   "LV": "Mendoza pulled in the 4th quarter of the 41-18 loss, not injured (NBC Dec 13); starts Wk15.",
-  "CHI": "Swift (knee) missed Wk14; return in Wk15 believed likely (Yahoo Dec 13). Monangai 21 carries. TE Loveland (MCL) 2-4 weeks, Wk16 the better bet (Garafolo via Yahoo Dec 13): out.",
+  "CHI": "Swift (knee) full practice Tue after missing Wk14; Monangai had 21 carries without him. Loveland (MCL) not practicing; out for BUF.",
   "LA": "Corum 11 / Kyren Williams 6 carries Wk14 (pbp); lead_back Corum 0.65. Davante Adams not close to a return (McVay via The Big Lead Dec 15).",
-  "MIA": "Willis (groin/core) still on IR; Hafley hopeful he has a shot vs GB (Dec 13). McCord starts unless activated. Wk14 carries: K. Allen 15 / Wright 9 with Gordon (ankle) out (pbp).",
+  "MIA": "Willis (groin/core) to be evaluated this week (Hafley Dec 14); McCord starts unless he's activated. K. Allen 15 / Wright 9 carries Wk14 with Gordon (ankle) out (pbp).",
   "NO": "Committee: Etienne 17 / Estime 19 carries Wk13 (pbp; Yahoo Dec 6).",
-  "DAL": "Javonte Williams lead back (14 of 21 RB carries Wk13; 29 Wk12); Kendre Miller 7 (pbp).",
-  "PHI": "Milton benched for McKee late in the 27-0 loss to IND; no starter named for SEA as of Dec 15: 50/50.",
-  "CLE": "Judkins (concussion) missed Wk14: R. Sanders 24 / Sampson 10 carries (pbp); his Wk15 status is open. WR Denzel Boston also in concussion protocol (Forbes Dec 15).",
+  "DAL": "Lamb and J. Williams (ankles) expected to play (RotoWire Dec 15). TE Ferguson (knee) did light work Monday. Turpin (toe) worked off to the side.",
+  "PHI": "Milton stays the starter vs SEA (Sirianni via Yahoo Dec 15). Goedert (shoulder) limited Tue, his first practice in weeks. Bigsby back from IR: 2 carries Wk14.",
+  "CLE": "Judkins still in concussion protocol (Monken Dec 14): R. Sanders 24 / Sampson 10 carries Wk14 (pbp). WR Denzel Boston also in protocol.",
   "NE": "DeVito (ribs): Vrabel 'would imagine he'll be out there' (Dec 14); Behren Morton if not. Maye out Wk15. OT Caleb Lomu (knee) to miss time (Dec 14).",
-  "ARI": "QB undecided between Beck (back) and Slovis (LaFleur Dec 7-8). Love (ankle) expected back from IR after the bye, likely eased in; not yet activated. Allgeier 50 carries Wk12-13."
+  "ARI": "No starter named: Beck (back) is QB1 on the Dec 15 depth chart, Slovis the alternative. Love (ankle) likely activated from IR this week (Arizona Sports Dec 15).",
+  "TB": "Bucky Irving not expected to play vs NO (James Palmer via NBC Dec 15). Sean Tucker next up; Josh Williams the only other active back; Gainwell on IR until Wk17 at the earliest."
  },
  "back": [
   "Jalen Nailor",
-  "Lane Johnson",
   "Quentin Johnston",
   "Tanor Bortolini",
   "Tank Dell",
@@ -119,20 +135,15 @@
   "Jacory Croskey-Merritt",
   "Brock Bowers",
   "Tee Higgins",
-  "Tyrone Tracy Jr."
+  "Tyrone Tracy Jr.",
+  "Garrett Wilson"
  ],
  "qb_uncertain": {
-  "PHI": {
-   "starter": "Joe Milton III",
-   "backup": "Tanner McKee",
-   "p": 0.5,
-   "note": "Milton benched for McKee late in 27-0 loss; Sirianni: back to the drawing board, no starter named (Inquirer Dec 13)"
-  },
   "JAX": {
    "starter": "Trevor Lawrence",
    "backup": "Quinn Ewers",
-   "p": 0.5,
-   "note": "Concussion protocol after MNF win (ESPN Dec 15); status for Sunday at HOU in doubt; Ewers likely if out. 50% is a placeholder, not a report"
+   "p": 0.3,
+   "note": "Concussion protocol; Coen called it 'tight' for Sunday at HOU (NBC/PFT Dec 15). Ewers starts if he is not cleared. 30% is a judgment from that quote"
   },
   "NE": {
    "starter": "Tommy DeVito",
@@ -144,7 +155,7 @@
    "starter": "Carson Beck",
    "backup": "Kedon Slovis",
    "p": 0.5,
-   "note": "LaFleur undecided (Dec 7-8): Beck (back) starts when healthy but a second Slovis start not ruled out; Beck expected healthy after bye (FantasyPros Dec 7)"
+   "note": "Beck (back) QB1 on the Dec 15 depth chart but LaFleur has not named a starter (Arizona Sports Dec 15); CBS lists Slovis (Dec 16)"
   }
  },
  "lead_back": {
@@ -195,6 +206,10 @@
   "JAX": [
    "Bhayshul Tuten",
    0.6
+  ],
+  "TB": [
+   "Sean Tucker",
+   0.65
   ]
  },
  "committee": [
@@ -207,5 +222,26 @@
   "CLE",
   "MIA"
  ],
- "news_q": {}
+ "news_q": {
+  "Deebo Samuel Sr.": [
+   "expected",
+   "2026-12-15",
+   "limited Mon-Tue; expected to play (RotoWire Dec 15)"
+  ],
+  "Jahmyr Gibbs": [
+   "expected",
+   "2026-12-15",
+   "Campbell hopeful for Vikings (Yahoo Dec 15; RotoWire Dec 15)"
+  ],
+  "Chris Godwin Jr.": [
+   "expected",
+   "2026-12-14",
+   "expected back barring setbacks (Buccaneers.com via RotoWire Dec 14)"
+  ],
+  "Parker Washington": [
+   "expected",
+   "2026-12-15",
+   "limited last week; appears ready to return (Yahoo Dec 15)"
+  ]
+ }
 }

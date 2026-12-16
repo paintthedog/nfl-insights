@@ -72,6 +72,19 @@ try:
     for nm in prev.get("ol_out", []):
         if nm not in ov.get("ol_out", []) and nm not in ov.get("back", []): flag("CARRYOVER", f"OL {nm} was out last week, not listed this week — confirm")
 except FileNotFoundError: pass
+# 4d. (Dec 16, Garrett Wilson) a player still listed `out` who has taken an offensive snap since the entry was dated: the entry is
+#     stale and silently removes him from the projections (Wilson, Shaheed: Weeks 11-15). Remove him, or list him under "confirmed".
+try:
+    _od = json.load(open(f"news_dates_wk{W}.json")) if os.path.exists(f"news_dates_wk{W}.json") else {}
+    _sn = pd.read_parquet("data/snaps.parquet"); _sn = _sn[(_sn.season == 2026) & (_sn.offense_snaps > 0)]
+    _sn = _sn.assign(d=_sn.game_id.map(s.set_index("game_id").gameday))
+    for nm in ov.get("out", []):
+        _when = _od.get(f"out|{nm}")
+        if not _when: continue
+        for pid in rw[rw.n == norm(nm)].gsis_id:
+            x = _sn[(_sn.gsis_id == pid) & (_sn.d > _when)]
+            if len(x): flag("OUT-PLAYED", f"{nm} is listed out (since {_when}) but has played since: week(s) {', '.join(str(int(w)) for w in sorted(x.week.unique()))} - remove him from out, or confirm a newer injury")
+except Exception as e: flag("OUT-PLAYED", f"out-but-played check skipped: {e}")
 # 4a. (Nov 8, McCaffrey) a returning lead back needs lead_back: otherwise the share-out splits carries with his fill-in.
 #     Returning = led his team in carries over his last 3 games played, missed the team's latest game, projected to play now.
 try:
