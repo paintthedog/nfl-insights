@@ -64,6 +64,15 @@ def run(W):
         if n in ov.get("out", []): ov["p_play"].pop(n); changed.append(f"p_play {n}: also listed out, out wins")
     for n in list(ov.get("back", [])):
         if n in ov.get("out", []): ov["back"].remove(n); changed.append(f"back {n}: also listed out, out wins")
+    # Dec 17 (Tre Harris): an old "back" entry reset a player to 100% although this week's final report has him Questionable/Doubtful/Out.
+    # Official status wins, unless the roster file still has him on IR/PUP (then "back" is what activates him).
+    try:
+        _r = pd.read_parquet("data/rosters_2026.parquet"); _r = _r.sort_values("week").drop_duplicates("full_name", keep="last")
+        _act = set(_r[_r.status.isin(["ACT", "INA"])].full_name)
+    except Exception:
+        _act = set()
+    for n in list(ov.get("back", [])):
+        if n in official and n in _act: ov["back"].remove(n); changed.append(f"back {n}: official report says {official[n]}, feed decides")
     # 2. per-entry dates. "confirmed": [names or team codes] re-verified today -> their entries are re-dated, list emptied
     live = set(entries(ov))
     dates = {k: v for k, v in dates.items() if k in live}
