@@ -2529,17 +2529,39 @@
    "gap": -0.9,
    "move": -5.0,
    "result": "no gap"
+  },
+  {
+   "week": 15,
+   "game_id": "2026_15_SF_LAC",
+   "market": "spread",
+   "model": -14.6,
+   "line_then": -13.5,
+   "close": -10.5,
+   "gap": -1.1,
+   "move": 3.0,
+   "result": "away"
+  },
+  {
+   "week": 15,
+   "game_id": "2026_15_SF_LAC",
+   "market": "total",
+   "model": 49.6,
+   "line_then": 46.5,
+   "close": 50.5,
+   "gap": 3.1,
+   "move": 4.0,
+   "result": "toward"
   }
  ],
  "spread": {
-  "n": 89,
+  "n": 90,
   "toward": 27,
-  "away": 38,
+  "away": 39,
   "still": 24
  },
  "total": {
-  "n": 75,
-  "toward": 28,
+  "n": 76,
+  "toward": 29,
   "away": 26,
   "still": 21
  }

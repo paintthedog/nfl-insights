@@ -227,6 +227,7 @@ _ros_full = pd.read_parquet(f"data/rosters_{SEASON}.parquet")
 _ros_full = _ros_full[_ros_full.week <= WEEK].sort_values("week").drop_duplicates("gsis_id", keep="last")
 _rb_cand = _ros_full[(_ros_full.status == "ACT") & (_ros_full.position == "RB")]
 seeded_notes = {}
+lead_notes = {}     # Dec 18: kept apart from seeded_notes. Sharing it marked news lead backs as "seeded", and proj_project then wiped their target history
 _add = []
 for _tm in pred.posteam.unique():
     _rbs = _dp[(_dp.posteam == _tm) & _dp.pos.isin(["RB", "FB"]) & _dp.pr_car_sh.notna()]
@@ -299,7 +300,7 @@ try:
             if _rest > 0: d.loc[_m, _k] = d.loc[_m, _k].fillna(0) * (_tot * (1 - _sh) / _rest)
         for _a, _b in [("l_car_sh", "pr_car_sh"), ("l_i10_sh", "pr_i10_sh"), ("l_i5_sh", "pr_i5_sh"), ("l_rtd_sh", "rtd_sh_s")]:
             d.loc[_m | _me, _a] = np.log(d.loc[_m | _me, _b].fillna(0) + T.EPS)
-        seeded_notes[_pid] = f"lead back · {_sh:.0%} of the backfield per the news"
+        lead_notes[_pid] = f"lead back · {_sh:.0%} of the backfield per the news"
         print("lead_back:", _tm, _lbn, f"{_sh:.0%}")
 except NameError:
     pass
@@ -335,7 +336,7 @@ f["name"] = f.pid.map(pos.display_name)
 f["fair_odds"] = T.american(f.p_td)
 f["flag"] = np.where(f.p_play < 1, f.pid.map(q_lbl).fillna("Q") + " · " + (f.p_play * 100).round().astype(int).astype(str) + "% to play · numbers assume he plays",
               np.where(f.name.isin(QUESTIONABLE), "questionable", np.where(f.missed >= 2, "back after " + f.missed.astype(int).astype(str) + " missed", "")))
-for _pid, _note in seeded_notes.items(): f.loc[f.pid == _pid, "flag"] = _note
+for _pid, _note in {**seeded_notes, **lead_notes}.items(): f.loc[f.pid == _pid, "flag"] = _note
 f["seeded"] = f.pid.isin(seeded_notes).astype(int)
 opp = ctx.set_index(["game_id", "team"]).opp
 f["opp"] = [opp.get((g, t)) for g, t in zip(f.game_id, f.posteam)]
