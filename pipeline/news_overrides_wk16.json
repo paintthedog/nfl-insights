@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-18T09:15 ET",
+ "asof": "2026-12-19T09:10 ET",
  "source": "Seeded 2026-12-16 from week 15 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 16 reports.",
  "out": [
   "Jalen Hurts",
@@ -33,7 +33,7 @@
   "Dare Ogunbowale"
  ],
  "p_play": {
-  "Colston Loveland": 0.5,
+  "Colston Loveland": 0.1,
   "Dallas Goedert": 0.6,
   "Jake Ferguson": 0.75,
   "Jawhar Jordan": 0.8,
@@ -41,8 +41,8 @@
   "Brian Robinson": 0.7,
   "Malik Willis": 0.5,
   "TreVeyon Henderson": 0.65,
-  "Mike Evans": 0.15,
-  "Deebo Samuel Sr.": 0.4,
+  "Mike Evans": 0.5,
+  "Deebo Samuel Sr.": 0.65,
   "Zach Charbonnet": 0.9,
   "Tre Harris": 0.6,
   "Darren Waller": 0.5,
@@ -54,7 +54,8 @@
   "Sione Vaki": 0.6,
   "Emari Demercado": 0.35,
   "Dyami Brown": 0.1,
-  "KaVontae Turpin": 0.3
+  "KaVontae Turpin": 0.3,
+  "Jeremiyah Love": 0.8
  },
  "qb_start": {
   "PHI": "Joe Milton III",
@@ -80,40 +81,43 @@
   "Walker Little",
   "Penei Sewell",
   "Caleb Lomu",
-  "Aireontae Ersery",
-  "Bryan Hudson"
+  "Bryan Hudson",
+  "Blake Miller",
+  "Ed Ingram",
+  "Francis Mauigoa"
  ],
  "team_notes": {
-  "KC": "Mahomes (hamstring) practiced in full Thu and is expected to play Monday (NFL.com / Yahoo Dec 17). Walker lead back: 19 of 20 RB carries Wk14 (pbp).",
+  "KC": "Mahomes, Rice and Downs full Friday (Yahoo Dec 18). RB Ott ill, missed Friday.",
   "SEA": "Charbonnet (knee) questionable but Macdonald expects him to play (NBC Dec 17); 18 of 28 RB carries Wk14 (pbp). G Nelson (knee) limited Wed.",
   "LAC": "Lost 31-21 to SF on Thursday. Hampton 12 of 13 RB carries (pbp); Tre Harris (back) did not play.",
-  "WAS": "Aiyuk (practice squad) unlikely to debut: 'I don't think this week's gonna happen' (GM Peters Dec 18). Antonio Williams (knee) sat Thu as a planned rest day; Dyami Brown (knee) DNP; Rachaad White back in full (NFL.com Dec 17).",
-  "GB": "Jacobs missed Thu with an illness on top of finger/quad; tentatively expected to play (NBC Dec 17). Kaleb Johnson next up.",
-  "HOU": "Marks and J. Jordan 41 snaps each Wk14 (NBC). Demercado: 1 snap total over Wks 12-14. Jordan still needs a call-up (80% is a judgment). G Ingram DNP Thu.",
-  "SF": "Beat LAC 31-21. Evans left with an injury to his other Achilles ('a couple-of-weeks situation', Amazon's Palmer) and Deebo re-aggravated his shoulder (49ers Webzone Dec 18). McCaffrey 15 carries, Black 9. Kansas City on Dec 27 is in doubt for both.",
-  "JAX": "Lawrence (concussion) DNP Wed and Thu, still in protocol; Ewers trending toward the start (Yahoo Dec 17). Parker Washington full Thu and slated to play. Tuten (ankle) limited, reps managed.",
-  "ATL": "Dalton starts. Brian Robinson (hamstring) limited Wed and Thu in his IR return window; Pitts (foot) limited (NFL.com Dec 17).",
-  "DET": "Gibbs (ankle) limited Wed-Thu, '90-95 percent', set to return Sunday (Yahoo Dec 18). Pacheco (ankle) limited Thu; Vaki still in concussion protocol. T Blake Miller DNP.",
-  "CHI": "Swift (knee) full all week, no designation for Saturday. Loveland (MCL) and T Trapilo out (NFL.com Dec 17).",
-  "MIA": "No QB decision: Willis (groin, IR) limited five straight practices and splitting reps with McCord; Hafley speaks Friday (Yahoo Dec 17). Gordon (ankle) back, limited.",
+  "WAS": "Antonio Williams (knee) full Friday, questionable. Dyami Brown out; Aiyuk will not debut (Quinn Dec 18). Quinn optimistic on G Cosmi.",
+  "GB": "Jacobs back at practice Friday with no game status (NFL.com Dec 18). WR Skyy Moore and G Banks questionable.",
+  "HOU": "Marks and J. Jordan split snaps evenly Wk14; Jordan needs another call-up (75% is a judgment). Ogunbowale swapped for rookie Pitsenberger (Yahoo Dec 16). G Ingram and TE Klein out.",
+  "SF": "Evans: Achilles tendonitis, 'same as how it's been'; Deebo: nothing new structurally in the shoulder; both re-evaluated through the week (Shanahan Dec 18). K. Allen would gain if either sits.",
+  "JAX": "Ewers starts; Lawrence (concussion) ruled out (Yahoo Dec 18). Parker Washington off the injury report.",
+  "ATL": "Dalton starts. Brian Robinson (hamstring, IR) questionable: Stefanski will decide over the weekend (Athlon Dec 18). Pitts cleared.",
+  "DET": "Gibbs is good to go (Campbell Dec 18). Pacheco (ankle) and Vaki (concussion) out; tackles Sewell, Blake Miller, Cochran and Manu all out.",
+  "CHI": "Swift back with no status. Loveland and T Trapilo out; Loveland unlikely to return this season (Yahoo Dec 17).",
+  "MIA": "No QB named: Willis (groin, IR) questionable, must be activated by 4 pm ET Saturday. Gordon (ankle) expects to play; Hafley says 'we'll see' (NBC Dec 18).",
   "NO": "Barion Brown (knee) out, week to week (Underhill via FantasyPros Dec 15). Rattler starts.",
-  "DAL": "TE Ferguson (knee) limited Wed and Thu after missing four games. Turpin (toe) DNP both days (Dallas Sports Journal Dec 17).",
+  "DAL": "TE Ferguson (knee/ankle) questionable after three limited practices, snaps could be managed; out since Week 9 (NBC Dec 18). Turpin (toe) questionable.",
   "PHI": "Milton starts Saturday. Goedert (shoulder) and Darius Cooper (knee) ruled out (NFL.com Dec 17).",
-  "CLE": "Judkins and Boston (concussions) DNP Wed and Thu, unlikely to play (Sporting News Dec 17). R. Sanders 24 / Sampson 10 carries Wk14 (pbp).",
-  "NE": "DeVito (ribs) limited, expected to start Monday (Vrabel Dec 17). Henderson limited Thu in his IR return window; could be activated, no decision.",
-  "ARI": "Slovis starts vs NYJ, Beck (back) the backup. Love (ankle) expected off IR; Arizona Sports guesses a 60-40 split with Allgeier (Dec 17).",
-  "TB": "Irving out vs NO; Tucker starts with a hot-hand plan that includes Josh Williams (OC Robinson via Heavy Dec 18). Godwin DNP Thu (shoulder/rest) after a full Wed.",
+  "CLE": "Judkins out again. Monken 'feels good' about Boston, who must clear the last concussion step Saturday (Petrak Dec 18). R. Sanders leads with Sampson behind him.",
+  "NE": "DeVito (ribs/chest) limited Thu-Fri and expects to start Monday. Henderson limited Friday, still on IR. Stevenson (knee) limited. Game statuses come out today.",
+  "ARI": "Slovis starts. Love (ankle) questionable and still on IR: LaFleur 'we'll see how today goes' and a committee even if he plays (NBC Dec 18). Must be activated Saturday.",
+  "TB": "Irving (ankle/personal) out; Tucker starts. Godwin full, no status. T Skule out (NFL.com Dec 18).",
   "TEN": "Pollard (ankle) practiced in full Thu (NFL.com Dec 17). Spears on IR.",
-  "IND": "McGowan (hamstring) and Dulin (toe) practiced in full Thu (NFL.com Dec 17). Taylor carries the load.",
-  "MIN": "Hockenson (chest) returned to a limited practice Thu; Jefferson's limited tag is rest (NFL.com Dec 17).",
-  "CIN": "Burrow (ribs) added to the report Thu, limited; 'initial indications suggest that he is fine' (ESPN's Baby Dec 17). Perine (hip) limited.",
-  "CAR": "Waller (knee) unlikely to play (Athletic via CBS Dec 17). Young (foot) full Thu.",
-  "NYG": "C Bryan Hudson (ankle) to IR (NFL.com Dec 17). Mooney (knee) DNP Wed and Thu. Tracy back from IR; Skattebo active.",
-  "LV": "Mendoza starts. Bowers (ankle) limited both days, expected barring setbacks; Bech (concussion) back to limited Thu (NBC Dec 17).",
+  "IND": "McGowan and Dulin cleared. TEs Ogletree and Mallory out (NFL.com Dec 18).",
+  "MIN": "Hockenson (chest/illness) questionable; 'better and better' (O'Connell Dec 18).",
+  "CIN": "Burrow (ribs) will play (Taylor Dec 18). Perine (hip) questionable and missed Friday's practice.",
+  "CAR": "TE Waller doubtful, Franks out. T Ekwonu and G Lewis questionable (NFL.com Dec 18).",
+  "NYG": "WR Mooney and T Mauigoa out; C Hudson on IR (NFL.com Dec 18). McCarthy starts.",
+  "LV": "Bowers no game status. Bech (concussion/neck) questionable and listed DNP on the last report (NFL.com Dec 18).",
   "DEN": "Coleman lead back: 14 of 16 RB carries Wk14, 18 Wk13 (pbp); Harvey 2 in Wk14.",
   "NYJ": "Allen 29 / Hall 22 carries over Wk12 and Wk14 (pbp): lead_back Allen 0.55. Garrett Wilson healthy: 8 targets Wk14.",
   "LA": "Corum 11 / Kyren Williams 6 carries Wk14 (pbp); lead_back Corum 0.65. Davante Adams not close to a return (McVay via The Big Lead Dec 15).",
-  "PIT": "Rudolph stays the starter (McCarthy via Yahoo Dec 15)."
+  "PIT": "Rudolph stays the starter (McCarthy via Yahoo Dec 15).",
+  "BAL": "WR Devontez Walker out (NFL.com Dec 18). Brissett starts."
  },
  "back": [
   "Quentin Johnston",
@@ -142,7 +146,7 @@
    "starter": "Trevor Lawrence",
    "backup": "Quinn Ewers",
    "p": 0.7,
-   "note": "Concussion protocol, DNP through Dec 17; Week 16 status unknown. 70% is a placeholder"
+   "note": "Concussion; out Week 15 (Dec 18), could return Week 16. 70% is a placeholder"
   },
   "NE": {
    "starter": "Tommy DeVito",
@@ -154,13 +158,13 @@
    "starter": "Kyle McCord",
    "backup": "Malik Willis",
    "p": 0.5,
-   "note": "Willis must be activated by next week or stay on IR (Yahoo Dec 16). 50% is a placeholder"
+   "note": "Willis questionable for Week 15 (Dec 18). 50% is a placeholder"
   },
   "ARI": {
    "starter": "Kedon Slovis",
    "backup": "Carson Beck",
    "p": 0.5,
-   "note": "LaFleur: Slovis 'this week' only (Dec 16); Arizona Sports expects Beck back if ARI loses to NYJ (Dec 17). 50% is a judgment"
+   "note": "LaFleur re-evaluates next week (azcardinals.com Dec 18). 50% is a judgment"
   }
  },
  "lead_back": {

@@ -56,8 +56,15 @@ def run(W):
     except Exception:
         iw = pd.DataFrame(columns=["full_name", "team", "report_status"])
     official = {r.full_name: r.report_status for r in iw.itertuples()}
+    # Dec 19 (Love, Brian Robinson): a Questionable player still on IR is only in the pool because of his hand chance, so dropping it
+    # deleted him from the projections. Keep the hand chance until the roster file activates him.
+    try:
+        _r0 = pd.read_parquet("data/rosters_2026.parquet"); _r0 = _r0.sort_values("week").drop_duplicates("full_name", keep="last")
+        _ir = set(_r0[_r0.status == "RES"].full_name)
+    except Exception:
+        _ir = set()
     for n in list((ov.get("p_play") or {})):
-        if n in official:
+        if n in official and not (n in _ir and official[n] == "Questionable"):
             ov["p_play"].pop(n); changed.append(f"p_play {n}: official report says {official[n]}, feed decides")
     # 4. contradictions (p_play 1.0 is NOT a no-op: it clears a practice-report discount, so it stays)
     for n, p in list((ov.get("p_play") or {}).items()):
