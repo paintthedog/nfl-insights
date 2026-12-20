@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-19T19:00 ET",
+ "asof": "2026-12-20T09:15 ET",
  "source": "Seeded 2026-12-09 from week 14 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 15 reports.",
  "out": [
   "Jalen Hurts",
@@ -101,28 +101,28 @@
  ],
  "team_notes": {
   "KC": "Mahomes, Rice and Downs full Friday (Yahoo Dec 18). RB Ott ill, missed Friday.",
-  "SEA": "Charbonnet (knee) questionable but 'should be ready to go' (Macdonald Dec 17); RT Lucas back.",
+  "SEA": "Beat PHI 25-17. Charbonnet (15 carries) left in the 4th with a concussion; Emanuel Wilson took over (Seahawks.com Dec 19).",
   "LAC": "Lost 31-21 to SF on Thursday. Hampton 12 of 13 RB carries (pbp); Tre Harris (back) did not play.",
-  "WAS": "Dyami Brown to IR; Jaden Bradley signed. Antonio Williams (knee) questionable but expects to play (Yahoo Dec 18-19).",
+  "WAS": "Antonio Williams (knee) questionable but likely to play (Rapoport Dec 20). Dyami Brown to IR; Jaden Bradley signed.",
   "GB": "Jacobs back at practice Friday with no game status (NFL.com Dec 18). WR Skyy Moore and G Banks questionable.",
   "HOU": "J. Jordan elevated, his third and last call-up (SI Dec 19); he and Marks split evenly Wk14. G Ingram and TE Klein out; tackles Brown and Ersery questionable.",
   "SF": "Beat LAC 31-21. Evans left with an injury to his other Achilles ('a couple-of-weeks situation', Amazon's Palmer) and Deebo re-aggravated his shoulder (49ers Webzone Dec 18). McCaffrey 15 carries, Black 9.",
   "JAX": "Ewers starts; Lawrence (concussion) ruled out (Yahoo Dec 18). Parker Washington off the injury report.",
   "ATL": "Dalton starts; Daniel Jones elevated. Brian Robinson activated from IR and will play behind Bijan (RotoWire Dec 19).",
-  "DET": "Gibbs is good to go (Campbell Dec 18) and set to 78% of the backfield: he had nearly all of it before the ankle and Pacheco and Vaki are out, leaving Saylors (judgment). Tackles Sewell, Blake Miller, Cochran and Manu all out.",
+  "DET": "Gibbs is good to go (Campbell Dec 18) and set to 78% of the backfield: he had nearly all of it before the ankle and Pacheco and Vaki are out, leaving Saylors (judgment). Tackles Sewell, Blake Miller, Cochran and Manu all out. RB Jabari Small elevated (Dec 19).",
   "CHI": "Loveland out, T Trapilo to IR; TE Hayden Large activated (Bears Dec 19). Swift back with no status.",
-  "MIA": "Willis activated from IR and starts (NBC Dec 19). Gordon (ankle) questionable; RB Carlos Washington signed to the roster, a hint Gordon may sit (Yahoo Dec 19). Wright and K. Allen split if he does.",
-  "NO": "Barion Brown (knee) out, week to week (Underhill via FantasyPros Dec 15). Rattler starts.",
-  "DAL": "RB Corbin elevated, not Kendre Miller (Dallas News Dec 19). TE Ferguson and WR Turpin questionable.",
-  "PHI": "Milton starts tonight. Goedert (shoulder) and Darius Cooper (knee) out; C Kendall questionable (NFL.com Dec 18).",
-  "CLE": "Boston cleared the concussion protocol Saturday, still questionable with the quad (NFL.com Dec 19). Judkins out; Haskins elevated behind R. Sanders and Sampson.",
+  "MIA": "Willis activated from IR and starts (NBC Dec 19). Gordon (ankle) is not expected to play (Rapoport Dec 20); Wright and Kaytron Allen split.",
+  "NO": "Rattler starts. Barion Brown out. RB Zamir White and WR Cropper elevated (Dec 19).",
+  "DAL": "TE Ferguson (knee/ankle) questionable and unlikely: sources would be surprised if he plays (Fowler Dec 20); Spann-Ford starts. Turpin questionable. RB Corbin elevated.",
+  "PHI": "Lost 25-17 and are eliminated. Barkley left in the 2nd quarter with a stinger; Milton (left ankle) was carted off in the 4th and McKee finished (ESPN Dec 19).",
+  "CLE": "Boston (quad) questionable but expected to play (NBC Dec 20). Judkins out; Haskins elevated behind R. Sanders and Sampson.",
   "NE": "DeVito (chest) questionable but all signs point to him starting Monday (Boston.com Dec 19). Henderson practiced fully Saturday and is expected back from IR (Schefter Dec 19); split with Stevenson unclear.",
   "ARI": "Love stays on IR and misses Week 15 (azcardinals.com Dec 19). Allgeier is the main back with Knight behind him. Slovis starts.",
   "TB": "Irving (ankle/personal) out; Tucker starts. Godwin full, no status. T Skule out (NFL.com Dec 18).",
   "TEN": "G Skoronski activated from IR, questionable (Dec 19). Pollard practiced in full Thu; Spears on IR.",
   "IND": "TE Mallory to IR, Ogletree out (NFL.com Dec 19). McGowan and Dulin cleared.",
-  "MIN": "Hockenson (chest/illness) questionable; 'better and better' (O'Connell Dec 18).",
-  "CIN": "Burrow (ribs) will play (Taylor Dec 18). Perine (hip) questionable and missed Friday's practice.",
+  "MIN": "Hockenson (chest/illness) questionable but expected to play (Rapoport Dec 20).",
+  "CIN": "Burrow (ribs) will play (Taylor Dec 18). Perine (hip) questionable but trending positively (Fowler Dec 20).",
   "CAR": "TE Waller doubtful, Franks out. T Ekwonu and G Lewis questionable (NFL.com Dec 18).",
   "NYG": "WR Mooney and T Mauigoa out; C Hudson on IR (NFL.com Dec 18). McCarthy starts.",
   "LV": "Bowers no game status. Bech (concussion/neck) questionable and listed DNP on the last report (NFL.com Dec 18).",
@@ -232,23 +232,33 @@
   ],
   "Denzel Boston": [
    "expected",
-   "2026-12-19",
-   "cleared concussion protocol Saturday (NFL.com Dec 19); Monken felt good about his availability (Petrak Dec 18)"
+   "2026-12-20",
+   "expected to play (NBC/CBS Dec 20)"
   ],
   "T.J. Hockenson": [
    "expected",
-   "2026-12-18",
-   "O'Connell: better and better (NBC Dec 18)"
+   "2026-12-20",
+   "Rapoport: expected to play (NBC Dec 20)"
   ],
   "Ollie Gordon II": [
-   "gtd",
-   "2026-12-18",
-   "he expects to play; Hafley: we'll see (NBC Dec 18)"
+   "unlikely",
+   "2026-12-20",
+   "Rapoport: not expected to play (RotoWire Dec 20)"
   ],
   "Antonio Williams": [
    "expected",
-   "2026-12-18",
-   "expects to return (Yahoo Dec 19); likely to play (USA Today Dec 18)"
+   "2026-12-20",
+   "Rapoport: likely to play (The Big Lead Dec 20)"
+  ],
+  "Jake Ferguson": [
+   "unlikely",
+   "2026-12-20",
+   "Fowler: not a slam dunk; sources would be surprised if he plays (NBC Dec 20)"
+  ],
+  "Samaje Perine": [
+   "expected",
+   "2026-12-20",
+   "Fowler: trending positively (NBC Dec 20)"
   ]
  }
 }

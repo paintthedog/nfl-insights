@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-19T19:00 ET",
+ "asof": "2026-12-20T09:15 ET",
  "source": "Seeded 2026-12-16 from week 15 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 16 reports.",
  "out": [
   "Jalen Hurts",
@@ -37,7 +37,7 @@
  "p_play": {
   "Colston Loveland": 0.1,
   "Dallas Goedert": 0.6,
-  "Jake Ferguson": 0.75,
+  "Jake Ferguson": 0.65,
   "Jawhar Jordan": 0.6,
   "Kendre Miller": 0.35,
   "Brian Robinson": 1.0,
@@ -45,7 +45,7 @@
   "TreVeyon Henderson": 0.93,
   "Mike Evans": 0.5,
   "Deebo Samuel Sr.": 0.65,
-  "Zach Charbonnet": 0.9,
+  "Zach Charbonnet": 0.35,
   "Tre Harris": 0.6,
   "Darren Waller": 0.5,
   "Barion Brown": 0.4,
@@ -56,10 +56,11 @@
   "Sione Vaki": 0.6,
   "Emari Demercado": 0.35,
   "KaVontae Turpin": 0.3,
-  "Jeremiyah Love": 0.65
+  "Jeremiyah Love": 0.65,
+  "Saquon Barkley": 0.5,
+  "Ollie Gordon II": 0.5
  },
  "qb_start": {
-  "PHI": "Joe Milton III",
   "NYG": "J.J. McCarthy",
   "BAL": "Jacoby Brissett",
   "MIN": "Kirk Cousins",
@@ -91,28 +92,28 @@
  ],
  "team_notes": {
   "KC": "Mahomes, Rice and Downs full Friday (Yahoo Dec 18). RB Ott ill, missed Friday.",
-  "SEA": "Charbonnet (knee) questionable but Macdonald expects him to play (NBC Dec 17); 18 of 28 RB carries Wk14 (pbp). G Nelson (knee) limited Wed.",
+  "SEA": "Charbonnet (concussion) left Saturday's win and has six days to clear before Friday: more likely out than not (Draft Sharks Dec 20). Emanuel Wilson leads if he sits. The 35% is a judgment.",
   "LAC": "Lost 31-21 to SF on Thursday. Hampton 12 of 13 RB carries (pbp); Tre Harris (back) did not play.",
-  "WAS": "Dyami Brown to IR; Jaden Bradley signed. Antonio Williams (knee) questionable but expects to play (Yahoo Dec 18-19).",
+  "WAS": "Antonio Williams (knee) questionable but likely to play (Rapoport Dec 20). Dyami Brown to IR; Jaden Bradley signed.",
   "GB": "Jacobs back at practice Friday with no game status (NFL.com Dec 18). WR Skyy Moore and G Banks questionable.",
   "HOU": "J. Jordan elevated, his third and last call-up (SI Dec 19); he and Marks split evenly Wk14. G Ingram and TE Klein out; tackles Brown and Ersery questionable.",
   "SF": "Evans: Achilles tendonitis, 'same as how it's been'; Deebo: nothing new structurally in the shoulder; both re-evaluated through the week (Shanahan Dec 18). K. Allen would gain if either sits.",
   "JAX": "Ewers starts; Lawrence (concussion) ruled out (Yahoo Dec 18). Parker Washington off the injury report.",
   "ATL": "Dalton starts; Daniel Jones elevated. Brian Robinson activated from IR and will play behind Bijan (RotoWire Dec 19).",
   "DET": "Gibbs is good to go (Campbell Dec 18). Pacheco (ankle) and Vaki (concussion) out; tackles Sewell, Blake Miller, Cochran and Manu all out.",
-  "CHI": "Loveland out, T Trapilo to IR; TE Hayden Large activated (Bears Dec 19). Swift back with no status.",
-  "MIA": "Willis activated from IR and starts (NBC Dec 19). Gordon (ankle) questionable; RB Carlos Washington signed to the roster, a hint Gordon may sit (Yahoo Dec 19). Wright and K. Allen split if he does.",
+  "CHI": "Lost 34-28 at BUF. T Trapilo done for the year (ESPN Dec 20). Safety Thieneman in the concussion protocol, CB Gordon hamstring. Swift and Monangai 9 carries each (pbp).",
+  "MIA": "Willis is off IR and starts Week 15 (NBC Dec 19). Gordon (ankle) not expected to play Week 15 (Rapoport Dec 20).",
   "NO": "Barion Brown (knee) out, week to week (Underhill via FantasyPros Dec 15). Rattler starts.",
-  "DAL": "RB Corbin elevated, not Kendre Miller (Dallas News Dec 19). TE Ferguson and WR Turpin questionable.",
-  "PHI": "Milton starts Saturday. Goedert (shoulder) and Darius Cooper (knee) ruled out (NFL.com Dec 17).",
-  "CLE": "Boston cleared the concussion protocol Saturday, still questionable with the quad (NFL.com Dec 19). Judkins out; Haskins elevated behind R. Sanders and Sampson.",
+  "DAL": "TE Ferguson (knee/ankle) unlikely for Week 15 but close to a return (NBC Dec 20).",
+  "PHI": "Milton (left ankle) was on crutches Saturday; McKee is the likely Thursday starter (Inquirer Dec 19). Barkley (stinger, not his first this year) is uncertain on a short week for an eliminated team: the 50% is a judgment.",
+  "CLE": "Boston (quad) expected to play Week 15 (NBC Dec 20). Judkins (concussion) missed Week 15.",
   "NE": "DeVito (chest) questionable but all signs point to him starting Monday (Boston.com Dec 19). Henderson practiced fully Saturday and is expected back from IR (Schefter Dec 19); split with Stevenson unclear.",
   "ARI": "Love stays on IR and misses Week 15 (azcardinals.com Dec 19). Allgeier is the main back with Knight behind him. Slovis starts.",
   "TB": "Irving (ankle/personal) out; Tucker starts. Godwin full, no status. T Skule out (NFL.com Dec 18).",
   "TEN": "G Skoronski activated from IR, questionable (Dec 19). Pollard practiced in full Thu; Spears on IR.",
   "IND": "TE Mallory to IR, Ogletree out (NFL.com Dec 19). McGowan and Dulin cleared.",
-  "MIN": "Hockenson (chest/illness) questionable; 'better and better' (O'Connell Dec 18).",
-  "CIN": "Burrow (ribs) will play (Taylor Dec 18). Perine (hip) questionable and missed Friday's practice.",
+  "MIN": "Hockenson (chest/illness) questionable but expected to play (Rapoport Dec 20).",
+  "CIN": "Burrow (ribs) will play (Taylor Dec 18). Perine (hip) questionable but trending positively (Fowler Dec 20).",
   "CAR": "TE Waller doubtful, Franks out. T Ekwonu and G Lewis questionable (NFL.com Dec 18).",
   "NYG": "WR Mooney and T Mauigoa out; C Hudson on IR (NFL.com Dec 18). McCarthy starts.",
   "LV": "Bowers no game status. Bech (concussion/neck) questionable and listed DNP on the last report (NFL.com Dec 18).",
@@ -120,7 +121,8 @@
   "NYJ": "Allen 29 / Hall 22 carries over Wk12 and Wk14 (pbp): lead_back Allen 0.55. Garrett Wilson healthy: 8 targets Wk14.",
   "LA": "Corum 11 / Kyren Williams 6 carries Wk14 (pbp); lead_back Corum 0.65. Davante Adams not close to a return (McVay via The Big Lead Dec 15).",
   "PIT": "Rudolph stays the starter (McCarthy via Yahoo Dec 15).",
-  "BAL": "WR Devontez Walker to IR; Duvernay signed (NFLTradeRumors Dec 19). Brissett starts."
+  "BAL": "WR Devontez Walker to IR; Duvernay signed (NFLTradeRumors Dec 19). Brissett starts.",
+  "BUF": "Beat CHI 34-28. Cook 20 carries for 115 (pbp)."
  },
  "back": [
   "Quentin Johnston",
@@ -162,6 +164,12 @@
    "backup": "Carson Beck",
    "p": 0.5,
    "note": "LaFleur re-evaluates next week (azcardinals.com Dec 18). 50% is a judgment"
+  },
+  "PHI": {
+   "starter": "Tanner McKee",
+   "backup": "Joe Milton III",
+   "p": 0.75,
+   "note": "Milton (left ankle) was carted off Dec 19 and could not put weight on it; McKee the logical choice Thursday (Inquirer Dec 19). 75% is a judgment"
   }
  },
  "lead_back": {
@@ -182,7 +190,7 @@
    0.75
   ],
   "SEA": [
-   "Zach Charbonnet",
+   "Emanuel Wilson",
    0.65
   ],
   "WAS": [

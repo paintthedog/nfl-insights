@@ -2573,18 +2573,40 @@
    "gap": 0.9,
    "move": -1.0,
    "result": "no gap"
+  },
+  {
+   "week": 15,
+   "game_id": "2026_15_CHI_BUF",
+   "market": "spread",
+   "model": 4.5,
+   "line_then": 1.5,
+   "close": 3.0,
+   "gap": 3.0,
+   "move": 1.5,
+   "result": "toward"
+  },
+  {
+   "week": 15,
+   "game_id": "2026_15_CHI_BUF",
+   "market": "total",
+   "model": 46.8,
+   "line_then": 52.5,
+   "close": 56.5,
+   "gap": -5.7,
+   "move": 4.0,
+   "result": "away"
   }
  ],
  "spread": {
-  "n": 90,
-  "toward": 27,
+  "n": 91,
+  "toward": 28,
   "away": 39,
   "still": 24
  },
  "total": {
-  "n": 76,
+  "n": 77,
   "toward": 29,
-  "away": 26,
+  "away": 27,
   "still": 21
  }
 }
