@@ -2551,6 +2551,28 @@
    "gap": 3.1,
    "move": 4.0,
    "result": "toward"
+  },
+  {
+   "week": 15,
+   "game_id": "2026_15_SEA_PHI",
+   "market": "spread",
+   "model": -8.2,
+   "line_then": -7.5,
+   "close": -11.5,
+   "gap": -0.7,
+   "move": -4.0,
+   "result": "no gap"
+  },
+  {
+   "week": 15,
+   "game_id": "2026_15_SEA_PHI",
+   "market": "total",
+   "model": 41.4,
+   "line_then": 40.5,
+   "close": 39.5,
+   "gap": 0.9,
+   "move": -1.0,
+   "result": "no gap"
   }
  ],
  "spread": {
