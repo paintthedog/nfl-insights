@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-20T09:15 ET",
+ "asof": "2026-12-21T09:40 ET",
  "source": "Seeded 2026-12-09 from week 14 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 15 reports.",
  "out": [
   "Jalen Hurts",
@@ -43,7 +43,8 @@
   "Darnell Mooney",
   "Devontez Walker",
   "Jeremiyah Love",
-  "Kendre Miller"
+  "Kendre Miller",
+  "TreVeyon Henderson"
  ],
  "p_play": {
   "Beaux Collins": 1.0,
@@ -51,9 +52,6 @@
   "Seth McGowan": 1.0,
   "Tony Pollard": 1.0,
   "Ashton Dulin": 1.0,
-  "Brian Robinson": 1.0,
-  "Malik Willis": 1.0,
-  "TreVeyon Henderson": 0.93,
   "Rachaad White": 1.0,
   "Josh Jacobs": 1.0,
   "Chris Godwin Jr.": 1.0,
@@ -100,7 +98,7 @@
   "Francis Mauigoa"
  ],
  "team_notes": {
-  "KC": "Mahomes, Rice and Downs full Friday (Yahoo Dec 18). RB Ott ill, missed Friday.",
+  "KC": "Wind 20 mph with gusts past 30 forecast at kickoff (MySportsWeather; FFBeacon Dec 21).",
   "SEA": "Beat PHI 25-17. Charbonnet (15 carries) left in the 4th with a concussion; Emanuel Wilson took over (Seahawks.com Dec 19).",
   "LAC": "Lost 31-21 to SF on Thursday. Hampton 12 of 13 RB carries (pbp); Tre Harris (back) did not play.",
   "WAS": "Antonio Williams (knee) questionable but likely to play (Rapoport Dec 20). Dyami Brown to IR; Jaden Bradley signed.",
@@ -116,7 +114,7 @@
   "DAL": "TE Ferguson (knee/ankle) questionable and unlikely: sources would be surprised if he plays (Fowler Dec 20); Spann-Ford starts. Turpin questionable. RB Corbin elevated.",
   "PHI": "Lost 25-17 and are eliminated. Barkley left in the 2nd quarter with a stinger; Milton (left ankle) was carted off in the 4th and McKee finished (ESPN Dec 19).",
   "CLE": "Boston (quad) questionable but expected to play (NBC Dec 20). Judkins out; Haskins elevated behind R. Sanders and Sampson.",
-  "NE": "DeVito (chest) questionable but all signs point to him starting Monday (Boston.com Dec 19). Henderson practiced fully Saturday and is expected back from IR (Schefter Dec 19); split with Stevenson unclear.",
+  "NE": "Henderson ruled out Monday with an illness after a full Saturday practice (WCVB Dec 20); Stevenson carries the load. DeVito (chest/ribs) expected to play (Rapoport Dec 21); Douglas (ankle) questionable.",
   "ARI": "Love stays on IR and misses Week 15 (azcardinals.com Dec 19). Allgeier is the main back with Knight behind him. Slovis starts.",
   "TB": "Irving (ankle/personal) out; Tucker starts. Godwin full, no status. T Skule out (NFL.com Dec 18).",
   "TEN": "G Skoronski activated from IR, questionable (Dec 19). Pollard practiced in full Thu; Spears on IR.",
@@ -157,8 +155,8 @@
   "NE": {
    "starter": "Tommy DeVito",
    "backup": "Behren Morton",
-   "p": 0.93,
-   "note": "Chest; questionable; all signs point to him starting Monday (Boston.com Dec 19)"
+   "p": 0.95,
+   "note": "Chest/ribs; questionable but expected to play (Rapoport Dec 21)"
   }
  },
  "lead_back": {
@@ -259,6 +257,11 @@
    "expected",
    "2026-12-20",
    "Fowler: trending positively (NBC Dec 20)"
+  ],
+  "Tommy DeVito": [
+   "expected",
+   "2026-12-21",
+   "Rapoport: expected to play (wire.report Dec 21)"
   ]
  }
 }

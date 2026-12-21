@@ -22,7 +22,6 @@ week,type,game_id,subject,market,side,line,price,model_p,legs,placed_at,market_s
 15,"Moneyline, model differs 4+ pts",2026_15_DET_MIN,DET,ml,ML,,2.65,0.5309,,2026-12-20T14:31Z,nflverse
 15,"Game totals, model differs 3+ pts",2026_15_DET_MIN,DET@MIN,game_total,Over,45.5,1.855,0.6409,,2026-12-20T14:31Z,nflverse
 15,Trend unders: prime time,2026_15_DET_MIN,DET@MIN,game_total,Under,45.5,1.98,0.563,,2026-12-20T14:31Z,nflverse
-15,Trend unders: prime time,2026_15_NE_KC,NE@KC,game_total,Under,37.5,1.877,0.563,,2026-12-20T14:31Z,nflverse
 15,"Teasers: small underdogs +6, 2 legs",,BAL +8.5 + IND +7.5,parlay,All,,1.8,0.5995,"[{""gid"": ""2026_15_BAL_PIT"", ""player"": ""BAL"", ""stat"": ""spread"", ""line"": 8.5, ""price"": 1.3416, ""p"": 0.7743, ""label"": ""BAL +8.5""}, {""gid"": ""2026_15_IND_TEN"", ""player"": ""IND"", ""stat"": ""spread"", ""line"": 7.5, ""price"": 1.3416, ""p"": 0.7743, ""label"": ""IND +7.5""}]",2026-12-20T14:31Z,nflverse
 15,Teaser legs: small underdogs +6,2026_15_BAL_PIT,BAL +8.5,parlay,All,,1.342,0.7743,"[{""gid"": ""2026_15_BAL_PIT"", ""player"": ""BAL"", ""stat"": ""spread"", ""line"": 8.5, ""price"": 1.3416, ""p"": 0.7743, ""label"": ""BAL +8.5""}]",2026-12-20T14:31Z,nflverse
 15,Teaser legs: small underdogs +6,2026_15_IND_TEN,IND +7.5,parlay,All,,1.342,0.7743,"[{""gid"": ""2026_15_IND_TEN"", ""player"": ""IND"", ""stat"": ""spread"", ""line"": 7.5, ""price"": 1.3416, ""p"": 0.7743, ""label"": ""IND +7.5""}]",2026-12-20T14:31Z,nflverse
@@ -32,3 +31,5 @@ week,type,game_id,subject,market,side,line,price,model_p,legs,placed_at,market_s
 15,Control: random,2026_15_MIA_GB,MIA@GB,game_total,Under,43.5,1.935,0.503,,2026-12-20T14:31Z,nflverse
 15,Control: random,2026_15_JAX_HOU,JAX@HOU,game_total,Over,40.5,1.917,0.6211,,2026-12-20T14:31Z,nflverse
 15,Control: random,2026_15_NYJ_ARI,NYJ@ARI,game_total,Over,43.5,1.962,0.6096,,2026-12-20T14:31Z,nflverse
+15,Trend unders: prime time,2026_15_NE_KC,NE@KC,game_total,Under,37.5,1.84,0.563,,2026-12-21T14:21Z,nflverse
+15,Control: random,2026_15_NE_KC,NE@KC,game_total,Under,37.5,1.84,0.4373,,2026-12-21T14:21Z,nflverse
