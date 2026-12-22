@@ -31,5 +31,5 @@ week,type,game_id,subject,market,side,line,price,model_p,legs,placed_at,market_s
 15,Control: random,2026_15_MIA_GB,MIA@GB,game_total,Under,43.5,1.935,0.503,,2026-12-20T14:31Z,nflverse,win,35.0,,0.935,,-2.0
 15,Control: random,2026_15_JAX_HOU,JAX@HOU,game_total,Over,40.5,1.917,0.6211,,2026-12-20T14:31Z,nflverse,loss,26.0,,-1.0,,0.0
 15,Control: random,2026_15_NYJ_ARI,NYJ@ARI,game_total,Over,43.5,1.962,0.6096,,2026-12-20T14:31Z,nflverse,win,49.0,,0.962,,0.0
-15,Trend unders: prime time,2026_15_NE_KC,NE@KC,game_total,Under,37.5,1.84,0.563,,2026-12-21T14:21Z,nflverse,pending,,,0.0,,
-15,Control: random,2026_15_NE_KC,NE@KC,game_total,Under,37.5,1.84,0.4373,,2026-12-21T14:21Z,nflverse,pending,,,0.0,,
+15,Trend unders: prime time,2026_15_NE_KC,NE@KC,game_total,Under,37.5,1.84,0.563,,2026-12-21T14:21Z,nflverse,loss,43.0,,-1.0,,1.0
+15,Control: random,2026_15_NE_KC,NE@KC,game_total,Under,37.5,1.84,0.4373,,2026-12-21T14:21Z,nflverse,loss,43.0,,-1.0,,1.0

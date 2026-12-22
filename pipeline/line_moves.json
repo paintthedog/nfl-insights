@@ -2859,6 +2859,28 @@
    "gap": 4.2,
    "move": 0.0,
    "result": "no move"
+  },
+  {
+   "week": 15,
+   "game_id": "2026_15_NE_KC",
+   "market": "spread",
+   "model": 10.0,
+   "line_then": 9.5,
+   "close": 10.5,
+   "gap": 0.5,
+   "move": 1.0,
+   "result": "no gap"
+  },
+  {
+   "week": 15,
+   "game_id": "2026_15_NE_KC",
+   "market": "total",
+   "model": 44.2,
+   "line_then": 42.5,
+   "close": 37.5,
+   "gap": 1.7,
+   "move": -5.0,
+   "result": "away"
   }
  ],
  "spread": {
@@ -2868,9 +2890,9 @@
   "still": 25
  },
  "total": {
-  "n": 82,
+  "n": 83,
   "toward": 29,
-  "away": 30,
+  "away": 31,
   "still": 23
  }
 }
