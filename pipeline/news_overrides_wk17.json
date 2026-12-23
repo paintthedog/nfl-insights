@@ -1,0 +1,203 @@
+{
+ "asof": "2026-12-23T09:40 ET",
+ "source": "Seeded 2026-12-23 from week 16 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 17 reports.",
+ "out": [
+  "Jalen Hurts",
+  "Terry McLaurin",
+  "Elijah Arroyo",
+  "Najee Harris",
+  "Dameon Pierce",
+  "Lamar Jackson",
+  "Kendrick Bourne",
+  "Jeremy McNichols",
+  "A.J. Brown",
+  "Christian Kirk",
+  "Terrance Ferguson",
+  "Josh Whyle",
+  "Gardner Minshew",
+  "Puka Nacua",
+  "Michael Wilson",
+  "Tyler Goodson",
+  "Drake Maye",
+  "Dontayvion Wicks",
+  "Kyler Murray",
+  "Deshaun Watson",
+  "Kimani Vidal",
+  "Malik Washington",
+  "Jadarian Price",
+  "David Montgomery",
+  "Tucker Kraft",
+  "Bucky Irving",
+  "Jared Wayne",
+  "Dare Ogunbowale",
+  "Devontez Walker",
+  "Dyami Brown",
+  "Kameron Johnson",
+  "Mason Rudolph"
+ ],
+ "p_play": {},
+ "qb_start": {
+  "NYG": "J.J. McCarthy",
+  "BAL": "Jacoby Brissett",
+  "MIN": "Kirk Cousins",
+  "LV": "Fernando Mendoza",
+  "NYJ": "Geno Smith",
+  "IND": "Anthony Richardson",
+  "SEA": "Sam Darnold",
+  "PIT": "Will Howard",
+  "CLE": "Shedeur Sanders",
+  "NO": "Spencer Rattler",
+  "ATL": "Andy Dalton",
+  "WAS": "Jayden Daniels",
+  "ARI": "Carson Beck",
+  "MIA": "Malik Willis",
+  "PHI": "Tanner McKee"
+ },
+ "next_man": {},
+ "ol_out": [
+  "Josh Simmons",
+  "Teven Jenkins",
+  "Trevor Penning",
+  "Walker Little",
+  "Penei Sewell",
+  "Caleb Lomu",
+  "Bryan Hudson",
+  "Blake Miller",
+  "Ed Ingram",
+  "Francis Mauigoa",
+  "Ozzy Trapilo"
+ ],
+ "team_notes": {
+  "KC": "Mahomes, Rice and Downs full Friday (Yahoo Dec 18). RB Ott ill, missed Friday.",
+  "SEA": "Charbonnet (concussion) left Saturday's win and has six days to clear before Friday: more likely out than not (Draft Sharks Dec 20). Emanuel Wilson leads if he sits. The 35% is a judgment.",
+  "LAC": "Lost 31-21 to SF on Thursday. Hampton 12 of 13 RB carries (pbp); Tre Harris (back) did not play.",
+  "WAS": "Antonio Williams (knee) questionable but likely to play (Rapoport Dec 20). Dyami Brown to IR; Jaden Bradley signed.",
+  "GB": "Jacobs back at practice Friday with no game status (NFL.com Dec 18). WR Skyy Moore and G Banks questionable.",
+  "HOU": "J. Jordan elevated, his third and last call-up (SI Dec 19); he and Marks split evenly Wk14. G Ingram and TE Klein out; tackles Brown and Ersery questionable.",
+  "SF": "Evans: Achilles tendonitis, 'same as how it's been'; Deebo: nothing new structurally in the shoulder; both re-evaluated through the week (Shanahan Dec 18). K. Allen would gain if either sits.",
+  "JAX": "Ewers started Week 15 (Lawrence concussion). LeQuint Allen (shoulder) left and did not return (PFF Dec 20): 50% judgment; Rodriguez took third downs.",
+  "ATL": "Bijan (knee) left late Week 15 but Stefanski said he likely could have returned (NBC Dec 20): 90% is a judgment. London ruled out with a concussion Week 15 (NFL.com Dec 20): protocol, 55% is a judgment. Dalton starts.",
+  "DET": "St. Brown (ribs) ruled out Week 15; Lions don't think it is long term, re-evaluated Monday (ESPN Dec 20). Plays Dec 28: 70% is a judgment. Pacheco and Vaki out Week 15.",
+  "CHI": "Lost 34-28 at BUF. T Trapilo done for the year (ESPN Dec 20). Safety Thieneman in the concussion protocol, CB Gordon hamstring. Swift and Monangai 9 carries each (pbp).",
+  "MIA": "Willis is off IR and starts Week 15 (NBC Dec 19). Gordon (ankle) not expected to play Week 15 (Rapoport Dec 20).",
+  "DAL": "TE Ferguson (knee/ankle) unlikely for Week 15 but close to a return (NBC Dec 20).",
+  "PHI": "Milton high ankle sprain; McKee expected to start, not yet named (Inquirer Dec 22). Barkley (stinger) DNP in Monday's estimated report (FantasyPros Dec 21); team could shut him down: 40% is a judgment. Heavy rain likely Thursday.",
+  "CLE": "Boston (quad) expected to play Week 15 (NBC Dec 20). Judkins (concussion) missed Week 15.",
+  "NE": "Henderson out Week 15 with an illness (WCVB Dec 20). DeVito expected to play Monday (Rapoport Dec 21).",
+  "ARI": "Carson Beck starts vs. NO; Slovis (abdomen) day-to-day (LaFleur via NBC Dec 21).",
+  "TB": "Kameron Johnson carted off with a serious leg injury Week 15 (PFF Dec 20): out. Irving stepped away; Tucker 21 carries, 2 TDs.",
+  "TEN": "Carnell Tate (ankle) ruled out by halftime Week 15 (PFF Dec 20): 50% is a judgment.",
+  "IND": "TE Mallory to IR, Ogletree out (NFL.com Dec 19). McGowan and Dulin cleared.",
+  "MIN": "Mason has led the backfield 57-46 in carries over Weeks 11-15 (pbp) but split 8-8 with Jones in Week 15, when Jones outplayed him (NBC Dec 21): lead_back Mason 0.55. Hockenson played through chest/illness.",
+  "CIN": "Chase Brown (left ankle) left Week 15 and did not return (CBS Dec 20); Perine took over. 60% is a judgment until the first practice report.",
+  "CAR": "TE Waller doubtful, Franks out. T Ekwonu and G Lewis questionable (NFL.com Dec 18).",
+  "NYG": "WR Mooney and T Mauigoa out; C Hudson on IR (NFL.com Dec 18). McCarthy starts.",
+  "LV": "Bech (concussion/neck) inactive Week 15 after a limited Thursday; 60% is a judgment.",
+  "DEN": "Coleman lead back: 14 of 16 RB carries Wk14, 18 Wk13 (pbp); Harvey 2 in Wk14.",
+  "NYJ": "Allen 29 / Hall 22 carries over Wk12 and Wk14 (pbp): lead_back Allen 0.55. Garrett Wilson healthy: 8 targets Wk14.",
+  "LA": "Davante Adams (hamstring, IR since Week 6) designated to return; Rams hope to activate him for Christmas at SEA (Barshop via Yardbarker Dec 21). 50% is a judgment.",
+  "PIT": "Will Howard makes his first NFL start; Rudolph (hamstring) ruled out (Pelissero via Steelers Depot Dec 21).",
+  "BAL": "WR Devontez Walker to IR; Duvernay signed (NFLTradeRumors Dec 19). Brissett starts.",
+  "BUF": "Beat CHI 34-28. Cook 20 carries for 115 (pbp)."
+ },
+ "back": [
+  "Quentin Johnston",
+  "Tanor Bortolini",
+  "David Sills",
+  "AJ Dillon",
+  "Dont'e Thornton",
+  "Cam Jurgens",
+  "Monroe Freeling",
+  "Dylan Parham",
+  "Andrew Vorhees",
+  "Aaron Banks",
+  "Jonah Jackson",
+  "Tyler Warren",
+  "Emeka Egbuka",
+  "Cam Skattebo",
+  "Kyle Monangai",
+  "Sam Darnold",
+  "Jacory Croskey-Merritt",
+  "Tee Higgins",
+  "Tyrone Tracy Jr.",
+  "Garrett Wilson"
+ ],
+ "qb_uncertain": {
+  "JAX": {
+   "starter": "Trevor Lawrence",
+   "backup": "Quinn Ewers",
+   "p": 0.85,
+   "note": "Concussion; Rapoport Dec 22: Jaguars optimistic he plays Week 16. 85% for Week 17 is a judgment"
+  }
+ },
+ "lead_back": {
+  "DEN": [
+   "Jonah Coleman",
+   0.65
+  ],
+  "SF": [
+   "Christian McCaffrey",
+   0.7
+  ],
+  "NYJ": [
+   "Braelon Allen",
+   0.6
+  ],
+  "KC": [
+   "Kenneth Walker III",
+   0.75
+  ],
+  "SEA": [
+   "Emanuel Wilson",
+   0.5
+  ],
+  "WAS": [
+   "Jacory Croskey-Merritt",
+   0.6
+  ],
+  "GB": [
+   "Josh Jacobs",
+   0.65
+  ],
+  "LAC": [
+   "Omarion Hampton",
+   0.75
+  ],
+  "LA": [
+   "Blake Corum",
+   0.7
+  ],
+  "DAL": [
+   "Javonte Williams",
+   0.7
+  ],
+  "DET": [
+   "Jahmyr Gibbs",
+   0.65
+  ],
+  "JAX": [
+   "Bhayshul Tuten",
+   0.6
+  ],
+  "TB": [
+   "Sean Tucker",
+   0.6
+  ],
+  "MIN": [
+   "Jordan Mason",
+   0.55
+  ]
+ },
+ "committee": [
+  "CIN",
+  "NO",
+  "NYG",
+  "CHI",
+  "HOU",
+  "ARI",
+  "CLE",
+  "MIA",
+  "NE"
+ ],
+ "news_q": {}
+}
