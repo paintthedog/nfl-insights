@@ -129,7 +129,8 @@ try:
         if pr >= 0.97: q_play.pop(_p, None); q_lbl.pop(_p, None)
     for tm, n in _nw.get("qb_start", {}).items():
         _p = _find(n)
-        if _p is not None: starters[tm] = _p; starter_ids.add(_p); QB_BACKUP.pop(tm, None); q_play.pop(_p, None); q_lbl.pop(_p, None); NEWS_QB_TEAM[_p] = tm
+        # Dec 25: a news-named starter is available even if the roster file lags (Daniel Jones ATL listed DEV in Week 16)
+        if _p is not None: starters[tm] = _p; starter_ids.add(_p); unavailable.discard(_p); QB_BACKUP.pop(tm, None); q_play.pop(_p, None); q_lbl.pop(_p, None); NEWS_QB_TEAM[_p] = tm
     # uncertain starter: {"BAL": {"starter": "Lamar Jackson", "backup": "Tyler Huntley", "p": 0.35, "note": "..."}} - exactly one plays each run
     for tm, u in _nw.get("qb_uncertain", {}).items():
         _s, _b = _find(u["starter"]), _find(u["backup"])

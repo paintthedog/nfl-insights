@@ -2881,6 +2881,28 @@
    "gap": 1.7,
    "move": -5.0,
    "result": "away"
+  },
+  {
+   "week": 16,
+   "game_id": "2026_16_HOU_PHI",
+   "market": "spread",
+   "model": -6.0,
+   "line_then": -6.5,
+   "close": -7.0,
+   "gap": 0.5,
+   "move": -0.5,
+   "result": "no gap"
+  },
+  {
+   "week": 16,
+   "game_id": "2026_16_HOU_PHI",
+   "market": "total",
+   "model": 42.4,
+   "line_then": 41.5,
+   "close": 35.5,
+   "gap": 0.9,
+   "move": -6.0,
+   "result": "no gap"
   }
  ],
  "spread": {

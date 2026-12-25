@@ -81,6 +81,8 @@ The site is **Tron's NFL Model** (renamed Oct 31; formerly NFL Insights / "Paydi
 
 - **Dec 23 (daily run): the totals model's `cold` term is a hard switch at 32°F** (lines_model.py: temp < 32). GB@CHI's model total went 41.2 -> 45.8 overnight although the wind rose 18 -> 20 mph, mostly because the kickoff temperature read 32° instead of 31° (plus the Week 15 refit). A forecast sitting at 31-33° can swing the total ~4 pts on one degree: say so in the digest, and a smooth temperature term is a replay candidate (not changed).
 
+- **Dec 25 (daily run): ATL was still projected with Dalton two days after Stefanski named Daniel Jones** (AP Dec 22). The Dec 23-24 runs kept a stale `qb_start` ATL Dalton (the feed was right). Setting `qb_start` Jones then dropped ATL's QB entirely (NaN crash in build_site): the roster file lists Jones as DEV, and td_project.py kept a news-named starter in `unavailable`. Fixed: a `qb_start` QB is now always available. Same lesson as Nov 8/14: check every qb_start against a dated source each run, don't carry them.
+
 ## Daily update (what the scheduled task does)
 Follow `pipeline/UPDATE_CHECKLIST.md` steps 1–7 (never the odds pull, which is manual). In short: run `bash pipeline/daily.sh`; read the role feeds and fix `news_overrides_wk{W}.json`; **on every Thu–Mon run fetch MySportsWeather + Covers and rewrite `forecasts_wk{W}.csv` (checklist step 4; required, not optional)**; resolve `audit_wk{W}.txt`; rebuild; `node check_page.js ../docs/index.html` must print OK; commit (including `docs/index.html`) and push to main, which publishes the site; send a short digest (since Nov 23 it includes the first SGP idea per game for games in the next 72 hours: legs, model chance, fair price).
 

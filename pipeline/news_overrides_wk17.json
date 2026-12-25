@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-23T09:40 ET",
+ "asof": "2026-12-25T10:20 ET",
  "source": "Seeded 2026-12-23 from week 16 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 17 reports.",
  "out": [
   "Jalen Hurts",
@@ -36,7 +36,9 @@
   "Mason Rudolph",
   "Jake Ferguson"
  ],
- "p_play": {},
+ "p_play": {
+  "Tank Dell": 0.5
+ },
  "qb_start": {
   "NYG": "J.J. McCarthy",
   "BAL": "Jacoby Brissett",
@@ -48,12 +50,12 @@
   "PIT": "Will Howard",
   "CLE": "Shedeur Sanders",
   "NO": "Spencer Rattler",
-  "ATL": "Andy Dalton",
   "WAS": "Jayden Daniels",
   "ARI": "Carson Beck",
   "MIA": "Malik Willis",
   "PHI": "Tanner McKee",
-  "JAX": "Trevor Lawrence"
+  "JAX": "Trevor Lawrence",
+  "ATL": "Daniel Jones"
  },
  "next_man": {},
  "ol_out": [
@@ -177,10 +179,6 @@
   "TB": [
    "Sean Tucker",
    0.6
-  ],
-  "MIN": [
-   "Jordan Mason",
-   0.55
   ]
  },
  "committee": [
@@ -192,7 +190,8 @@
   "ARI",
   "CLE",
   "MIA",
-  "NE"
+  "NE",
+  "MIN"
  ],
  "news_q": {}
 }
