@@ -12,65 +12,65 @@
   },
   {
    "label": "Expected pass attempts",
-   "pct": 14.2,
-   "swing": 1.73
+   "pct": 14.4,
+   "swing": 1.75
   },
   {
    "label": "Throw depth",
-   "pct": 12.7,
-   "swing": 1.54
-  },
-  {
-   "label": "Interception-worthy throws",
-   "pct": 11.4,
-   "swing": 1.39
+   "pct": 12.5,
+   "swing": 1.51
   },
   {
    "label": "Opposing defense's INT rate",
-   "pct": 11.4,
-   "swing": 1.38
+   "pct": 11.5,
+   "swing": 1.4
+  },
+  {
+   "label": "Interception-worthy throws",
+   "pct": 11.3,
+   "swing": 1.37
   },
   {
    "label": "QB inexperience",
-   "pct": 7.2,
-   "swing": 0.88
+   "pct": 7.4,
+   "swing": 0.89
   },
   {
    "label": "Pass rush (both sides)",
-   "pct": 1.9,
-   "swing": 0.24
+   "pct": 1.8,
+   "swing": 0.22
   },
   {
    "label": "Wind",
-   "pct": 1.2,
+   "pct": 1.1,
    "swing": 0.14
   }
  ],
  "td": [
   {
    "label": "Target share",
-   "pct": 36.7,
-   "swing": 4.92
+   "pct": 36.1,
+   "swing": 4.85
   },
   {
    "label": "Team's implied points (Vegas)",
-   "pct": 25.8,
-   "swing": 3.45
+   "pct": 26.1,
+   "swing": 3.51
   },
   {
    "label": "Carry share",
-   "pct": 18.1,
-   "swing": 2.42
+   "pct": 18.4,
+   "swing": 2.47
   },
   {
    "label": "Team's run/pass TD split",
    "pct": 8.2,
-   "swing": 1.09
+   "swing": 1.11
   },
   {
    "label": "Past touchdown share",
    "pct": 4.6,
-   "swing": 0.61
+   "swing": 0.62
   },
   {
    "label": "Goal-line carries (inside the 10)",
@@ -80,12 +80,12 @@
   {
    "label": "Red-zone targets",
    "pct": 1.2,
-   "swing": 0.17
+   "swing": 0.16
   },
   {
    "label": "Opponent's TDs allowed to position",
-   "pct": 1.0,
-   "swing": 0.14
+   "pct": 1.1,
+   "swing": 0.15
   }
  ],
  "proj": {
@@ -94,36 +94,36 @@
    "rows": [
     {
      "label": "Touchdown chances",
-     "pct": 41.8,
+     "pct": 42.1,
      "swing": 1.27
     },
     {
      "label": "Usage (targets, carries, QB attempts)",
-     "pct": 24.5,
-     "swing": 0.74
+     "pct": 24.1,
+     "swing": 0.73
     },
     {
      "label": "Efficiency (yards per play, catch rate)",
-     "pct": 11.5,
-     "swing": 0.35
+     "pct": 11.4,
+     "swing": 0.34
     },
     {
      "label": "Opponent defense",
-     "pct": 7.8,
+     "pct": 8.0,
      "swing": 0.24
     },
     {
      "label": "Interceptions",
-     "pct": 6.6,
+     "pct": 6.5,
      "swing": 0.2
     },
     {
-     "label": "Vegas total & spread",
-     "pct": 3.9,
+     "label": "Team's recent play volume",
+     "pct": 4.0,
      "swing": 0.12
     },
     {
-     "label": "Team's recent play volume",
+     "label": "Vegas total & spread",
      "pct": 3.9,
      "swing": 0.12
     },
@@ -135,22 +135,22 @@
    ]
   },
   "RB": {
-   "n": 50,
+   "n": 52,
    "rows": [
     {
      "label": "Usage (targets, carries, QB attempts)",
-     "pct": 54.0,
-     "swing": 3.3
+     "pct": 53.1,
+     "swing": 3.23
     },
     {
      "label": "Touchdown chances",
-     "pct": 20.9,
+     "pct": 21.0,
      "swing": 1.28
     },
     {
      "label": "Snap share",
-     "pct": 8.8,
-     "swing": 0.54
+     "pct": 9.6,
+     "swing": 0.59
     },
     {
      "label": "Efficiency (yards per play, catch rate)",
@@ -159,13 +159,13 @@
     },
     {
      "label": "Opponent defense",
-     "pct": 4.0,
-     "swing": 0.24
+     "pct": 3.8,
+     "swing": 0.23
     },
     {
      "label": "WOPR",
-     "pct": 2.6,
-     "swing": 0.16
+     "pct": 2.5,
+     "swing": 0.15
     },
     {
      "label": "Vegas total & spread",
@@ -174,7 +174,7 @@
     },
     {
      "label": "Quarterback change",
-     "pct": 1.6,
+     "pct": 1.7,
      "swing": 0.1
     },
     {
@@ -185,42 +185,42 @@
    ]
   },
   "WR": {
-   "n": 84,
+   "n": 82,
    "rows": [
     {
      "label": "Usage (targets, carries, QB attempts)",
-     "pct": 40.4,
-     "swing": 2.36
+     "pct": 40.3,
+     "swing": 2.4
     },
     {
      "label": "WOPR",
-     "pct": 17.3,
-     "swing": 1.01
+     "pct": 17.4,
+     "swing": 1.04
     },
     {
      "label": "Snap share",
-     "pct": 11.5,
-     "swing": 0.67
+     "pct": 11.3,
+     "swing": 0.68
     },
     {
      "label": "Touchdown chances",
-     "pct": 10.1,
-     "swing": 0.59
+     "pct": 10.3,
+     "swing": 0.61
     },
     {
      "label": "Efficiency (yards per play, catch rate)",
-     "pct": 7.0,
-     "swing": 0.41
+     "pct": 7.1,
+     "swing": 0.42
     },
     {
      "label": "Team's recent play volume",
      "pct": 4.7,
-     "swing": 0.27
+     "swing": 0.28
     },
     {
      "label": "Quarterback change",
-     "pct": 4.3,
-     "swing": 0.25
+     "pct": 4.4,
+     "swing": 0.26
     },
     {
      "label": "Vegas total & spread",
@@ -230,7 +230,7 @@
     {
      "label": "Opponent defense",
      "pct": 1.9,
-     "swing": 0.11
+     "swing": 0.12
     }
    ]
   },
@@ -239,47 +239,47 @@
    "rows": [
     {
      "label": "Usage (targets, carries, QB attempts)",
-     "pct": 48.2,
-     "swing": 2.27
-    },
-    {
-     "label": "Snap share",
-     "pct": 13.8,
-     "swing": 0.65
+     "pct": 49.3,
+     "swing": 2.32
     },
     {
      "label": "Touchdown chances",
-     "pct": 13.6,
-     "swing": 0.64
+     "pct": 14.5,
+     "swing": 0.68
+    },
+    {
+     "label": "Snap share",
+     "pct": 11.8,
+     "swing": 0.55
     },
     {
      "label": "WOPR",
-     "pct": 8.4,
+     "pct": 8.2,
      "swing": 0.39
     },
     {
      "label": "Quarterback change",
-     "pct": 4.5,
-     "swing": 0.21
+     "pct": 4.3,
+     "swing": 0.2
     },
     {
      "label": "Efficiency (yards per play, catch rate)",
-     "pct": 3.9,
-     "swing": 0.18
+     "pct": 4.0,
+     "swing": 0.19
     },
     {
      "label": "Team's recent play volume",
-     "pct": 3.4,
+     "pct": 3.5,
      "swing": 0.16
     },
     {
      "label": "Vegas total & spread",
-     "pct": 2.1,
-     "swing": 0.1
+     "pct": 2.3,
+     "swing": 0.11
     },
     {
      "label": "Opponent defense",
-     "pct": 2.1,
+     "pct": 2.2,
      "swing": 0.1
     }
    ]
@@ -288,22 +288,22 @@
  "margin": [
   {
    "label": "Offense ratings",
-   "pct": 29.5,
+   "pct": 29.4,
    "swing": 1.95
   },
   {
    "label": "Defense ratings",
-   "pct": 29.2,
-   "swing": 1.93
+   "pct": 29.0,
+   "swing": 1.92
   },
   {
    "label": "Quarterback quality & changes",
-   "pct": 24.1,
-   "swing": 1.59
+   "pct": 24.3,
+   "swing": 1.61
   },
   {
    "label": "Missing defensive regulars",
-   "pct": 9.9,
+   "pct": 9.8,
    "swing": 0.65
   },
   {
@@ -314,24 +314,24 @@
   {
    "label": "Wind",
    "pct": 3.4,
-   "swing": 0.22
+   "swing": 0.23
   }
  ],
  "total": [
   {
    "label": "Offense ratings (both)",
-   "pct": 30.7,
-   "swing": 2.1
+   "pct": 30.6,
+   "swing": 2.09
   },
   {
    "label": "Quarterback quality & changes",
-   "pct": 22.9,
-   "swing": 1.57
+   "pct": 23.1,
+   "swing": 1.58
   },
   {
    "label": "Weather & roof",
    "pct": 20.8,
-   "swing": 1.42
+   "swing": 1.43
   },
   {
    "label": "Missing defensive regulars",
@@ -340,8 +340,8 @@
   },
   {
    "label": "Defense ratings (both)",
-   "pct": 11.3,
-   "swing": 0.77
+   "pct": 11.4,
+   "swing": 0.78
   },
   {
    "label": "How often both teams pass",

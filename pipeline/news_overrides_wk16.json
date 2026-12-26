@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-25T10:20 ET",
+ "asof": "2026-12-26T09:40 ET",
  "source": "Seeded 2026-12-16 from week 15 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 16 reports.",
  "out": [
   "Jalen Hurts",
@@ -37,38 +37,29 @@
   "Davante Adams",
   "Darius Cooper",
   "Jake Ferguson",
-  "Zach Charbonnet"
+  "Zach Charbonnet",
+  "Mike Evans",
+  "Deebo Samuel Sr.",
+  "Bijan Robinson",
+  "Drake London",
+  "LeQuint Allen",
+  "Tre Harris",
+  "TreVeyon Henderson"
  ],
  "p_play": {
   "Dallas Goedert": 0.75,
   "Jawhar Jordan": 0.2,
   "Kendre Miller": 0.25,
   "Malik Willis": 1.0,
-  "TreVeyon Henderson": 0.35,
-  "Mike Evans": 0.35,
-  "Deebo Samuel Sr.": 0.3,
-  "Tre Harris": 0.35,
-  "Darren Waller": 0.2,
-  "Barion Brown": 0.15,
   "Quinshon Judkins": 0.95,
   "Darnell Mooney": 0.35,
   "Sione Vaki": 0.85,
   "Emari Demercado": 0.35,
-  "Jeremiyah Love": 0.35,
-  "Ollie Gordon II": 0.5,
-  "Drake London": 0.25,
-  "Amon-Ra St. Brown": 0.5,
-  "Carnell Tate": 0.3,
-  "LeQuint Allen": 0.3,
+  "Ollie Gordon II": 0.95,
+  "Amon-Ra St. Brown": 0.65,
   "Tutu Atwell": 0.9,
-  "Bijan Robinson": 0.4,
   "Jack Bech": 0.95,
-  "Kimani Vidal": 0.6,
   "Tyler Goodson": 0.85,
-  "Pat Freiermuth": 0.4,
-  "Michael Mayer": 0.35,
-  "Travis Hunter": 0.35,
-  "Jalen Coker": 0.5,
   "Isiah Pacheco": 0.6
  },
  "qb_start": {
@@ -106,34 +97,34 @@
  "team_notes": {
   "KC": "Mahomes, Rice and Downs full Friday (Yahoo Dec 18). RB Ott ill, missed Friday.",
   "SEA": "Charbonnet (concussion) ruled OUT (final report Dec 24). Emanuel Wilson leads (DK Network Dec 23); behind him only Velus Jones and practice-squad Mixon: lead_back 0.70.",
-  "LAC": "Hampton lead back. Tre Harris DNP Wed/Thu: 35%. Vidal back at practice (LP/LP): 60%.",
+  "LAC": "Tre Harris OUT; Vidal questionable (limited all week), Njoku questionable (full Friday) (chargers.com Dec 25).",
   "WAS": "Croskey-Merritt 12-17 carries a game Wk12-15 vs Ekeler 2-6 (pbp): lead_back 0.60. Antonio Williams limited Wednesday.",
   "GB": "Jacobs and Watson limited all week but no game status (packers.com Dec 24): both play. Cisse, Hadden, Oliver out.",
   "HOU": "Montgomery on season-ending IR; Marks starts (NBC Dec 22). J. Jordan used his third and last call-up and is back on the practice squad: 20% unless signed. Demercado special teams only.",
-  "SF": "Evans and Deebo DNP Wed and Thu (report Dec 24): 35% / 30% judgments. CMC, Keenan Allen, T. Williams rest days.",
-  "JAX": "Lawrence full in Wednesday's practice after Coen said he expected him to clear protocol (Fox Sports Dec 21): starts at Dallas. LeQuint Allen DNP Wednesday (50% judgment); Tuten and Rodriguez limited.",
-  "ATL": "Daniel Jones starts vs TB (Stefanski via AP Dec 22; Bleacher Report): qb_start Dalton removed, feed decides. Bijan DNP Wed and Thu (practice report Dec 24): 40% judgment. London limited Wed/Thu (concussion): 25%. Pitts limited.",
-  "DET": "St. Brown DNP Thursday (ribs); plays Monday Dec 28: 50% judgment. Pacheco limited, Vaki full Thursday.",
+  "SF": "Mike Evans and Deebo Samuel OUT (final report via Arrowhead Pride Dec 25); Puni and Lenoir out too.",
+  "JAX": "Lawrence cleared from the concussion protocol, starts at Dallas. LeQuint Allen OUT; Travis Hunter questionable (thumb) (SI Dec 26).",
+  "ATL": "Bijan Robinson and Drake London OUT (final report Dec 25, Bleacher Report). Brian Robinson Jr. had 11 carries behind Bijan in Week 15 (pbp). Daniel Jones starts. Pitts limited, no status.",
+  "DET": "St. Brown (broken rib) DNP Thursday, limited Friday, no status yet (final report Saturday); 'I want to be out there' (Heavy Dec 24): 65% judgment. Pacheco limited, Vaki full.",
   "CHI": "Loveland (knee) off the final report (LP/FP/FP) and plays, on a limited snap count (Ben Johnson via Yahoo Dec 23). Gordon, Hicks, Phillips, Z. Scott out. Wind 20 mph gusts 30 at 30F (FFBeacon and Covers agree).",
-  "MIA": "Willis starts again after his Week 15 return (Pitcher List Dec 22). Gordon (ankle) questionable (NBC Dec 22); Kaytron Allen and Wright split if he sits.",
+  "MIA": "Willis starts despite groin/core (Hafley via Heavy Dec 23) and was full all week with no status; Gordon full Thu/Fri, no status (chargers.com Dec 25).",
   "NO": "Barion Brown (knee) out, week to week (Underhill via FantasyPros Dec 15). Rattler starts.",
-  "DAL": "TE Jake Ferguson on season-ending IR (ESPN Dec 23). Goodson back at practice (LP/FP): 85%. Javonte Williams lead_back 0.70.",
+  "DAL": "Goodson questionable (knee); WR Camden Brown out (SI Dec 26). Javonte Williams lead_back 0.70.",
   "PHI": "McKee starts tonight: Milton out. Barkley (neck), Shipley (abdomen) and WR Darius Cooper ruled OUT on the final report (philadelphiaeagles.com Dec 23): Bigsby leads with Dillon behind (lead_back 0.65). Goedert full, off the report. Heavy rain (99%).",
   "CLE": "Boston (quad) expected to play Week 15 (NBC Dec 20). Judkins (concussion) missed Week 15.",
-  "NE": "DeVito (chest) limited Wednesday and started Week 15; Maye DNP. Stevenson 23 carries Wk15 (pbp). Henderson DNP Wednesday.",
-  "ARI": "Carson Beck starts vs. NO; Slovis (abdomen) day-to-day, will not start. Jeremiyah Love (ankle) may not be activated before his window closes (DK Network Dec 22): 35%.",
+  "NE": "DeVito (chest) and Stevenson (knee) questionable; Henderson OUT with illness; Maye out (patriots.com Dec 25).",
+  "ARI": "Carson Beck starts at NO (LaFleur via Arizona Sports Dec 22). Jeremiyah Love activated from IR Dec 24 (Schefter via Heavy); usage expected to be managed.",
   "TB": "Kameron Johnson carted off with a serious leg injury Week 15 (PFF Dec 20): out. Irving stepped away; Tucker 21 carries, 2 TDs.",
   "TEN": "Carnell Tate (ankle) ruled out by halftime Week 15 (PFF Dec 20): 50% is a judgment.",
   "IND": "TE Mallory to IR, Ogletree out (NFL.com Dec 19). McGowan and Dulin cleared.",
-  "MIN": "Mason and Jones split 8-8 in Week 15 and Jones outplayed him (FantasyFootballers Dec 21); Jones limited Tue/Wed, full Thu (report Dec 24): committee.",
-  "CIN": "Burrow (ribs, soreness) limited Tuesday; Chase Brown (ankle) and Perine (hip) both limited (bengals.com Dec 22). Brown 70% is a judgment.",
+  "MIN": "Aaron Jones off the report after limited Tue/Wed (FantasyFootballers Dec 24); splits with Mason: committee. Hockenson full Wednesday.",
+  "CIN": "Chase Brown questionable (ankle) but full Wednesday and 'I feel good about him' (Zac Taylor via ESPN Dec 24). Burrow limited all week (ribs), no status.",
   "CAR": "TE Waller doubtful, Franks out. T Ekwonu and G Lewis questionable (NFL.com Dec 18).",
   "NYG": "WR Mooney and T Mauigoa out; C Hudson on IR (NFL.com Dec 18). McCarthy starts.",
   "LV": "Bech (concussion/neck) inactive Week 15 after a limited Thursday; 60% is a judgment.",
   "DEN": "Coleman lead back: 24 of 30 RB carries Wk14-15 (pbp). Five defenders (DL Jones, Onyedim, Roach; Uwazurike, Skinner) missed practice with illness (ESPN Dec 23). McGlinchey questionable (full Thu).",
   "NYJ": "Allen 41 / Hall 24 carries over Wk14-15 (pbp): lead_back Allen 0.60.",
   "LA": "Davante Adams ruled out for Friday despite practicing Wednesday (ESPN Dec 23). Corum 27 carries to Williams 6 in Week 15 (pbp): lead_back 0.70.",
-  "PIT": "Will Howard makes his first NFL start; Rudolph (hamstring) ruled out (Pelissero via Steelers Depot Dec 21).",
+  "PIT": "Will Howard starts; Rudolph out (Grade 3 hamstring). Freiermuth questionable after missing all week; G McCormick out (Athlon Dec 26).",
   "BAL": "WR Devontez Walker to IR; Duvernay signed (NFLTradeRumors Dec 19). Brissett starts.",
   "BUF": "Beat CHI 34-28. Cook 20 carries for 115 (pbp)."
  },
@@ -145,7 +136,6 @@
   "Dont'e Thornton",
   "Cam Jurgens",
   "Monroe Freeling",
-  "Dylan Parham",
   "Andrew Vorhees",
   "Aaron Banks",
   "Jonah Jackson",
@@ -159,14 +149,15 @@
   "Tyrone Tracy Jr.",
   "Garrett Wilson",
   "Trevor Lawrence",
-  "Colston Loveland"
+  "Colston Loveland",
+  "Jeremiyah Love"
  ],
  "qb_uncertain": {
   "NE": {
    "starter": "Tommy DeVito",
    "backup": "Behren Morton",
    "p": 0.9,
-   "note": "Chest; questionable for Week 15 but expected to start (Boston.com Dec 19)"
+   "note": "Chest; questionable on the final report, limited all week, has started through it (patriots.com Dec 25)"
   }
  },
  "lead_back": {
@@ -239,5 +230,11 @@
   "NE",
   "MIN"
  ],
- "news_q": {}
+ "news_q": {
+  "Chase Brown": [
+   "expected",
+   "2026-12-24",
+   "Zac Taylor 'I feel good about him' via ESPN"
+  ]
+ }
 }
