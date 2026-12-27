@@ -2969,18 +2969,40 @@
    "gap": 3.6,
    "move": -2.0,
    "result": "away"
+  },
+  {
+   "week": 16,
+   "game_id": "2026_16_CIN_IND",
+   "market": "spread",
+   "model": -5.9,
+   "line_then": -7.5,
+   "close": -9.5,
+   "gap": 1.6,
+   "move": -2.0,
+   "result": "away"
+  },
+  {
+   "week": 16,
+   "game_id": "2026_16_CIN_IND",
+   "market": "total",
+   "model": 47.2,
+   "line_then": 51.5,
+   "close": 53.5,
+   "gap": -4.3,
+   "move": 2.0,
+   "result": "away"
   }
  ],
  "spread": {
-  "n": 101,
+  "n": 102,
   "toward": 33,
-  "away": 43,
+  "away": 44,
   "still": 25
  },
  "total": {
-  "n": 86,
+  "n": 87,
   "toward": 30,
-  "away": 33,
+  "away": 34,
   "still": 23
  }
 }

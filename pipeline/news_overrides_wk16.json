@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-26T09:40 ET",
+ "asof": "2026-12-26T19:20 ET",
  "source": "Seeded 2026-12-16 from week 15 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 16 reports.",
  "out": [
   "Jalen Hurts",
@@ -44,7 +44,9 @@
   "Drake London",
   "LeQuint Allen",
   "Tre Harris",
-  "TreVeyon Henderson"
+  "TreVeyon Henderson",
+  "Pat Freiermuth",
+  "Isaac Guerendo"
  ],
  "p_play": {
   "Dallas Goedert": 0.75,
@@ -53,7 +55,7 @@
   "Malik Willis": 1.0,
   "Quinshon Judkins": 0.95,
   "Darnell Mooney": 0.35,
-  "Sione Vaki": 0.85,
+  "Sione Vaki": 0.95,
   "Emari Demercado": 0.35,
   "Ollie Gordon II": 0.95,
   "Amon-Ra St. Brown": 0.65,
@@ -101,14 +103,14 @@
   "WAS": "Croskey-Merritt 12-17 carries a game Wk12-15 vs Ekeler 2-6 (pbp): lead_back 0.60. Antonio Williams limited Wednesday.",
   "GB": "Jacobs and Watson limited all week but no game status (packers.com Dec 24): both play. Cisse, Hadden, Oliver out.",
   "HOU": "Montgomery on season-ending IR; Marks starts (NBC Dec 22). J. Jordan used his third and last call-up and is back on the practice squad: 20% unless signed. Demercado special teams only.",
-  "SF": "Mike Evans and Deebo Samuel OUT (final report via Arrowhead Pride Dec 25); Puni and Lenoir out too.",
+  "SF": "Mike Evans and Deebo Samuel OUT (final report via Arrowhead Pride Dec 25); Puni and Lenoir out too. Sat Dec 26: Guerendo (pectoral) downgraded to OUT (NFL.com roundup Dec 26).",
   "JAX": "Lawrence cleared from the concussion protocol, starts at Dallas. LeQuint Allen OUT; Travis Hunter questionable (thumb) (SI Dec 26).",
   "ATL": "Bijan Robinson and Drake London OUT (final report Dec 25, Bleacher Report). Brian Robinson Jr. had 11 carries behind Bijan in Week 15 (pbp). Daniel Jones starts. Pitts limited, no status.",
-  "DET": "St. Brown (broken rib) DNP Thursday, limited Friday, no status yet (final report Saturday); 'I want to be out there' (Heavy Dec 24): 65% judgment. Pacheco limited, Vaki full.",
+  "DET": "St. Brown (broken rib) DNP Thursday, limited Friday, no status yet (final report Saturday); 'I want to be out there' (Heavy Dec 24): 65% judgment. Pacheco limited, Vaki full. Sat Dec 26 final report: St. Brown and Pacheco questionable, Vaki no designation (95%) (NFL.com roundup Dec 26).",
   "CHI": "Loveland (knee) off the final report (LP/FP/FP) and plays, on a limited snap count (Ben Johnson via Yahoo Dec 23). Gordon, Hicks, Phillips, Z. Scott out. Wind 20 mph gusts 30 at 30F (FFBeacon and Covers agree).",
   "MIA": "Willis starts despite groin/core (Hafley via Heavy Dec 23) and was full all week with no status; Gordon full Thu/Fri, no status (chargers.com Dec 25).",
   "NO": "Barion Brown (knee) out, week to week (Underhill via FantasyPros Dec 15). Rattler starts.",
-  "DAL": "Goodson questionable (knee); WR Camden Brown out (SI Dec 26). Javonte Williams lead_back 0.70.",
+  "DAL": "Goodson questionable (knee); WR Camden Brown out (SI Dec 26). Javonte Williams lead_back 0.70. Sat Dec 26: Goodson activated off IR (NFL.com roundup Dec 26).",
   "PHI": "McKee starts tonight: Milton out. Barkley (neck), Shipley (abdomen) and WR Darius Cooper ruled OUT on the final report (philadelphiaeagles.com Dec 23): Bigsby leads with Dillon behind (lead_back 0.65). Goedert full, off the report. Heavy rain (99%).",
   "CLE": "Boston (quad) expected to play Week 15 (NBC Dec 20). Judkins (concussion) missed Week 15.",
   "NE": "DeVito (chest) and Stevenson (knee) questionable; Henderson OUT with illness; Maye out (patriots.com Dec 25).",
@@ -124,7 +126,7 @@
   "DEN": "Coleman lead back: 24 of 30 RB carries Wk14-15 (pbp). Five defenders (DL Jones, Onyedim, Roach; Uwazurike, Skinner) missed practice with illness (ESPN Dec 23). McGlinchey questionable (full Thu).",
   "NYJ": "Allen 41 / Hall 24 carries over Wk14-15 (pbp): lead_back Allen 0.60.",
   "LA": "Davante Adams ruled out for Friday despite practicing Wednesday (ESPN Dec 23). Corum 27 carries to Williams 6 in Week 15 (pbp): lead_back 0.70.",
-  "PIT": "Will Howard starts; Rudolph out (Grade 3 hamstring). Freiermuth questionable after missing all week; G McCormick out (Athlon Dec 26).",
+  "PIT": "Will Howard starts; Rudolph out (Grade 3 hamstring). Freiermuth questionable after missing all week; G McCormick out (Athlon Dec 26). Sat Dec 26: Freiermuth downgraded to OUT (NFL.com roundup Dec 26); QB Cooper Rush signed off practice squad as backup.",
   "BAL": "WR Devontez Walker to IR; Duvernay signed (NFLTradeRumors Dec 19). Brissett starts.",
   "BUF": "Beat CHI 34-28. Cook 20 carries for 115 (pbp)."
  },

@@ -2,32 +2,32 @@
  "int": [
   {
    "label": "Passes broken up",
-   "pct": 21.8,
+   "pct": 22.0,
    "swing": 2.65
   },
   {
    "label": "Game script (spread)",
-   "pct": 18.2,
-   "swing": 2.21
+   "pct": 17.9,
+   "swing": 2.16
   },
   {
    "label": "Expected pass attempts",
-   "pct": 14.4,
-   "swing": 1.75
+   "pct": 14.1,
+   "swing": 1.69
   },
   {
    "label": "Throw depth",
-   "pct": 12.5,
+   "pct": 12.6,
    "swing": 1.51
   },
   {
    "label": "Opposing defense's INT rate",
-   "pct": 11.5,
+   "pct": 11.7,
    "swing": 1.4
   },
   {
    "label": "Interception-worthy throws",
-   "pct": 11.3,
+   "pct": 11.4,
    "swing": 1.37
   },
   {
@@ -42,35 +42,35 @@
   },
   {
    "label": "Wind",
-   "pct": 1.1,
+   "pct": 1.2,
    "swing": 0.14
   }
  ],
  "td": [
   {
    "label": "Target share",
-   "pct": 36.1,
-   "swing": 4.85
+   "pct": 36.0,
+   "swing": 4.82
   },
   {
    "label": "Team's implied points (Vegas)",
-   "pct": 26.1,
-   "swing": 3.51
+   "pct": 26.0,
+   "swing": 3.48
   },
   {
    "label": "Carry share",
-   "pct": 18.4,
-   "swing": 2.47
+   "pct": 18.5,
+   "swing": 2.48
   },
   {
    "label": "Team's run/pass TD split",
    "pct": 8.2,
-   "swing": 1.11
+   "swing": 1.1
   },
   {
    "label": "Past touchdown share",
    "pct": 4.6,
-   "swing": 0.62
+   "swing": 0.61
   },
   {
    "label": "Goal-line carries (inside the 10)",
@@ -94,17 +94,17 @@
    "rows": [
     {
      "label": "Touchdown chances",
-     "pct": 42.1,
-     "swing": 1.27
+     "pct": 41.8,
+     "swing": 1.25
     },
     {
      "label": "Usage (targets, carries, QB attempts)",
-     "pct": 24.1,
+     "pct": 24.3,
      "swing": 0.73
     },
     {
      "label": "Efficiency (yards per play, catch rate)",
-     "pct": 11.4,
+     "pct": 11.5,
      "swing": 0.34
     },
     {
@@ -114,18 +114,18 @@
     },
     {
      "label": "Interceptions",
-     "pct": 6.5,
-     "swing": 0.2
+     "pct": 6.4,
+     "swing": 0.19
     },
     {
      "label": "Team's recent play volume",
-     "pct": 4.0,
+     "pct": 4.1,
      "swing": 0.12
     },
     {
      "label": "Vegas total & spread",
-     "pct": 3.9,
-     "swing": 0.12
+     "pct": 3.8,
+     "swing": 0.11
     },
     {
      "label": "Quarterback change",
@@ -150,7 +150,7 @@
     {
      "label": "Snap share",
      "pct": 9.6,
-     "swing": 0.59
+     "swing": 0.58
     },
     {
      "label": "Efficiency (yards per play, catch rate)",
@@ -169,8 +169,8 @@
     },
     {
      "label": "Vegas total & spread",
-     "pct": 2.3,
-     "swing": 0.14
+     "pct": 2.2,
+     "swing": 0.13
     },
     {
      "label": "Quarterback change",
@@ -179,7 +179,7 @@
     },
     {
      "label": "Team's recent play volume",
-     "pct": 1.5,
+     "pct": 1.6,
      "swing": 0.09
     }
    ]
@@ -190,16 +190,16 @@
     {
      "label": "Usage (targets, carries, QB attempts)",
      "pct": 40.3,
-     "swing": 2.4
+     "swing": 2.39
     },
     {
      "label": "WOPR",
      "pct": 17.4,
-     "swing": 1.04
+     "swing": 1.03
     },
     {
      "label": "Snap share",
-     "pct": 11.3,
+     "pct": 11.4,
      "swing": 0.68
     },
     {
@@ -224,12 +224,12 @@
     },
     {
      "label": "Vegas total & spread",
-     "pct": 2.7,
-     "swing": 0.16
+     "pct": 2.5,
+     "swing": 0.15
     },
     {
      "label": "Opponent defense",
-     "pct": 1.9,
+     "pct": 2.0,
      "swing": 0.12
     }
    ]
@@ -239,17 +239,17 @@
    "rows": [
     {
      "label": "Usage (targets, carries, QB attempts)",
-     "pct": 49.3,
+     "pct": 49.2,
      "swing": 2.32
     },
     {
      "label": "Touchdown chances",
-     "pct": 14.5,
-     "swing": 0.68
+     "pct": 14.6,
+     "swing": 0.69
     },
     {
      "label": "Snap share",
-     "pct": 11.8,
+     "pct": 11.7,
      "swing": 0.55
     },
     {
@@ -273,13 +273,13 @@
      "swing": 0.16
     },
     {
-     "label": "Vegas total & spread",
-     "pct": 2.3,
-     "swing": 0.11
-    },
-    {
      "label": "Opponent defense",
      "pct": 2.2,
+     "swing": 0.1
+    },
+    {
+     "label": "Vegas total & spread",
+     "pct": 2.1,
      "swing": 0.1
     }
    ]
