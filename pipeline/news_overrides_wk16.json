@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-26T19:20 ET",
+ "asof": "2026-12-27T09:40 ET",
  "source": "Seeded 2026-12-16 from week 15 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 16 reports.",
  "out": [
   "Jalen Hurts",
@@ -46,23 +46,16 @@
   "Tre Harris",
   "TreVeyon Henderson",
   "Pat Freiermuth",
-  "Isaac Guerendo"
+  "Isaac Guerendo",
+  "Kendre Miller"
  ],
  "p_play": {
-  "Dallas Goedert": 0.75,
-  "Jawhar Jordan": 0.2,
-  "Kendre Miller": 0.25,
   "Malik Willis": 1.0,
   "Quinshon Judkins": 0.95,
-  "Darnell Mooney": 0.35,
   "Sione Vaki": 0.95,
-  "Emari Demercado": 0.35,
   "Ollie Gordon II": 0.95,
-  "Amon-Ra St. Brown": 0.65,
   "Tutu Atwell": 0.9,
-  "Jack Bech": 0.95,
-  "Tyler Goodson": 0.85,
-  "Isiah Pacheco": 0.6
+  "Jack Bech": 0.95
  },
  "qb_start": {
   "NYG": "J.J. McCarthy",
@@ -110,9 +103,9 @@
   "CHI": "Loveland (knee) off the final report (LP/FP/FP) and plays, on a limited snap count (Ben Johnson via Yahoo Dec 23). Gordon, Hicks, Phillips, Z. Scott out. Wind 20 mph gusts 30 at 30F (FFBeacon and Covers agree).",
   "MIA": "Willis starts despite groin/core (Hafley via Heavy Dec 23) and was full all week with no status; Gordon full Thu/Fri, no status (chargers.com Dec 25).",
   "NO": "Barion Brown (knee) out, week to week (Underhill via FantasyPros Dec 15). Rattler starts.",
-  "DAL": "Goodson questionable (knee); WR Camden Brown out (SI Dec 26). Javonte Williams lead_back 0.70. Sat Dec 26: Goodson activated off IR (NFL.com roundup Dec 26).",
+  "DAL": "Goodson questionable (knee); WR Camden Brown out (SI Dec 26). Javonte Williams lead_back 0.70. Sat Dec 26: Goodson activated off IR (NFL.com roundup Dec 26). Kendre Miller not elevated for SNF (PFR minor transactions Dec 26): out.",
   "PHI": "McKee starts tonight: Milton out. Barkley (neck), Shipley (abdomen) and WR Darius Cooper ruled OUT on the final report (philadelphiaeagles.com Dec 23): Bigsby leads with Dillon behind (lead_back 0.65). Goedert full, off the report. Heavy rain (99%).",
-  "CLE": "Boston (quad) expected to play Week 15 (NBC Dec 20). Judkins (concussion) missed Week 15.",
+  "CLE": "Judkins (concussion) off the final report; regains lead role, Sampson on passing downs (ESPN inactives watch Dec 27): lead_back 0.60.",
   "NE": "DeVito (chest) and Stevenson (knee) questionable; Henderson OUT with illness; Maye out (patriots.com Dec 25).",
   "ARI": "Carson Beck starts at NO (LaFleur via Arizona Sports Dec 22). Jeremiyah Love activated from IR Dec 24 (Schefter via Heavy); usage expected to be managed.",
   "TB": "Kameron Johnson carted off with a serious leg injury Week 15 (PFF Dec 20): out. Irving stepped away; Tucker 21 carries, 2 TDs.",
@@ -124,7 +117,7 @@
   "NYG": "WR Mooney and T Mauigoa out; C Hudson on IR (NFL.com Dec 18). McCarthy starts.",
   "LV": "Bech (concussion/neck) inactive Week 15 after a limited Thursday; 60% is a judgment.",
   "DEN": "Coleman lead back: 24 of 30 RB carries Wk14-15 (pbp). Five defenders (DL Jones, Onyedim, Roach; Uwazurike, Skinner) missed practice with illness (ESPN Dec 23). McGlinchey questionable (full Thu).",
-  "NYJ": "Allen 41 / Hall 24 carries over Wk14-15 (pbp): lead_back Allen 0.60.",
+  "NYJ": "Braelon Allen 27 touches Week 15 (Fantasy Footballers); lead_back 0.60 re-verified Dec 27.",
   "LA": "Davante Adams ruled out for Friday despite practicing Wednesday (ESPN Dec 23). Corum 27 carries to Williams 6 in Week 15 (pbp): lead_back 0.70.",
   "PIT": "Will Howard starts; Rudolph out (Grade 3 hamstring). Freiermuth questionable after missing all week; G McCormick out (Athlon Dec 26). Sat Dec 26: Freiermuth downgraded to OUT (NFL.com roundup Dec 26); QB Cooper Rush signed off practice squad as backup.",
   "BAL": "WR Devontez Walker to IR; Duvernay signed (NFLTradeRumors Dec 19). Brissett starts.",
@@ -218,6 +211,10 @@
   "PHI": [
    "Tank Bigsby",
    0.65
+  ],
+  "CLE": [
+   "Quinshon Judkins",
+   0.6
   ]
  },
  "committee": [
@@ -227,7 +224,6 @@
   "CHI",
   "HOU",
   "ARI",
-  "CLE",
   "MIA",
   "NE",
   "MIN"

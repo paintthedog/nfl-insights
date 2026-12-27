@@ -95,7 +95,7 @@
   "CAR": "TE Waller doubtful, Franks out. T Ekwonu and G Lewis questionable (NFL.com Dec 18).",
   "NYG": "WR Mooney and T Mauigoa out; C Hudson on IR (NFL.com Dec 18). McCarthy starts.",
   "LV": "Bech (concussion/neck) inactive Week 15 after a limited Thursday; 60% is a judgment.",
-  "DEN": "Coleman lead back: 14 of 16 RB carries Wk14, 18 Wk13 (pbp); Harvey 2 in Wk14.",
+  "DEN": "Coleman 10 carries vs Harvey 8 in Week 16, 10 vs 6 in Week 15 (pbp): lead_back trimmed 0.65 -> 0.55 Dec 27.",
   "NYJ": "Allen 29 / Hall 22 carries over Wk12 and Wk14 (pbp): lead_back Allen 0.55. Garrett Wilson healthy: 8 targets Wk14.",
   "LA": "Davante Adams (hamstring, IR since Week 6) designated to return; Rams hope to activate him for Christmas at SEA (Barshop via Yardbarker Dec 21). 50% is a judgment.",
   "PIT": "Will Howard makes his first NFL start; Rudolph (hamstring) ruled out (Pelissero via Steelers Depot Dec 21).",
@@ -128,7 +128,7 @@
  "lead_back": {
   "DEN": [
    "Jonah Coleman",
-   0.65
+   0.55
   ],
   "SF": [
    "Christian McCaffrey",
@@ -177,6 +177,10 @@
   "TB": [
    "Sean Tucker",
    0.6
+  ],
+  "CLE": [
+   "Quinshon Judkins",
+   0.6
   ]
  },
  "committee": [
@@ -186,7 +190,6 @@
   "CHI",
   "HOU",
   "ARI",
-  "CLE",
   "MIA",
   "NE",
   "MIN"
