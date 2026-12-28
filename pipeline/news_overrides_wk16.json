@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-27T09:40 ET",
+ "asof": "2026-12-28T09:30 ET",
  "source": "Seeded 2026-12-16 from week 15 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 16 reports.",
  "out": [
   "Jalen Hurts",
@@ -99,7 +99,7 @@
   "SF": "Mike Evans and Deebo Samuel OUT (final report via Arrowhead Pride Dec 25); Puni and Lenoir out too. Sat Dec 26: Guerendo (pectoral) downgraded to OUT (NFL.com roundup Dec 26).",
   "JAX": "Lawrence cleared from the concussion protocol, starts at Dallas. LeQuint Allen OUT; Travis Hunter questionable (thumb) (SI Dec 26).",
   "ATL": "Bijan Robinson and Drake London OUT (final report Dec 25, Bleacher Report). Brian Robinson Jr. had 11 carries behind Bijan in Week 15 (pbp). Daniel Jones starts. Pitts limited, no status.",
-  "DET": "St. Brown (broken rib) DNP Thursday, limited Friday, no status yet (final report Saturday); 'I want to be out there' (Heavy Dec 24): 65% judgment. Pacheco limited, Vaki full. Sat Dec 26 final report: St. Brown and Pacheco questionable, Vaki no designation (95%) (NFL.com roundup Dec 26).",
+  "DET": "St. Brown (broken rib) questionable; Campbell says it goes 'down to the wire' (Heavy Dec 28): news_q gtd. Pacheco questionable. Out: Blake Miller, Harper, Manu (Yahoo Dec 26).",
   "CHI": "Loveland (knee) off the final report (LP/FP/FP) and plays, on a limited snap count (Ben Johnson via Yahoo Dec 23). Gordon, Hicks, Phillips, Z. Scott out. Wind 20 mph gusts 30 at 30F (FFBeacon and Covers agree).",
   "MIA": "Willis starts despite groin/core (Hafley via Heavy Dec 23) and was full all week with no status; Gordon full Thu/Fri, no status (chargers.com Dec 25).",
   "NO": "Barion Brown (knee) out, week to week (Underhill via FantasyPros Dec 15). Rattler starts.",
@@ -114,7 +114,7 @@
   "MIN": "Aaron Jones off the report after limited Tue/Wed (FantasyFootballers Dec 24); splits with Mason: committee. Hockenson full Wednesday.",
   "CIN": "Chase Brown questionable (ankle) but full Wednesday and 'I feel good about him' (Zac Taylor via ESPN Dec 24). Burrow limited all week (ribs), no status.",
   "CAR": "TE Waller doubtful, Franks out. T Ekwonu and G Lewis questionable (NFL.com Dec 18).",
-  "NYG": "WR Mooney and T Mauigoa out; C Hudson on IR (NFL.com Dec 18). McCarthy starts.",
+  "NYG": "CBs Adebo and Banks ruled out (Heavy Dec 28). McCarthy starts.",
   "LV": "Bech (concussion/neck) inactive Week 15 after a limited Thursday; 60% is a judgment.",
   "DEN": "Coleman lead back: 24 of 30 RB carries Wk14-15 (pbp). Five defenders (DL Jones, Onyedim, Roach; Uwazurike, Skinner) missed practice with illness (ESPN Dec 23). McGlinchey questionable (full Thu).",
   "NYJ": "Braelon Allen 27 touches Week 15 (Fantasy Footballers); lead_back 0.60 re-verified Dec 27.",
@@ -233,6 +233,11 @@
    "expected",
    "2026-12-24",
    "Zac Taylor 'I feel good about him' via ESPN"
+  ],
+  "Amon-Ra St. Brown": [
+   "gtd",
+   "2026-12-28",
+   "Campbell: decision 'down to the wire' (Heavy Dec 28)"
   ]
  }
 }
