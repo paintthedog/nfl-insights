@@ -55,5 +55,5 @@ week,type,game_id,subject,market,side,line,price,model_p,legs,placed_at,market_s
 16,Control: random,2026_16_CAR_PIT,CAR@PIT,game_total,Over,42.5,1.87,0.518,,2026-12-27T14:19Z,nflverse,loss,22.0,,-1.0,,0.0
 16,Control: random,2026_16_TEN_LV,TEN@LV,game_total,Under,51.5,1.98,0.6211,,2026-12-27T14:19Z,nflverse,win,26.0,,0.98,,-1.0
 16,Control: random,2026_16_JAX_DAL,JAX@DAL,game_total,Under,55.5,1.862,0.6821,,2026-12-27T14:19Z,nflverse,win,54.0,,0.8620000000000001,,-2.0
-16,Trend unders: prime time,2026_16_NYG_DET,NYG@DET,game_total,Under,50.5,1.926,0.563,,2026-12-28T14:21Z,nflverse,pending,,,0.0,,
-16,Control: random,2026_16_NYG_DET,NYG@DET,game_total,Under,50.5,1.926,0.4551,,2026-12-28T14:21Z,nflverse,pending,,,0.0,,
+16,Trend unders: prime time,2026_16_NYG_DET,NYG@DET,game_total,Under,50.5,1.926,0.563,,2026-12-28T14:21Z,nflverse,win,27.0,,0.9259999999999999,,0.0
+16,Control: random,2026_16_NYG_DET,NYG@DET,game_total,Under,50.5,1.926,0.4551,,2026-12-28T14:21Z,nflverse,win,27.0,,0.9259999999999999,,0.0
