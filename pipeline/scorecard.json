@@ -1,5 +1,5 @@
 {
- "asof": "Dec 30, 2026",
+ "asof": "Dec 31, 2026",
  "weeks": [
   4,
   5,
@@ -182,7 +182,7 @@
    "n": 2675,
    "below": 0.113,
    "above": 0.094,
-   "mid": 0.485
+   "mid": 0.486
   },
   {
    "stat": "Receptions",
@@ -209,17 +209,17 @@
  "probs": [
   {
    "mkt": "Anytime TD",
-   "n": 3098,
+   "n": 3099,
    "said": 0.203,
    "hap": 0.226,
-   "brier": 0.1556,
-   "brier_dk": 0.1547,
+   "brier": 0.1555,
+   "brier_dk": 0.1545,
    "brier_coin": null,
    "buckets": [
     {
      "lo": 0.0,
      "hi": 0.1,
-     "n": 806,
+     "n": 807,
      "said": 0.065,
      "hap": 0.103
     },
@@ -527,11 +527,11 @@
    "fp_bias": 0.07,
    "below": 0.12,
    "above": 0.116,
-   "td_said": 52.5,
+   "td_said": 52.6,
    "td_hap": 58,
-   "td_n": 250,
-   "td_brier": 0.1574,
-   "td_brier_dk": 0.1592,
+   "td_n": 251,
+   "td_brier": 0.1568,
+   "td_brier_dk": 0.1586,
    "margin_model": 11.8,
    "margin_line": 10.1,
    "n_games": 14,
@@ -810,7 +810,7 @@
     },
     {
      "pred": "Player scores a TD",
-     "n": 3098,
+     "n": 3099,
      "need": 100,
      "said": 0.203,
      "hap": 0.226,
@@ -948,9 +948,9 @@
       "n": 249,
       "proj": 3.3,
       "act": 3.2,
-      "mae": 1.62,
+      "mae": 1.61,
       "bias": -0.18,
-      "inside": 0.806,
+      "inside": 0.808,
       "n_range": 252,
       "above": 0.088,
       "verdict": "About right"
@@ -1035,16 +1035,16 @@
      },
      {
       "pred": "Player scores a TD",
-      "n": 250,
+      "n": 251,
       "need": 100,
       "said": 0.21,
-      "hap": 0.232,
+      "hap": 0.231,
       "right": null,
       "n_side": null,
       "top": {
-       "n": 50,
-       "said": 0.403,
-       "hap": 0.46
+       "n": 51,
+       "said": 0.401,
+       "hap": 0.471
       },
       "verdict": "About right"
      },
@@ -1105,10 +1105,10 @@
       "proj": 3.1,
       "act": 3.0,
       "mae": 1.72,
-      "bias": -0.13,
-      "inside": 0.766,
+      "bias": -0.12,
+      "inside": 0.765,
       "n_range": 254,
-      "above": 0.094,
+      "above": 0.095,
       "verdict": "About right"
      },
      {
@@ -2493,7 +2493,7 @@
   {
    "name": "Touchdown chances",
    "label": "Lean found",
-   "text": "About as accurate as DraftKings over 3098 priced players. Overall it runs low: players scored more often than it said."
+   "text": "About as accurate as DraftKings over 3099 priced players. Overall it runs low: players scored more often than it said."
   },
   {
    "name": "Floors and ceilings",

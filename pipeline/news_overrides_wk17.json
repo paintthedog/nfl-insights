@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-30T09:45 ET",
+ "asof": "2026-12-31T09:30 ET",
  "source": "Seeded 2026-12-23 from week 16 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 17 reports.",
  "out": [
   "Jalen Hurts",
@@ -34,7 +34,8 @@
   "Mason Rudolph",
   "Jake Ferguson",
   "Kyle Monangai",
-  "Malik Willis"
+  "Malik Willis",
+  "Michael Mayer"
  ],
  "p_play": {},
  "qb_start": {
@@ -70,32 +71,32 @@
  ],
  "team_notes": {
   "KC": "Mahomes, Rice and Downs full Friday (Yahoo Dec 18). RB Ott ill, missed Friday.",
-  "SEA": "Charbonnet (concussion) missed Week 16; Macdonald 'hopeful' he plays Week 17 (Yahoo Dec 29). E. Wilson 24 carries in Week 16. Wilson 0.5 kept until Charbonnet's status is known.",
+  "SEA": "Charbonnet (concussion) practicing in full (NBC Dec 30); led SEA 23/18/15 carries vs E. Wilson 14/10/9 in Weeks 13-15 (pbp): lead_back Charbonnet 0.6.",
   "LAC": "Hampton 23 of 27 RB carries Week 16 (pbp); 'locked-in bellcow' (Yahoo Dec 29). Tre Harris (back) limited Tuesday (NFL.com Dec 29): status from the week's reports.",
   "WAS": "Croskey-Merritt 23 of 29 RB carries Week 16 (pbp): lead_back 0.7.",
   "GB": "Jacobs back at practice Friday with no game status (NFL.com Dec 18). WR Skyy Moore and G Banks questionable.",
   "HOU": "Woody Marks (ankle) left Week 16 after leading early (PFF Dec 27); status from the week's reports. Dell abdomen.",
   "SF": "Evans: Achilles tendonitis, 'same as how it's been'; Deebo: nothing new structurally in the shoulder; both re-evaluated through the week (Shanahan Dec 18). K. Allen would gain if either sits.",
   "JAX": "Lawrence back. Tuten 15 carries / Dobbins 13 in Week 16 (NBC Dec 28): lead_back Tuten trimmed to 0.55.",
-  "ATL": "Daniel Jones starts. Stefanski Dec 28: Bijan (knee) and London (concussion) play Week 17 'if healthy' (Yahoo Dec 29); status from the week's reports.",
-  "DET": "Gibbs (hip contusion) played through it MNF, 94 rush yds. Sewell needs knee surgery (out). Pacheco inactive Week 16: status from the week's reports.",
+  "ATL": "Daniel Jones starts. Bijan (knee) full practice (NBC Dec 30), had 23 of 34 RB carries in Week 15: lead_back 0.7. London limited, trending toward clearing concussion protocol (SI Dec 30).",
+  "DET": "Gibbs (hip bone bruise) expects to play (SI Dec 30). Pacheco practicing in full (NBC Dec 30). Sewell out (knee surgery).",
   "CHI": "Monangai sprained knee, expected to miss multiple weeks (ESPN Dec 28): Swift lead_back 0.7, R. Johnson/Ahmed behind him.",
   "MIA": "Willis shut down for the season, core-muscle surgery ahead (AP source Dec 29; Hafley Dec 28 'sore'): McCord starts, Brady Cook backup.",
   "DAL": "CeeDee Lamb in the concussion protocol after Week 16 (NBC Dec 28): status from the week's reports. Ferguson out for the season. J. Williams 11 / Goodson 7 carries Week 16 (pbp): lead_back 0.6.",
   "PHI": "McKee started Week 16; Milton shut down for the season (high ankle, therx Dec 23): McKee expected to finish the year. Barkley on IR.",
   "CLE": "Judkins 9 / Sampson 8 / R. Sanders 1 carries Week 16 (pbp): lead_back 0.55.",
-  "NE": "Maye (fibula) won't practice this week (Vrabel Dec 28): DeVito starts. Henderson (illness, IR) may be activated this week.",
+  "NE": "Maye (fibula) out: DeVito starts. Henderson (illness) DNP Wednesday (NBC Dec 30). Stevenson limited.",
   "ARI": "LaFleur confirmed Carson Beck starts Week 17 vs LV (NBC/RotoWire Dec 28) despite 3 INTs at NO. Slovis (abdomen) out of the picture.",
   "TB": "Irving not expected to play again this season (ESPN Dec 28). Tucker 30 carries for 125 in Week 16: lead_back 0.7.",
   "TEN": "Carnell Tate (ankle) ruled out by halftime Week 15 (PFF Dec 20): 50% is a judgment.",
   "IND": "TE Mallory to IR, Ogletree out (NFL.com Dec 19). McGowan and Dulin cleared.",
   "MIN": "Mason has led the backfield 57-46 in carries over Weeks 11-15 (pbp) but split 8-8 with Jones in Week 15, when Jones outplayed him (NBC Dec 21): lead_back Mason 0.55. Hockenson played through chest/illness.",
-  "CIN": "Chase Brown (ankle) expected to play Thursday vs BAL (Rapoport Dec 27). Perine 20 carries 137 in Week 16.",
+  "CIN": "Chase Brown and Perine practicing in full, no designation for Thursday (SI Dec 30).",
   "CAR": "TE Waller doubtful, Franks out. T Ekwonu and G Lewis questionable (NFL.com Dec 18).",
   "NYG": "McCarthy fractured his throwing thumb, out 'a couple of weeks, a few weeks' (Harbaugh via giants.com Dec 29; NFL.com Dec 29): Jameis Winston starts at Dallas. Mooney and T Mauigoa out.",
-  "LV": "Mike Washington Jr. ruled out Week 16 with a concussion (NFL.com Dec 27); Jeanty 19 carries 101 yds.",
+  "LV": "TE Michael Mayer to IR, season over (NBC/SI Dec 30). WR Nailor DNP Wednesday, reason not reported.",
   "DEN": "Coleman 10 carries vs Harvey 8 in Week 16, 10 vs 6 in Week 15 (pbp): lead_back trimmed 0.65 -> 0.55 Dec 27.",
-  "NYJ": "Geno Smith (knee, MCL concern): Glenn 'if he's ready to go, he'll be our guy. If not, Cade' (Newsweek/AP Dec 28-29). Klubnik 18/27 260 2 TD in relief: 85% judgment kept. Allen lead_back 0.55.",
+  "NYJ": "Geno Smith (low-grade MCL sprain) limited Wednesday; Glenn: starts if ready (AP Dec 30). Geno 65% judgment, Klubnik otherwise. Allen lead_back 0.55.",
   "LA": "Davante Adams (hamstring, IR window open): McVay 'less likely than likely' to play at TB (NFL.com Dec 28). Not in the pool.",
   "PIT": "Drew Allar starts Week 17 after Howard's 4 INTs (McCarthy via NBC Dec 27; ESPN Dec 28). Warren/Dowdle near-even split (52/48 snaps).",
   "BAL": "WR Devontez Walker to IR; Duvernay signed (NFLTradeRumors Dec 19). Brissett starts.",
@@ -120,14 +121,16 @@
   "Jacory Croskey-Merritt",
   "Tee Higgins",
   "Tyrone Tracy Jr.",
-  "Garrett Wilson"
+  "Garrett Wilson",
+  "Zach Charbonnet",
+  "Bijan Robinson"
  ],
  "qb_uncertain": {
   "NYJ": {
-   "starter": "Cade Klubnik",
-   "backup": "Geno Smith",
-   "p": 0.85,
-   "note": "Geno Smith MCL sprain suspected, tests pending; Klubnik likely starts (Rapoport via SI Dec 28; ESPN Dec 28)"
+   "starter": "Geno Smith",
+   "backup": "Cade Klubnik",
+   "p": 0.65,
+   "note": "Geno Smith low-grade MCL sprain, limited Wednesday walkthrough; Glenn: 'If Geno's ready to play, he'll be playing' (AP Dec 30; NBC Dec 30). Klubnik starts if not."
   }
  },
  "lead_back": {
@@ -148,8 +151,8 @@
    0.75
   ],
   "SEA": [
-   "Emanuel Wilson",
-   0.5
+   "Zach Charbonnet",
+   0.6
   ],
   "WAS": [
    "Jacory Croskey-Merritt",
@@ -190,6 +193,10 @@
   "CHI": [
    "D'Andre Swift",
    0.7
+  ],
+  "ATL": [
+   "Bijan Robinson",
+   0.7
   ]
  },
  "committee": [
@@ -202,11 +209,5 @@
   "NE",
   "MIN"
  ],
- "news_q": {
-  "Chase Brown": [
-   "expected",
-   "2026-12-27",
-   "Rapoport via CBS/RotoWire Dec 27: expected to go Thursday"
-  ]
- }
+ "news_q": {}
 }
