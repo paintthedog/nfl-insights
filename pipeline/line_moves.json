@@ -3233,6 +3233,28 @@
    "gap": 1.4,
    "move": 1.0,
    "result": "toward"
+  },
+  {
+   "week": 17,
+   "game_id": "2026_17_BAL_CIN",
+   "market": "spread",
+   "model": 6.8,
+   "line_then": 7.0,
+   "close": 11.5,
+   "gap": -0.2,
+   "move": 4.5,
+   "result": "no gap"
+  },
+  {
+   "week": 17,
+   "game_id": "2026_17_BAL_CIN",
+   "market": "total",
+   "model": 46.4,
+   "line_then": 50.5,
+   "close": 51.5,
+   "gap": -4.1,
+   "move": 1.0,
+   "result": "away"
   }
  ],
  "spread": {
@@ -3242,9 +3264,9 @@
   "still": 27
  },
  "total": {
-  "n": 95,
+  "n": 96,
   "toward": 31,
-  "away": 40,
+  "away": 41,
   "still": 24
  }
 }

@@ -1,5 +1,5 @@
 {
- "asof": "Dec 31, 2026",
+ "asof": "Jan 1, 2027",
  "weeks": [
   4,
   5,
@@ -13,7 +13,8 @@
   13,
   14,
   15,
-  16
+  16,
+  17
  ],
  "snap_weeks": [
   7,
@@ -25,9 +26,10 @@
   13,
   14,
   15,
-  16
+  16,
+  17
  ],
- "n_games": 147,
+ "n_games": 148,
  "vs_lines": [
   {
    "stat": "Receptions",
@@ -79,43 +81,43 @@
  "averages": [
   {
    "stat": "Passing yards",
-   "n": 291,
+   "n": 293,
    "proj": 221.4,
-   "act": 222.7,
-   "bias": 1.36,
-   "mae": 60.3,
+   "act": 223.7,
+   "bias": 2.32,
+   "mae": 60.85,
    "n_line": 0,
    "mae_model_l": null,
    "mae_dk": null
   },
   {
    "stat": "Rushing yards",
-   "n": 1519,
+   "n": 1528,
    "proj": 20.8,
-   "act": 20.9,
-   "bias": 0.14,
-   "mae": 13.1,
+   "act": 21.0,
+   "bias": 0.15,
+   "mae": 13.12,
    "n_line": 0,
    "mae_model_l": null,
    "mae_dk": null
   },
   {
    "stat": "Carries",
-   "n": 1118,
+   "n": 1125,
    "proj": 6.3,
    "act": 6.5,
-   "bias": 0.2,
-   "mae": 2.73,
+   "bias": 0.19,
+   "mae": 2.72,
    "n_line": 0,
    "mae_model_l": null,
    "mae_dk": null
   },
   {
    "stat": "Targets",
-   "n": 2639,
+   "n": 2657,
    "proj": 3.2,
-   "act": 3.1,
-   "bias": -0.09,
+   "act": 3.2,
+   "bias": -0.08,
    "mae": 1.68,
    "n_line": 0,
    "mae_model_l": null,
@@ -123,10 +125,10 @@
   },
   {
    "stat": "Receptions",
-   "n": 2577,
+   "n": 2595,
    "proj": 2.2,
    "act": 2.1,
-   "bias": -0.05,
+   "bias": -0.04,
    "mae": 1.31,
    "n_line": 117,
    "mae_model_l": 1.5,
@@ -134,21 +136,21 @@
   },
   {
    "stat": "Receiving yards",
-   "n": 2675,
+   "n": 2693,
    "proj": 22.8,
-   "act": 23.6,
-   "bias": 0.81,
-   "mae": 16.85,
+   "act": 23.7,
+   "bias": 0.91,
+   "mae": 16.89,
    "n_line": 0,
    "mae_model_l": null,
    "mae_dk": null
   },
   {
    "stat": "Fantasy points (PPR)",
-   "n": 2980,
+   "n": 3000,
    "proj": 7.7,
    "act": 7.7,
-   "bias": -0.0,
+   "bias": 0.02,
    "mae": 4.37,
    "n_line": 0,
    "mae_model_l": null,
@@ -158,114 +160,114 @@
  "ranges": [
   {
    "stat": "Passing yards",
-   "n": 291,
+   "n": 293,
    "below": 0.096,
-   "above": 0.082,
-   "mid": 0.495
+   "above": 0.089,
+   "mid": 0.491
   },
   {
    "stat": "Rushing yards",
-   "n": 1591,
+   "n": 1601,
    "below": 0.093,
-   "above": 0.114,
+   "above": 0.115,
    "mid": 0.5
   },
   {
    "stat": "Carries",
-   "n": 1590,
+   "n": 1600,
    "below": 0.061,
    "above": 0.1,
    "mid": 0.55
   },
   {
    "stat": "Targets",
-   "n": 2675,
+   "n": 2693,
    "below": 0.113,
-   "above": 0.094,
-   "mid": 0.486
+   "above": 0.095,
+   "mid": 0.485
   },
   {
    "stat": "Receptions",
-   "n": 2675,
-   "below": 0.104,
-   "above": 0.095,
+   "n": 2693,
+   "below": 0.103,
+   "above": 0.096,
    "mid": 0.494
   },
   {
    "stat": "Receiving yards",
-   "n": 2675,
-   "below": 0.12,
-   "above": 0.115,
+   "n": 2693,
+   "below": 0.119,
+   "above": 0.116,
    "mid": 0.453
   },
   {
    "stat": "Fantasy points (PPR)",
-   "n": 2980,
-   "below": 0.122,
+   "n": 3000,
+   "below": 0.121,
    "above": 0.114,
-   "mid": 0.474
+   "mid": 0.473
   }
  ],
  "probs": [
   {
    "mkt": "Anytime TD",
-   "n": 3099,
+   "n": 3117,
    "said": 0.203,
    "hap": 0.226,
-   "brier": 0.1555,
+   "brier": 0.1553,
    "brier_dk": 0.1545,
    "brier_coin": null,
    "buckets": [
     {
      "lo": 0.0,
      "hi": 0.1,
-     "n": 807,
+     "n": 812,
      "said": 0.065,
-     "hap": 0.103
+     "hap": 0.102
     },
     {
      "lo": 0.1,
      "hi": 0.2,
-     "n": 1025,
+     "n": 1031,
      "said": 0.146,
      "hap": 0.157
     },
     {
      "lo": 0.2,
      "hi": 0.3,
-     "n": 614,
+     "n": 615,
      "said": 0.247,
-     "hap": 0.261
+     "hap": 0.26
     },
     {
      "lo": 0.3,
      "hi": 0.4,
-     "n": 330,
+     "n": 333,
      "said": 0.343,
-     "hap": 0.358
+     "hap": 0.354
     },
     {
      "lo": 0.4,
      "hi": 0.5,
-     "n": 177,
+     "n": 179,
      "said": 0.444,
      "hap": 0.48
     },
     {
      "lo": 0.5,
      "hi": 1,
-     "n": 146,
+     "n": 147,
      "said": 0.577,
-     "hap": 0.637
+     "hap": 0.639
     }
    ]
   },
   {
    "mkt": "QB throws an interception",
-   "n": 287,
+   "n": 289,
    "said": 0.507,
-   "hap": 0.544,
-   "brier": 0.2476,
+   "hap": 0.54,
+   "brier": 0.2477,
    "brier_dk": null,
    "brier_coin": null,
    "buckets": [
@@ -279,16 +281,16 @@
     {
      "lo": 0.4,
      "hi": 0.5,
-     "n": 113,
+     "n": 114,
      "said": 0.464,
-     "hap": 0.487
+     "hap": 0.482
     },
     {
      "lo": 0.5,
      "hi": 0.6,
-     "n": 129,
-     "said": 0.534,
-     "hap": 0.605
+     "n": 130,
+     "said": 0.535,
+     "hap": 0.6
     },
     {
      "lo": 0.6,
@@ -301,19 +303,19 @@
   },
   {
    "mkt": "Spread: home team covers",
-   "n": 145,
+   "n": 146,
    "said": 0.485,
-   "hap": 0.51,
-   "brier": 0.2506,
+   "hap": 0.507,
+   "brier": 0.2505,
    "brier_dk": null,
    "brier_coin": 0.25,
    "buckets": [
     {
      "lo": 0.45,
      "hi": 0.5,
-     "n": 144,
+     "n": 145,
      "said": 0.485,
-     "hap": 0.514
+     "hap": 0.51
     },
     {
      "lo": 0.5,
@@ -326,10 +328,10 @@
   },
   {
    "mkt": "Game goes over the total",
-   "n": 147,
+   "n": 148,
    "said": 0.493,
-   "hap": 0.517,
-   "brier": 0.2502,
+   "hap": 0.52,
+   "brier": 0.2504,
    "brier_dk": null,
    "brier_coin": 0.25,
    "buckets": [
@@ -343,9 +345,9 @@
     {
      "lo": 0.45,
      "hi": 0.5,
-     "n": 90,
+     "n": 91,
      "said": 0.482,
-     "hap": 0.522
+     "hap": 0.527
     },
     {
      "lo": 0.5,
@@ -358,10 +360,10 @@
   },
   {
    "mkt": "Model's favorite wins",
-   "n": 147,
-   "said": 0.67,
-   "hap": 0.718,
-   "brier": 0.1947,
+   "n": 148,
+   "said": 0.671,
+   "hap": 0.72,
+   "brier": 0.1936,
    "brier_dk": null,
    "brier_coin": null,
    "buckets": [
@@ -389,9 +391,9 @@
     {
      "lo": 0.8,
      "hi": 1,
-     "n": 16,
-     "said": 0.862,
-     "hap": 0.938
+     "n": 17,
+     "said": 0.86,
+     "hap": 0.941
     }
    ]
   }
@@ -399,11 +401,11 @@
  "three_way": [
   {
    "name": "Game margin",
-   "n": 147,
+   "n": 148,
    "unit": "average miss in points",
-   "market": 9.18,
-   "model": 9.44,
-   "blend": 9.2,
+   "market": 9.15,
+   "model": 9.39,
+   "blend": 9.17,
    "best": "market",
    "weeks": [
     7,
@@ -415,16 +417,17 @@
     13,
     14,
     15,
-    16
+    16,
+    17
    ]
   },
   {
    "name": "Game total",
-   "n": 147,
+   "n": 148,
    "unit": "average miss in points",
-   "market": 10.38,
-   "model": 10.83,
-   "blend": 10.38,
+   "market": 10.42,
+   "model": 10.87,
+   "blend": 10.42,
    "best": "market",
    "weeks": [
     7,
@@ -436,7 +439,8 @@
     13,
     14,
     15,
-    16
+    16,
+    17
    ]
   },
   {
@@ -455,22 +459,20 @@
   }
  ],
  "games": {
-  "n": 147,
-  "margin_model": 9.44,
-  "margin_line": 9.18,
-  "total_model": 10.83,
-  "total_line": 10.38,
-  "total_bias_model": 0.59,
-  "total_bias_line": -0.6
+  "n": 148,
+  "margin_model": 9.39,
+  "margin_line": 9.15,
+  "total_model": 10.87,
+  "total_line": 10.42,
+  "total_bias_model": 0.46,
+  "total_bias_line": -0.7
  },
  "no_shows": {
-  "n": 1767,
+  "n": 1779,
   "missed": 14,
   "rate": 0.008,
-  "week": 16,
-  "names": [
-   "Chase Brown (CIN RB, 16.7)"
-  ]
+  "week": 17,
+  "names": []
  },
  "by_week": [
   {
@@ -680,6 +682,22 @@
    "margin_line": 7.8,
    "n_games": 16,
    "snapshot": true
+  },
+  {
+   "week": 17,
+   "fp_mae": 5.47,
+   "fp_bias": 3.47,
+   "below": 0.028,
+   "above": 0.2,
+   "td_said": 4.1,
+   "td_hap": 3,
+   "td_n": 18,
+   "td_brier": 0.1108,
+   "td_brier_dk": null,
+   "margin_model": 2.4,
+   "margin_line": 4.5,
+   "n_games": 1,
+   "snapshot": true
   }
  ],
  "accuracy": {
@@ -696,98 +714,99 @@
    13,
    14,
    15,
-   16
+   16,
+   17
   ],
   "all": {
    "stats": [
     {
      "stat": "Receptions",
      "unit": "catches",
-     "n": 2577,
+     "n": 2595,
      "proj": 2.2,
      "act": 2.1,
      "mae": 1.31,
-     "bias": -0.05,
+     "bias": -0.04,
      "inside": 0.801,
-     "n_range": 2675,
-     "above": 0.095,
+     "n_range": 2693,
+     "above": 0.096,
      "verdict": "About right"
     },
     {
      "stat": "Targets",
      "unit": "targets",
-     "n": 2639,
+     "n": 2657,
      "proj": 3.2,
-     "act": 3.1,
+     "act": 3.2,
      "mae": 1.68,
-     "bias": -0.09,
+     "bias": -0.08,
      "inside": 0.792,
-     "n_range": 2675,
-     "above": 0.094,
+     "n_range": 2693,
+     "above": 0.095,
      "verdict": "About right"
     },
     {
      "stat": "Receiving yards",
      "unit": "yds",
-     "n": 2675,
+     "n": 2693,
      "proj": 22.8,
-     "act": 23.6,
-     "mae": 16.85,
-     "bias": 0.81,
+     "act": 23.7,
+     "mae": 16.89,
+     "bias": 0.91,
      "inside": 0.765,
-     "n_range": 2675,
-     "above": 0.115,
+     "n_range": 2693,
+     "above": 0.116,
      "verdict": "About right"
     },
     {
      "stat": "Rushing yards",
      "unit": "yds",
-     "n": 1519,
+     "n": 1528,
      "proj": 20.8,
-     "act": 20.9,
-     "mae": 13.1,
-     "bias": 0.14,
+     "act": 21.0,
+     "mae": 13.12,
+     "bias": 0.15,
      "inside": 0.793,
-     "n_range": 1591,
-     "above": 0.114,
+     "n_range": 1601,
+     "above": 0.115,
      "verdict": "About right"
     },
     {
      "stat": "Carries",
      "unit": "carries",
-     "n": 1118,
+     "n": 1125,
      "proj": 6.3,
      "act": 6.5,
-     "mae": 2.73,
-     "bias": 0.2,
+     "mae": 2.72,
+     "bias": 0.19,
      "inside": 0.839,
-     "n_range": 1590,
+     "n_range": 1600,
      "above": 0.1,
      "verdict": "About right"
     },
     {
      "stat": "Passing yards",
      "unit": "yds",
-     "n": 291,
+     "n": 293,
      "proj": 221.4,
-     "act": 222.7,
-     "mae": 60.3,
-     "bias": 1.36,
-     "inside": 0.821,
-     "n_range": 291,
-     "above": 0.082,
+     "act": 223.7,
+     "mae": 60.85,
+     "bias": 2.32,
+     "inside": 0.816,
+     "n_range": 293,
+     "above": 0.089,
      "verdict": "About right"
     },
     {
      "stat": "Fantasy points (PPR)",
      "unit": "pts",
-     "n": 2980,
+     "n": 3000,
      "proj": 7.7,
      "act": 7.7,
      "mae": 4.37,
-     "bias": -0.0,
+     "bias": 0.02,
      "inside": 0.765,
-     "n_range": 2980,
+     "n_range": 3000,
      "above": 0.114,
      "verdict": "About right"
     }
@@ -795,42 +814,42 @@
    "calls": [
     {
      "pred": "Game winner (the site's win chance)",
-     "n": 147,
+     "n": 148,
      "need": 30,
-     "said": 0.67,
-     "hap": 0.718,
-     "right": 105,
-     "n_side": 147,
+     "said": 0.671,
+     "hap": 0.72,
+     "right": 106,
+     "n_side": 148,
      "top": {
       "n": 30,
-      "said": 0.82,
+      "said": 0.824,
       "hap": 0.833
      },
      "verdict": "About right"
     },
     {
      "pred": "Player scores a TD",
-     "n": 3099,
+     "n": 3117,
      "need": 100,
      "said": 0.203,
      "hap": 0.226,
      "right": null,
      "n_side": null,
      "top": {
-      "n": 620,
+      "n": 624,
       "said": 0.429,
-      "hap": 0.463
+      "hap": 0.462
      },
      "verdict": "Happens more often than it says"
     },
     {
      "pred": "QB throws an interception",
-     "n": 287,
+     "n": 289,
      "need": 40,
      "said": 0.507,
-     "hap": 0.544,
-     "right": 149,
-     "n_side": 263,
+     "hap": 0.54,
+     "right": 150,
+     "n_side": 265,
      "top": {
       "n": 58,
       "said": 0.599,
@@ -840,12 +859,12 @@
     },
     {
      "pred": "Game goes over the total",
-     "n": 147,
+     "n": 148,
      "need": 30,
      "said": 0.493,
-     "hap": 0.517,
+     "hap": 0.52,
      "right": 64,
-     "n_side": 128,
+     "n_side": 129,
      "top": {
       "n": 32,
       "said": 0.521,
@@ -855,12 +874,12 @@
     },
     {
      "pred": "Home team covers the spread",
-     "n": 145,
+     "n": 146,
      "need": 30,
      "said": 0.485,
-     "hap": 0.51,
-     "right": 69,
-     "n_side": 139,
+     "hap": 0.507,
+     "right": 70,
+     "n_side": 140,
      "top": {
       "n": 33,
       "said": 0.493,
@@ -2486,6 +2505,158 @@
       "verdict": "Too early"
      }
     ]
+   },
+   "17": {
+    "stats": [
+     {
+      "stat": "Receptions",
+      "unit": "catches",
+      "n": 18,
+      "proj": 2.3,
+      "act": 3.2,
+      "mae": 1.52,
+      "bias": 0.96,
+      "inside": 0.799,
+      "n_range": 18,
+      "above": 0.171,
+      "verdict": "Too early"
+     },
+     {
+      "stat": "Targets",
+      "unit": "targets",
+      "n": 18,
+      "proj": 3.4,
+      "act": 4.7,
+      "mae": 2.27,
+      "bias": 1.3,
+      "inside": 0.783,
+      "n_range": 18,
+      "above": 0.176,
+      "verdict": "Too early"
+     },
+     {
+      "stat": "Receiving yards",
+      "unit": "yds",
+      "n": 18,
+      "proj": 24.0,
+      "act": 39.8,
+      "mae": 21.58,
+      "bias": 15.78,
+      "inside": 0.693,
+      "n_range": 18,
+      "above": 0.278,
+      "verdict": "Too early"
+     },
+     {
+      "stat": "Rushing yards",
+      "unit": "yds",
+      "n": 9,
+      "proj": 23.1,
+      "act": 25.7,
+      "mae": 16.49,
+      "bias": 2.58,
+      "inside": 0.742,
+      "n_range": 10,
+      "above": 0.208,
+      "verdict": "Too early"
+     },
+     {
+      "stat": "Carries",
+      "unit": "carries",
+      "n": 7,
+      "proj": 6.5,
+      "act": 5.9,
+      "mae": 2.2,
+      "bias": -0.61,
+      "inside": 0.871,
+      "n_range": 10,
+      "above": 0.108,
+      "verdict": "Too early"
+     },
+     {
+      "stat": "Passing yards",
+      "unit": "yds",
+      "n": 2,
+      "proj": 227.4,
+      "act": 369.0,
+      "mae": 141.56,
+      "bias": 141.56,
+      "inside": 0.0,
+      "n_range": 2,
+      "above": 1.0,
+      "verdict": "Too early"
+     },
+     {
+      "stat": "Fantasy points (PPR)",
+      "unit": "pts",
+      "n": 20,
+      "proj": 8.4,
+      "act": 11.9,
+      "mae": 5.47,
+      "bias": 3.47,
+      "inside": 0.772,
+      "n_range": 20,
+      "above": 0.2,
+      "verdict": "Too early"
+     }
+    ],
+    "calls": [
+     {
+      "pred": "Game winner (the site's win chance)",
+      "n": 1,
+      "need": 30,
+      "said": 0.837,
+      "hap": 1.0,
+      "right": 1,
+      "n_side": 1,
+      "top": null,
+      "verdict": "Too early"
+     },
+     {
+      "pred": "Player scores a TD",
+      "n": 18,
+      "need": 100,
+      "said": 0.229,
+      "hap": 0.167,
+      "right": null,
+      "n_side": null,
+      "top": null,
+      "verdict": "Too early"
+     },
+     {
+      "pred": "QB throws an interception",
+      "n": 2,
+      "need": 40,
+      "said": 0.505,
+      "hap": 0.0,
+      "right": 1,
+      "n_side": 2,
+      "top": null,
+      "verdict": "Too early"
+     },
+     {
+      "pred": "Game goes over the total",
+      "n": 1,
+      "need": 30,
+      "said": 0.47,
+      "hap": 1.0,
+      "right": 0,
+      "n_side": 1,
+      "top": null,
+      "verdict": "Too early"
+     },
+     {
+      "pred": "Home team covers the spread",
+      "n": 1,
+      "need": 30,
+      "said": 0.481,
+      "hap": 0.0,
+      "right": 1,
+      "n_side": 1,
+      "top": null,
+      "verdict": "Too early"
+     }
+    ]
    }
   }
  },
@@ -2493,12 +2664,12 @@
   {
    "name": "Touchdown chances",
    "label": "Lean found",
-   "text": "About as accurate as DraftKings over 3099 priced players. Overall it runs low: players scored more often than it said."
+   "text": "About as accurate as DraftKings over 3117 priced players. Overall it runs low: players scored more often than it said."
   },
   {
    "name": "Floors and ceilings",
    "label": "On target",
-   "text": "Over 2980 player-games, about 1 in 5 results land outside the floor-to-ceiling range, as designed."
+   "text": "Over 3000 player-games, about 1 in 5 results land outside the floor-to-ceiling range, as designed."
   },
   {
    "name": "Ranges by stat",
@@ -2508,17 +2679,17 @@
   {
    "name": "Game totals",
    "label": "On target",
-   "text": "Over 147 games the model's total averaged 0.6 points above what was scored (the closing total: 0.6 below). Average miss 10.8 vs the line's 10.4."
+   "text": "Over 148 games the model's total averaged 0.5 points above what was scored (the closing total: 0.7 below). Average miss 10.9 vs the line's 10.4."
   },
   {
    "name": "Expected to play, didn't",
    "label": "On target",
-   "text": "14 of 1767 players projected to play for 5+ PPR points never took an offensive snap (0.8%). Every number the site showed for them was wrong before kickoff, and the averages above leave them out. Week 16: Chase Brown (CIN RB, 16.7)."
+   "text": "14 of 1779 players projected to play for 5+ PPR points never took an offensive snap (0.8%). Every number the site showed for them was wrong before kickoff, and the averages above leave them out."
   },
   {
    "name": "Game lines",
    "label": "Market is closer",
-   "text": "Average miss on the margin 9.4 points vs the closing spread's 9.2, over 147 games. Read the model's spread as a second opinion, not a bet."
+   "text": "Average miss on the margin 9.4 points vs the closing spread's 9.2, over 148 games. Read the model's spread as a second opinion, not a bet."
   },
   {
    "name": "Player lines vs DraftKings",
@@ -2528,17 +2699,17 @@
   {
    "name": "Line movement",
    "label": "Even",
-   "text": "When the model's spread or total differed from the line by 1+ points at publish, the line later moved toward the model 66 times, away 87, and stayed put 51 (204 cases). Toward means the market later agreed with what the model saw first."
+   "text": "When the model's spread or total differed from the line by 1+ points at publish, the line later moved toward the model 66 times, away 88, and stayed put 51 (205 cases). Toward means the market later agreed with what the model saw first."
   },
   {
    "name": "Off the market? Game margin",
    "label": "Market is closer",
-   "text": "Which number was closest to what happened: market 9.18, model 9.44, blend 9.2 (average miss in points, 147 games). Moving off DraftKings' number hasn't helped here; the site's number should sit on the market's."
+   "text": "Which number was closest to what happened: market 9.15, model 9.39, blend 9.17 (average miss in points, 148 games). Moving off DraftKings' number hasn't helped here; the site's number should sit on the market's."
   },
   {
    "name": "Off the market? Game total",
    "label": "Market is closer",
-   "text": "Which number was closest to what happened: market 10.38, model 10.83, blend 10.38 (average miss in points, 147 games). Moving off DraftKings' number hasn't helped here; the site's number should sit on the market's."
+   "text": "Which number was closest to what happened: market 10.42, model 10.87, blend 10.42 (average miss in points, 148 games). Moving off DraftKings' number hasn't helped here; the site's number should sit on the market's."
   },
   {
    "name": "Off the market? Anytime TD",
