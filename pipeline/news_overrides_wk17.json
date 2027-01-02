@@ -1,5 +1,5 @@
 {
- "asof": "2027-01-01T09:45 ET",
+ "asof": "2027-01-02T09:40 ET",
  "source": "Seeded 2026-12-23 from week 16 by auto_overrides.py (out/lead_back/qb_start/ol_out carried; chances dropped). Re-verify against week 17 reports.",
  "out": [
   "Jalen Hurts",
@@ -35,7 +35,8 @@
   "Jake Ferguson",
   "Kyle Monangai",
   "Malik Willis",
-  "Michael Mayer"
+  "Michael Mayer",
+  "Christian McCaffrey"
  ],
  "p_play": {},
  "qb_start": {
@@ -70,20 +71,20 @@
   "Ozzy Trapilo"
  ],
  "team_notes": {
-  "KC": "Worthy OUT (shoulder). Mahomes questionable (knee/hamstring; full Tue/Wed, limited Thu) (chargers.com final report Dec 31).",
+  "KC": "Worthy OUT (shoulder); Butker out (personal). Mahomes full practice all week, no game status (chiefs.com final report Jan 1).",
   "SEA": "Charbonnet (concussion) practicing in full (NBC Dec 30); led SEA 23/18/15 carries vs E. Wilson 14/10/9 in Weeks 13-15 (pbp): lead_back Charbonnet 0.6.",
   "LAC": "Tre Harris (back) questionable, limited all week (chargers.com Dec 31). Hampton 23 of 27 RB carries Week 16 (pbp): lead_back 0.75.",
   "WAS": "Croskey-Merritt 35 of 46 RB carries Weeks 15-16 (pbp): lead_back 0.7. Burks OUT; Diggs (illness) questionable, limited Thursday (SI Dec 31).",
-  "GB": "Jacobs back at practice Friday with no game status (NFL.com Dec 18). WR Skyy Moore and G Banks questionable.",
-  "HOU": "Woody Marks (ankle) left Week 16 after leading early (PFF Dec 27); status from the week's reports. Dell abdomen.",
-  "SF": "McCaffrey (kidney) DNP Wed/Thu (AP Dubow Dec 31); reported expected to miss Week 17 (Touchdown Wire, The Big Lead Dec 31): news_q unlikely. Rookie Kaelon Black would lead (B/R Dec 31). Evans and Deebo DNP this week.",
+  "GB": "Jacobs (quad) DNP Thursday and Friday; LaFleur 'to be determined' (RotoWire Jan 1). Monday game: status on Saturday's report.",
+  "HOU": "Woody Marks (ankle) and Tank Dell (abdomen) missed Thursday and Friday practice (RotoWire Jan 1). Monday game.",
+  "SF": "McCaffrey (kidney) ruled out, week to week (NFL.com Jan 1); Evans and Deebo out. Kaelon Black had 24 carries as RB2 in Weeks 13-16 (pbp) and leads: lead_back 0.7. Guerendo questionable.",
   "JAX": "Lawrence back. Brian Thomas Jr. OUT (hamstring; SI/NBC Dec 31). Tuten 36 / Dobbins 27 carries Weeks 15-16 (pbp): lead_back Tuten 0.55.",
-  "ATL": "Daniel Jones starts. Bijan (knee) full practice (NBC Dec 30), had 23 of 34 RB carries in Week 15: lead_back 0.7. London limited, trending toward clearing concussion protocol (SI Dec 30).",
-  "DET": "Gibbs (hip bone bruise) expects to play (SI Dec 30). Pacheco practicing in full (NBC Dec 30). Sewell out (knee surgery).",
+  "ATL": "Daniel Jones starts. Bijan (knee), London (concussion) and Pitts cleared, no designation (RotoWire Jan 1). Bijan lead_back 0.7.",
+  "DET": "Gibbs questionable but 'good to go' per Campbell (NFL.com Jan 1). Pacheco cleared. Sewell out (knee surgery).",
   "CHI": "Monangai sprained knee, expected to miss multiple weeks (ESPN Dec 28): Swift lead_back 0.7, R. Johnson/Ahmed behind him.",
   "MIA": "Willis shut down for the season, core-muscle surgery ahead (AP source Dec 29; Hafley Dec 28 'sore'): McCord starts, Brady Cook backup.",
-  "DAL": "CeeDee Lamb in the concussion protocol, no practice Wed or Thu (Schefter via Yahoo Dec 31): model 18% to play. Ferguson out for the season. J. Williams 26 / Goodson 7 carries Weeks 15-16 (pbp): lead_back 0.6.",
-  "PHI": "McKee started Week 16; Milton shut down for the season (high ankle, therx Dec 23): McKee expected to finish the year. Barkley on IR.",
+  "DAL": "CeeDee Lamb doubtful (concussion), not expected to play (NFL.com Jan 1). Ferguson out for the season. J. Williams lead_back 0.6.",
+  "PHI": "Sirianni: 'At this particular time, it's Tanner' - McKee starts at SF with some packages for rookie Cole Payton (philadelphiaeagles.com Dec 28). DeVonta Smith and Shipley out; Cooper questionable. Barkley on IR.",
   "CLE": "Shedeur Sanders starts (Watson out for the season; NBC Dec 30). Judkins 9 / Sampson 8 carries in Judkins' Week 16 return (pbp): lead_back 0.55.",
   "NE": "Maye (fibula) out: DeVito starts. Henderson (illness) DNP Wednesday (NBC Dec 30). Stevenson limited.",
   "ARI": "Beck set to start vs LV (arizonasports Dec 30; LaFleur via CBS/RotoWire Dec 28). Slovis (chest) DNP Wednesday. McBride limited.",
@@ -96,9 +97,9 @@
   "NYG": "McCarthy fractured his throwing thumb, out 'a couple of weeks, a few weeks' (Harbaugh via giants.com Dec 29; NFL.com Dec 29): Jameis Winston starts at Dallas. Mooney and T Mauigoa out.",
   "LV": "TE Michael Mayer to IR, season over (NBC/SI Dec 30). WR Nailor DNP Wednesday for a personal reason (raiders.com Dec 30). TE Ian Thomas and RB Mike Washington in the concussion protocol (DNP Wed/Thu).",
   "DEN": "Coleman 10 carries vs Harvey 8 in Week 16, 10 vs 6 in Week 15 (pbp): lead_back trimmed 0.65 -> 0.55 Dec 27.",
-  "NYJ": "Geno Smith (low-grade MCL) limited Wednesday and Thursday; starts if healthy enough, designations Friday (PFT Dec 31). Geno 65% judgment, Klubnik otherwise. Allen 45 vs Hall 34 carries Weeks 15-16 (pbp): Allen lead_back 0.55.",
+  "NYJ": "Geno Smith (knee) questionable, full practice Friday (RotoWire Jan 1); Glenn: game-time decision (NFL.com Jan 1). Geno 75%, Klubnik otherwise. Allen 61 vs Hall 45 carries Weeks 14-16 (pbp): Allen lead_back 0.55.",
   "LA": "Davante Adams (hamstring, IR window open): McVay 'less likely than likely' to play at TB (NFL.com Dec 28). Not in the pool.",
-  "PIT": "Drew Allar starts Week 17 after Howard's 4 INTs (McCarthy via NBC Dec 27; ESPN Dec 28). Warren/Dowdle near-even split (52/48 snaps).",
+  "PIT": "Rudolph (hamstring) out; Drew Allar starts at Tennessee (NFL.com/RotoWire Jan 1). Freiermuth cleared.",
   "BAL": "WR Devontez Walker to IR; Duvernay signed (NFLTradeRumors Dec 19). Brissett starts.",
   "BUF": "Beat CHI 34-28. Cook 20 carries for 115 (pbp)."
  },
@@ -110,7 +111,6 @@
   "Dont'e Thornton",
   "Cam Jurgens",
   "Monroe Freeling",
-  "Dylan Parham",
   "Andrew Vorhees",
   "Aaron Banks",
   "Jonah Jackson",
@@ -129,8 +129,8 @@
   "NYJ": {
    "starter": "Geno Smith",
    "backup": "Cade Klubnik",
-   "p": 0.65,
-   "note": "Geno Smith low-grade MCL sprain, limited Wednesday walkthrough; Glenn: 'If Geno's ready to play, he'll be playing' (AP Dec 30; NBC Dec 30). Klubnik starts if not."
+   "p": 0.75,
+   "note": "Geno Smith (knee) questionable; full practice Friday (RotoWire Jan 1); Glenn calls it a game-time decision, Klubnik starts if not (NFL.com roundup Jan 1)."
   }
  },
  "lead_back": {
@@ -139,7 +139,7 @@
    0.55
   ],
   "SF": [
-   "Christian McCaffrey",
+   "Kaelon Black",
    0.7
   ],
   "NYJ": [
@@ -210,10 +210,50 @@
   "MIN"
  ],
  "news_q": {
-  "Christian McCaffrey": [
+  "Jahmyr Gibbs": [
+   "expected",
+   "2027-01-01",
+   "Campbell: \"good to go\"; sat Thursday as a precaution (NFL.com roundup Jan 1; RotoWire Jan 1)"
+  ],
+  "CeeDee Lamb": [
    "unlikely",
-   "2026-12-31",
-   "kidney; DNP Wed-Thu (AP Dubow via B/R Dec 31); expected to miss (Touchdown Wire/Yahoo and The Big Lead Dec 31)"
+   "2027-01-01",
+   "concussion; not expected to play vs Giants (NFL.com roundup Jan 1); doubtful"
+  ],
+  "Stefon Diggs": [
+   "gtd",
+   "2027-01-01",
+   "illness; \"trending better\" per Peters (RotoWire Jan 1)"
+  ],
+  "Tre Harris": [
+   "gtd",
+   "2027-01-01",
+   "back; questionable after limited week (chiefs.com/RotoWire Jan 1)"
+  ],
+  "Audric Estime": [
+   "expected",
+   "2027-01-01",
+   "illness; on track to play per Kellen Moore (RotoWire Jan 1)"
+  ],
+  "Tommy DeVito": [
+   "expected",
+   "2027-01-01",
+   "chest; questionable but expected to play (RotoWire Jan 1)"
+  ],
+  "Rhamondre Stevenson": [
+   "gtd",
+   "2027-01-01",
+   "knee; LP/DNP/LP (RotoWire Jan 1)"
+  ],
+  "Dalton Kincaid": [
+   "gtd",
+   "2027-01-01",
+   "hip; LP/DNP/LP (RotoWire Jan 1)"
+  ],
+  "Josh Jacobs": [
+   "gtd",
+   "2027-01-01",
+   "quad; DNP Thu-Fri; LaFleur \"to be determined\" (RotoWire Jan 1); Monday game"
   ]
  }
 }

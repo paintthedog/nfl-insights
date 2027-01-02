@@ -1,13 +1,13 @@
 team,wind,temp,precip,source
 CIN,5,34,0,overunderweather Dec 31 (gusts 9; 4th qtr 30F); oddstrader 4.2; nflweather 2; RotoWire calm (MySportsWeather not found; Covers stale)
-JAX,8,63,0,MySportsWeather Jan 1 (gusts 13; NBM 3); nflweather Dec 31 6 (Covers stale)
-MIA,6,72,0,MySportsWeather Jan 1 (gusts 10); nflweather Dec 31 7 (Covers stale)
-CAR,3,49,0,MySportsWeather Jan 1 (gusts 9); nflweather Dec 31 3 (Covers stale)
-CLE,7,41,0,MySportsWeather Jan 1 (gusts 9); nflweather Dec 31 4 (Covers stale)
-TB,7,70,0,MySportsWeather Jan 1 (gusts 12); nflweather Dec 31 7 (Covers stale)
-NYJ,12,39,0,MySportsWeather Jan 1 (gusts 18; NBM 11 gusts 20); nflweather Dec 31 9 (Covers stale)
-TEN,10,57,2,MySportsWeather Jan 1 (gusts 16); nflweather Dec 31 6 (>3 mph apart) (Covers stale)
-CHI,15,44,0,MySportsWeather Jan 1 (gusts 24; NBM 12 gusts 22); nflweather Dec 31 11 (>3 mph apart) (Covers stale)
-SF,8,56,69,MySportsWeather Jan 1 (gusts 14; NBM 70% rain); nflweather Dec 31 9 80% (Covers stale)
-NE,6,30,0,MySportsWeather Jan 1 (gusts 13); nflweather Dec 31 6 (Covers stale)
-GB,10,46,16,MySportsWeather Jan 1 (gusts 23); nflweather Dec 31 10; wageronweather 22 (Mon night; recheck) (Covers stale)
+JAX,8,63,0,MySportsWeather Jan 1 (gusts 13); Covers Jan 2 4.5 (>3 mph apart)
+MIA,6,72,0,MySportsWeather Jan 1 (gusts 10); Covers Jan 2 6.9
+CAR,3,49,0,MySportsWeather Jan 1 (gusts 9); Covers Jan 2 5
+CLE,7,41,0,MySportsWeather Jan 1 (gusts 9); Covers Jan 2 7.1
+TB,7,70,0,MySportsWeather Jan 1 (gusts 12); Covers Jan 2 7.7
+NYJ,12,39,0,MySportsWeather Jan 1 (gusts 18); Covers Jan 2 14.2
+TEN,10,57,2,MySportsWeather Jan 1 (gusts 16); Covers Jan 2 9.1
+CHI,15,44,0,MySportsWeather Jan 1 (gusts 24); Covers Jan 2 18.3; nflweather 12 gusts 24
+SF,8,56,69,MySportsWeather Jan 1 (gusts 14; NBM 61% rain); Covers Jan 2 5.1 with 3% rain (>3 mph apart)
+NE,6,30,0,MySportsWeather Jan 1 (gusts 13); Covers Jan 2 11.4 (>3 mph apart)
+GB,10,46,16,MySportsWeather Jan 1 (gusts 23; Mon night); Covers Jan 2 14.5 with 5% rain (>3 mph apart)
